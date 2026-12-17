@@ -1,0 +1,50 @@
+<section id="fleet-planner" aria-label="Round-trip calculator">
+  <noscript><p>Use the worked example below to calculate your shopping list without JavaScript.</p></noscript>
+  <form id="fleet-form" hidden novalidate autocomplete="off">
+    <div class="fleet-top">
+      <h2>Your expedition</h2>
+      <button type="reset">Reset example</button>
+    </div>
+    <fieldset>
+      <legend>01 &nbsp; Route and time</legend>
+      <div class="fleet-legs">
+        <label>Outbound LY<input name="outbound" type="text" inputmode="decimal" value="12" required aria-describedby="fleet-rates fleet-error"></label>
+        <label>Return LY<input name="inbound" type="text" inputmode="decimal" value="14" required aria-describedby="fleet-rates fleet-error"></label>
+        <label>Total days<input name="days" type="text" inputmode="decimal" value="30" required aria-describedby="fleet-rates fleet-error"></label>
+      </div>
+      <p id="fleet-rates">Enter hyperspace distance in light-years (LY). Include stops and the return in your days. Distances, days and rates accept 0 to 9999 with up to two decimals.</p>
+    </fieldset>
+    <fieldset>
+      <legend>02 &nbsp; Fleet budget</legend>
+      <div class="fleet-stock">
+        <label>Fuel per LY<input name="fuelRate" type="text" inputmode="decimal" value="4.5" required aria-describedby="fleet-rates fleet-error"></label>
+        <label>Supplies per day<input name="supplyRate" type="text" inputmode="decimal" value="1.25" required aria-describedby="fleet-rates fleet-error"></label>
+        <label>Fuel on hand<input name="fuel" type="text" inputmode="numeric" value="100" required aria-describedby="fleet-counts fleet-error"></label>
+        <label>Supplies on hand<input name="supplies" type="text" inputmode="numeric" value="50" required aria-describedby="fleet-counts fleet-error"></label>
+        <label>Extra fuel costs<input name="extraFuel" type="text" inputmode="numeric" value="8" required aria-describedby="fleet-counts fleet-error"></label>
+        <label>Extra supply costs<input name="extraSupplies" type="text" inputmode="numeric" value="6" required aria-describedby="fleet-counts fleet-error"></label>
+        <label>Fuel reserve<input name="fuelReserve" type="text" inputmode="numeric" value="25" required aria-describedby="fleet-counts fleet-error"></label>
+        <label>Supply reserve<input name="supplyReserve" type="text" inputmode="numeric" value="10" required aria-describedby="fleet-counts fleet-error"></label>
+      </div>
+      <p id="fleet-counts">Enter whole units from 0 to 999999 for stock, extra costs and reserves. Extras cover costs outside the rates. Reserves are what you want left on arrival home.</p>
+    </fieldset>
+    <p id="fleet-error" role="alert" hidden></p>
+  </form>
+  <div id="fleet-result" role="status" aria-atomic="true" hidden>
+    <div class="fleet-distance">Round trip · <span data-result="distance"></span> LY</div>
+    <h2 id="fleet-status"></h2>
+    <table aria-label="Round-trip shopping list">
+      <thead>
+        <tr><th scope="col">Budget</th><th scope="col">Fuel</th><th scope="col">Supplies</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Rate × trip</th><td data-result="travelFuel"></td><td data-result="travelSupplies"></td></tr>
+        <tr><th scope="row">Required stock</th><td data-result="fuelNeeded"></td><td data-result="suppliesNeeded"></td></tr>
+        <tr class="to-buy"><th scope="row">Buy before leaving</th><td data-result="buyFuel"></td><td data-result="buySupplies"></td></tr>
+        <tr><th scope="row">Above target</th><td data-result="spareFuel"></td><td data-result="spareSupplies"></td></tr>
+      </tbody>
+    </table>
+    <p>Required stock rounds each trip total up to a whole unit, then includes extras and reserves. Above target is your current surplus over that requirement.</p>
+    <p id="fleet-note"></p>
+  </div>
+</section>

@@ -102,15 +102,27 @@ function headBlock(route) {
     `<meta name="twitter:image" content="${escAttr(seo.ogImage)}" />`
   ].join('\n    ');
 }
+// Directory pages are served at the trailing-slash URL. Leave files and fragments intact.
+function directPageLinks(html) {
+  return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
+}
+
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
-  if (M.routeInfo(route).kind === 'info') {
+  const planner = route === '/beginner-guides/supply-fuel-basics';
+  if (planner || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   const rendered = renderRoute(route);
+  if (planner) {
+    const marker = '<div class="article-grid">';
+    if (!rendered.main.includes(marker)) throw new Error('Missing fleet calculator insertion point');
+    rendered.main = rendered.main.replace(marker, () => readPartial('fleet.html') + marker);
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/fleet.css" />\n    <script defer src="/js/fleet.js"></script>\n  </head>');
+  }
   if (!rendered.main.trim()) {
     throw new Error(`Prerender produced empty main content for ${route}`);
   }
@@ -121,7 +133,7 @@ function buildPage(template, route) {
   html = html.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main">' + rendered.main + '</main>');
   html = html.replace(/<aside class="intel-rail" id="rightNav">[\s\S]*?<\/aside>\s*(?:<\/aside>\s*)*<\/div>\s*<footer/,
     '<aside class="intel-rail" id="rightNav">' + rendered.rightNav + '</aside>\n    </div>\n    <footer');
-  return html;
+  return directPageLinks(html);
 }
 function routes() {
   return ['/', '/about', '/privacy-policy', '/contact'].concat(D.categories.map((c) => '/' + c.id)).concat(D.pages.map((p) => '/' + p.category + '/' + p.id));

@@ -52,8 +52,9 @@
   };
   const icon = (name) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${icons[name] || icons.ship}" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
+  const onFleetPage = () => route() === '/beginner-guides/supply-fuel-basics';
   function adSlot(kind) {
-    if (D.infoPages[route().split('/')[1]]) return '';
+    if (onFleetPage() || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -64,6 +65,10 @@
     });
   }
   function sourceNotes(entity) {
+    if (entity?.references?.length) {
+      const links = entity.references.map(s => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
+      return `<aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>${esc(entity.scope)}</span> <span>Updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></span></div><ul>${links}</ul><a href="/contact/">Report a correction</a></aside>`;
+    }
     if (entity?.releaseSources) {
       const links = entity.releaseSources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
       return `<aside class="source-notes"><b>Developer sources</b><div class="src-meta">Guide updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></div><ul>${links}</ul><a href="https://gamewikihub.com/news/#starsector">More Starsector news on GameWikiHub</a></aside>`;
@@ -75,7 +80,7 @@
     return sections.map((s, i) => `<section class="intel-section" id="sec-${i}"><h3><span>0${i + 1}</span>${esc(s.h)}</h3>${s.body || ''}${s.list ? `<div class="readout-list">${s.list.map((x) => `<div>${esc(x)}</div>`).join('')}</div>` : ''}</section>`).join('');
   }
   function relatedBlock(p) {
-    return `<div class="related-strip">${(p.related || []).map((r) => `<a href="${esc(r.href)}">${esc(r.label)}</a>`).join('')}</div>`;
+    return `<div class="related-strip">${(p.related || []).map((r) => `<a href="${esc(pageHref(r.href))}">${esc(r.label)}</a>`).join('')}</div>`;
   }
   function setMeta(attr, key, value) {
     let el = document.head.querySelector(`meta[${attr}="${key}"]`);
@@ -117,20 +122,21 @@
     ld.textContent = JSON.stringify(window.WikiMeta.jsonLdFor(r));
   }
   function renderLeftNav(active) {
-    leftNav.innerHTML = `<div class="rail-title">SECTOR INDEX</div>${D.categories.map((c) => `<a class="index-row ${esc(c.accent)}" href="/${esc(c.id)}" data-r="/${esc(c.id)}"><span>${icon(c.icon)}</span><b>${esc(c.title)}</b></a>`).join('')}<div class="rail-title small">SITE FILES</div><a class="index-row" href="/about" data-r="/about"><b>About</b></a><a class="index-row" href="/privacy-policy" data-r="/privacy-policy"><b>Privacy</b></a><a class="index-row" href="/contact" data-r="/contact"><b>Contact</b></a>${adSlot('half-page')}`;
+    leftNav.innerHTML = `<div class="rail-title">SECTOR INDEX</div>${D.categories.map((c) => `<a class="index-row ${esc(c.accent)}" href="/${esc(c.id)}/" data-r="/${esc(c.id)}"><span>${icon(c.icon)}</span><b>${esc(c.title)}</b></a>`).join('')}<div class="rail-title small">SITE FILES</div><a class="index-row" href="/about/" data-r="/about"><b>About</b></a><a class="index-row" href="/privacy-policy/" data-r="/privacy-policy"><b>Privacy</b></a><a class="index-row" href="/contact/" data-r="/contact"><b>Contact</b></a>${adSlot('half-page')}`;
     leftNav.querySelectorAll('a').forEach((a) => {
       const r = a.getAttribute('data-r');
       if (r && (active === r || active.startsWith(r + '/'))) a.classList.add('active');
     });
   }
   function renderRightNav() {
-    const tx = D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
-    rightNav.innerHTML = `<div class="rail-title">INTEL FEED</div><a href="/ships/best-ships">Best Ships</a><a href="/colonies/colony-setup-guide">Colony Guide</a><a href="/mods/best-mods">Best Mods</a><a href="/combat/flux-management">Flux Warfare</a><a href="/factions/hegemony">Hegemony</a><a href="/fleet-building/endgame-fleets">Endgame Fleets</a><div class="transmission-card"><span>OPEN CHANNEL</span><p>${esc(tx)}</p></div>${adSlot('rectangle')}`;
+    const tx = onFleetPage() ? 'Enter the full trip time. An extra day at your destination still counts toward the supply budget.'
+      : D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
+    rightNav.innerHTML = `<div class="rail-title">INTEL FEED</div><a href="/ships/best-ships/">Best Ships</a><a href="/colonies/colony-setup-guide/">Colony Guide</a><a href="/mods/best-mods/">Best Mods</a><a href="/combat/flux-management/">Flux Warfare</a><a href="/factions/hegemony/">Hegemony</a><a href="/fleet-building/endgame-fleets/">Endgame Fleets</a><div class="transmission-card"><span>OPEN CHANNEL</span><p>${esc(tx)}</p></div>${adSlot('rectangle')}`;
   }
   function renderHome() {
-    const popular = ['best-ships', 'colony-setup-guide', 'best-mods', 'make-credits-fast', 'flux-management', 'beginner-survival-guide'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
+    const popular = ['supply-fuel-basics', 'best-ships', 'colony-setup-guide', 'best-mods', 'make-credits-fast', 'flux-management', 'beginner-survival-guide'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
     const factions = ['hegemony', 'tri-tachyon', 'persean-league', 'sindrian-diktat', 'luddic-church', 'luddic-path', 'pirates', 'remnants'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="sector-hero"><img src="/assets/images/hero/sector-command.svg" alt="Persean Sector tactical command display" /><div class="radar"></div><div class="hero-copy"><span class="kicker">Recovered Persean Sector database</span><h1>STARSECTOR WIKI</h1><p>Ships, factions, colonies, combat systems, fleet doctrine, exploration, mods and survival across the Persean Sector.</p><div class="hero-actions"><a href="/ships">Explore Ships</a><a href="/beginner-guides/beginner-survival-guide">Beginner Guide</a><a href="/factions">Factions</a><a href="/colonies/colony-setup-guide">Colony Guide</a><a href="/mods/best-mods">Mods</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="starsector" href="https://gamewikihub.com/news/#starsector">Starsector news on GameWikiHub</a><a href="/patch-notes/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<section class="dashboard-band"><div><span class="panel-label">POPULAR CATEGORIES</span><div class="category-matrix">${D.categories.slice(0, 14).map((c) => `<a class="matrix-card ${esc(c.accent)}" href="/${esc(c.id)}"><span class="matrix-icon">${icon(c.icon)}</span><b>${esc(c.title)}</b><small>${esc(c.summary)}</small></a>`).join('')}</div></div></section><section class="split-panels"><div class="data-panel"><span class="panel-label">BEGINNER COMMAND CENTER</span>${popular.map((p) => `<a class="signal-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</div><div class="data-panel faction-panel"><span class="panel-label">FACTION SHOWCASE</span>${factions.map((f) => `<a class="faction-row" href="/${esc(f.category)}/${esc(f.id)}"><b>${esc(f.title)}</b><span>${esc(f.stats.slice(0, 3).join(' / '))}</span></a>`).join('')}</div></section>${adSlot('in-article')}`;
+    main.innerHTML = `<section class="sector-hero"><img src="/assets/images/hero/sector-command.svg" alt="Persean Sector tactical command display" /><div class="radar"></div><div class="hero-copy"><span class="kicker">Recovered Persean Sector database</span><h1>STARSECTOR WIKI</h1><p>Ships, factions, colonies, combat systems, fleet doctrine, exploration, mods and survival across the Persean Sector.</p><div class="hero-actions"><a href="/beginner-guides/supply-fuel-basics/">Fuel Calculator</a><a href="/ships/">Explore Ships</a><a href="/beginner-guides/beginner-survival-guide/">Beginner Guide</a><a href="/factions/">Factions</a><a href="/colonies/colony-setup-guide/">Colony Guide</a><a href="/mods/best-mods/">Mods</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="starsector" href="https://gamewikihub.com/news/#starsector">Starsector news on GameWikiHub</a><a href="/patch-notes/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<section class="dashboard-band"><div><span class="panel-label">POPULAR CATEGORIES</span><div class="category-matrix">${D.categories.slice(0, 14).map((c) => `<a class="matrix-card ${esc(c.accent)}" href="/${esc(c.id)}/"><span class="matrix-icon">${icon(c.icon)}</span><b>${esc(c.title)}</b><small>${esc(c.summary)}</small></a>`).join('')}</div></div></section><section class="split-panels"><div class="data-panel"><span class="panel-label">BEGINNER COMMAND CENTER</span>${popular.map((p) => `<a class="signal-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</div><div class="data-panel faction-panel"><span class="panel-label">FACTION SHOWCASE</span>${factions.map((f) => `<a class="faction-row" href="/${esc(f.category)}/${esc(f.id)}"><b>${esc(f.title)}</b><span>${esc(f.stats.slice(0, 3).join(' / '))}</span></a>`).join('')}</div></section>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);
@@ -142,12 +148,12 @@
     const c = category(cat);
     const p = page(cat, id);
     if (!c || !p) return render404(cat + '/' + id);
-    main.innerHTML = `${adSlot('banner')}<article class="intel-page ${esc(c.accent)}"><header class="intel-header"><div><div class="breadcrumb"><a href="/${esc(c.id)}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div><aside class="quick-readout"><span>QUICK READOUT</span>${p.stats.map((x) => `<b>${esc(x)}</b>`).join('')}</aside></header><div class="article-grid"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="toc-panel"><span class="panel-label">TACTICAL TAGS</span>${p.tags.slice(0, 8).map((t) => `<a href="/${esc(c.id)}">${esc(t)}</a>`).join('')}</aside></div></article>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<article class="intel-page ${esc(c.accent)}"><header class="intel-header"><div><div class="breadcrumb"><a href="/${esc(c.id)}/">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div><aside class="quick-readout"><span>QUICK READOUT</span>${p.stats.map((x) => `<b>${esc(x)}</b>`).join('')}</aside></header><div class="article-grid"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="toc-panel"><span class="panel-label">TACTICAL TAGS</span>${p.tags.slice(0, 8).map((t) => `<a href="/${esc(c.id)}/">${esc(t)}</a>`).join('')}</aside></div></article>${adSlot('in-article')}`;
   }
   function renderInfo(slug) {
     const p = D.infoPages[slug];
     if (!p) return render404(slug);
-    main.innerHTML = `${adSlot('banner')}<section class="intel-page"><header class="intel-header"><div><div class="breadcrumb">Home / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="article-grid"><div class="intel-section">${p.body}</div><aside class="toc-panel"><span class="panel-label">SITE FILE</span><a href="/about">About</a><a href="/privacy-policy">Privacy Policy</a><a href="/contact">Contact</a></aside></div>${sourceNotes(null)}</section>`;
+    main.innerHTML = `${adSlot('banner')}<section class="intel-page"><header class="intel-header"><div><div class="breadcrumb">Home / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="article-grid"><div class="intel-section">${p.body}</div><aside class="toc-panel"><span class="panel-label">SITE FILE</span><a href="/about/">About</a><a href="/privacy-policy/">Privacy Policy</a><a href="/contact/">Contact</a></aside></div>${sourceNotes(null)}</section>`;
   }
   function render404(slug) {
     main.innerHTML = `<section class="intel-page"><header class="intel-header"><div><h1>Signal Lost</h1><p>No database record found for <code>${esc(slug)}</code>.</p><p><a href="/">Return to sector command</a></p></div></header></section>`;
@@ -180,6 +186,11 @@
     ...D.pages.map((p) => ({ title: p.title, sub: category(p.category).title, href: '/' + p.category + '/' + p.id, tags: p.tags.join(' ') })),
     ...Object.entries(D.infoPages).map(([k, p]) => ({ title: p.title, sub: 'Site File', href: '/' + k, tags: p.body }))
   ];
+  // Use directory URLs in live search and filter results as well as in static pages.
+  function pageHref(href) {
+    return href.replace(/^(\/[\w-]+(?:\/[\w-]+)*)(?=[?#]|$)/, '$1/');
+  }
+
   function runSearch(q) {
     if (!q) {
       searchResults.classList.remove('open');
@@ -187,7 +198,7 @@
     }
     const low = q.toLowerCase();
     const matches = searchIndex.filter((x) => (x.title + ' ' + x.sub + ' ' + x.tags).toLowerCase().includes(low)).slice(0, 14);
-    searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(m.href)}"><b>${esc(m.title)}</b><span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No sector records match.</div>';
+    searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(pageHref(m.href))}"><b>${esc(m.title)}</b><span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No sector records match.</div>';
     searchResults.classList.add('open');
   }
   searchInput.addEventListener('input', () => runSearch(searchInput.value.trim()));

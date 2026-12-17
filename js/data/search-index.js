@@ -52,18 +52,18 @@
       ]
     },
     {
-      "title": "Supply & Fuel Basics",
+      "title": "Fuel and Supply Calculator",
       "slug": "/beginner-guides/supply-fuel-basics/",
       "category": "beginner-guides",
-      "summary": "Logistics kill fleets more quietly than combat.",
+      "summary": "Plan a round trip without resupplying. Enter both legs, time away and fleet rates to see what to buy before you leave.",
       "tags": [
-        "Fuel range",
-        "Supply drain",
-        "Recovery costs",
-        "Tankers",
-        "Cargo holds",
-        "beginner-guides",
-        "Supply & Fuel Basics"
+        "Fuel per light-year",
+        "Supplies per day",
+        "Return reserves",
+        "Choose the right fleet readings",
+        "Worked example for a 26 LY trip",
+        "When to turn back",
+        "Check the limits before loading"
       ]
     },
     {

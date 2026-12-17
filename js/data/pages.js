@@ -255,75 +255,77 @@
     {
       "category": "beginner-guides",
       "id": "supply-fuel-basics",
-      "title": "Supply & Fuel Basics",
-      "summary": "Logistics kill fleets more quietly than combat.",
+      "title": "Fuel and Supply Calculator",
+      "summary": "Plan a round trip without resupplying. Enter both legs, time away and fleet rates to see what to buy before you leave.",
       "stats": [
-        "Fuel range",
-        "Supply drain",
-        "Recovery costs",
-        "Tankers",
-        "Cargo holds"
+        "Fuel per light-year",
+        "Supplies per day",
+        "Return reserves"
       ],
       "tags": [
-        "Fuel range",
-        "Supply drain",
-        "Recovery costs",
-        "Tankers",
-        "Cargo holds",
-        "beginner-guides",
-        "Supply & Fuel Basics"
+        "Fuel per light-year",
+        "Supplies per day",
+        "Return reserves",
+        "Choose the right fleet readings",
+        "Worked example for a 26 LY trip",
+        "When to turn back",
+        "Check the limits before loading"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Logistics kill fleets more quietly than combat.</p>"
+          "h": "Choose the right fleet readings",
+          "body": "<p><strong>Fuel follows distance.</strong> Use the whole fleet’s fuel cost per light-year of hyperspace travel. Burn level describes speed. If you only have a burn level, you still need a fuel rate. Use the actual path you intend to fly, including a longer return leg if you plan to detour.</p><p><strong>Supplies follow time.</strong> Use a daily rate for the whole fleet and count every day away, including days spent at the destination. If you can replenish both resources en route, plan each stretch between stops separately. Set the return leg to zero for a one-way stretch.</p><p>Add expected jump or ability costs to extra fuel only when the distance estimate excludes them. Budget additional repairs or recovery in extra supplies. If your daily estimate already includes those costs, leave them out of the extras. Keep a separate reserve for unexpected delays.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Fuel range",
-            "Supply drain",
-            "Recovery costs",
-            "Tankers",
-            "Cargo holds"
-          ]
+          "h": "Worked example for a 26 LY trip",
+          "body": "<p>Suppose the outbound trip covers 12 LY and the return covers 14 LY. Allow 30 days in all. You have <strong>100 fuel and 50 supplies</strong> before shopping. The extra costs below are planning allowances. Check the actual costs for your own route.</p><ul><li><strong>Fuel.</strong> At 4.5 fuel per LY the legs cost 54 and 63. That makes 117 for travel. Add 8 for extras and 25 for the return reserve. You need 150 fuel, so buy <strong>50 more</strong>.</li><li><strong>Supplies.</strong> At 1.25 per day, 30 days use 37.5. Round that up to 38 for shopping. Add 6 for extras and 10 in reserve. You need 54 supplies, so buy <strong>4 more</strong>.</li></ul><p>Already carrying 160 fuel? That leaves 10 above the target. The 25 in reserve is already inside the 150. A fuel surplus cannot cover a supply shortage.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When to turn back",
+          "body": "<p>At the far end, set the outbound distance to zero. Enter just the route home, the days still to go, your remaining stock and any extra costs still ahead. Keep your planned reserves.</p><p>For example, 14 LY at 4.5 fuel per LY takes 63 fuel. With 25 set aside and no further extras, the return target is 88. If you have 84, the trip fits the distance estimate but leaves only 21 in reserve. Find another 4 fuel or shorten the route before exploring farther.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Check the limits before loading",
+          "body": "<p>The planner holds rates constant and assumes no purchases or salvage en route. Whole-unit rounding applies once to each resource across the trip. This is a packing rule. In-game readings can differ if the displayed rate is rounded or your fleet changes.</p><p>Compare the full fuel target with tank capacity. Check that free cargo space can take the extra supplies you need to buy. Supplies already aboard are counted in your stock. Excess cargo or fuel can add supply costs. If the load will not fit, consider a shorter trip or a planned stop. Recheck both rates after changing ships.</p>"
         }
       ],
       "related": [
         {
-          "label": "Fuel range",
-          "href": "/beginner-guides"
+          "label": "Exploration basics",
+          "href": "/beginner-guides/exploration-basics/"
         },
         {
-          "label": "Supply drain",
-          "href": "/beginner-guides"
+          "label": "Logistics ships",
+          "href": "/ships/logistics-ships/"
         },
         {
-          "label": "Recovery costs",
-          "href": "/beginner-guides"
+          "label": "Check the release notes",
+          "href": "/patch-notes/patch-notes/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Campaign estimate using your fleet’s rates. Units checked against the community mirror of the 0.98a-RC7 API. The example uses hypothetical values.",
+      "references": [
+        {
+          "label": "Fleet rates, recovery and capacity costs · 0.98a-RC7 API mirror",
+          "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/fleet/FleetLogisticsAPI.java#L6-L43"
+        },
+        {
+          "label": "Burn, speed and fuel per light-year · 0.98a-RC7 API mirror",
+          "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/util/Misc.java#L1671-L1698"
+        },
+        {
+          "label": "Jump costs by direction · 0.98a-RC7 API mirror",
+          "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/impl/campaign/JumpPointInteractionDialogPluginImpl.java#L107-L118"
+        },
+        {
+          "label": "Fuel-consuming abilities · 0.98a-RC7 API mirror",
+          "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/impl/campaign/abilities/ToggleAbilityWithCost.java#L153-L160"
+        }
       ]
     },
     {
