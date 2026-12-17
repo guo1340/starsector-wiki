@@ -2438,223 +2438,251 @@ window.WikiData = {
     {
       "category": "factions",
       "id": "hegemony",
-      "title": "Hegemony",
-      "summary": "The Hegemony is armored doctrine, inspections, low-tech fleets and old Domain authority.",
+      "title": "Hegemony AI Inspections",
+      "summary": "The Hegemony targets colony AI use. Count defeated inspection groups, then weigh the value of installing your next core against turning it in.",
       "stats": [
-        "Low-tech ships",
-        "Heavy armor",
-        "AI inspections",
-        "Military markets",
-        "Hostility risk"
+        "AI core use",
+        "Inspection fleets",
+        "Three sets to defeat",
+        "Core rewards"
       ],
       "tags": [
-        "Low-tech ships",
-        "Heavy armor",
-        "AI inspections",
-        "Military markets",
-        "Hostility risk",
-        "factions",
-        "Hegemony"
+        "AI core use",
+        "Inspection fleets",
+        "Three sets to defeat",
+        "Core rewards",
+        "What ends AI inspections?",
+        "Where is the AI interest coming from?",
+        "Should you turn in a spare Beta core?",
+        "How long would the core take to earn that much?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The Hegemony is armored doctrine, inspections, low-tech fleets and old Domain authority.</p>"
+          "h": "What ends AI inspections?",
+          "body": "<p>Defeat three sets of Hegemony inspection fleets to resolve this crisis. Count whole inspections. Destroying three ships from one inspection fleet can count toward only one set. If you have stopped two complete sets, one remains.</p><p>Check whether your colony patrols will engage before leaving the system. They generally attack hostile fleets, but they can let a crisis fleet from a non-hostile faction pass. Identify the <a href=\"/colonies/colony-threats/\">specific threat to your colony</a> before relying on them.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Low-tech ships",
-            "Heavy armor",
-            "AI inspections",
-            "Military markets",
-            "Hostility risk"
-          ]
+          "h": "Where is the AI interest coming from?",
+          "body": "<p>Check the administrator as well as the buildings. An Alpha core in a building adds four points of Hegemony interest. An Alpha administrator adds ten. Two buildings with one Alpha each therefore contribute eight, still two fewer than the administrator alone.</p><p>Use that comparison to plan new assignments. Interest alone gives no inspection date. An Alpha administrator can become unsafe to remove after time in charge, so think through that choice before appointing one.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Should you turn in a spare Beta core?",
+          "body": "<p>Take a spare Beta to a Hegemony market administrator for a base reward of 30,000 credits and four reputation points with the Hegemony. The same core handed to Tri-Tachyon pays 90,000 credits and one point with that faction. Check which relationship you want to improve before making the trip.</p><p>Those are rewards for handing over a core. Keep your tally of defeated inspections separate.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "How long would the core take to earn that much?",
+          "body": "<p>Suppose a building costs 20,000 credits a month. Isolating the 25% Beta discount gives a saving of 5,000 a month. Six months match the Hegemony payout. Matching the larger Tri-Tachyon offer takes eighteen.</p><p>Check the <a href=\"/colonies/ai-cores/\">other effects of installing a core</a> before choosing. Lower demand can change the share of supplies your faction provides, which also affects upkeep. Installing the Beta adds two points of Hegemony interest and draws Luddic Path interest too.</p>"
         }
       ],
       "related": [
         {
-          "label": "Low-tech ships",
-          "href": "/factions"
+          "label": "Compare core assignments",
+          "href": "/colonies/ai-cores/"
         },
         {
-          "label": "Heavy armor",
-          "href": "/factions"
+          "label": "Read a colony warning",
+          "href": "/colonies/colony-threats/"
         },
         {
-          "label": "AI inspections",
-          "href": "/factions"
+          "label": "Check monthly costs",
+          "href": "/colonies/hazard-rating/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. Core hand-ins use base rewards before reputation limits. The savings example holds all other costs constant.",
+      "references": [
+        {
+          "label": "How the Hegemony inspection crisis ends",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "When colony patrols engage",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Fleets"
+        },
+        {
+          "label": "Interest from building cores and administrators",
+          "url": "https://starsector.wiki.gg/wiki/AI_core#Types"
+        },
+        {
+          "label": "Risks of replacing an AI administrator",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Administrator"
+        },
+        {
+          "label": "Core rewards by type and faction",
+          "url": "https://starsector.wiki.gg/wiki/AI_core#Giving_to_factions"
+        },
+        {
+          "label": "Monthly upkeep and changes to local supply",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        },
+        {
+          "label": "Which assignments attract faction interest",
+          "url": "https://starsector.wiki.gg/wiki/Colony#AI_cores"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "tri-tachyon",
-      "title": "Tri-Tachyon",
-      "summary": "Tri-Tachyon favors high-tech ships, advanced markets and corporate deniability.",
+      "title": "Tri-Tachyon Commerce Raiding",
+      "summary": "Disrupt Tri-Tachyon trade to end the crisis. Then compare the effect of a trade agreement and a second exporter on your share of the market.",
       "stats": [
-        "High-tech ships",
-        "Energy weapons",
-        "Phase ships",
-        "AI cores",
-        "Markets"
+        "Export competition",
+        "Mercenary raids",
+        "Trade agreement",
+        "Market share"
       ],
       "tags": [
-        "High-tech ships",
-        "Energy weapons",
-        "Phase ships",
-        "AI cores",
-        "Markets",
-        "factions",
-        "Tri-Tachyon"
+        "Export competition",
+        "Mercenary raids",
+        "Trade agreement",
+        "Market share",
+        "Why is Tri-Tachyon after your colonies?",
+        "What if the mercenary raid is over?",
+        "Will a trade agreement increase your market share?",
+        "Should you build another copy of that industry?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Tri-Tachyon favors high-tech ships, advanced markets and corporate deniability.</p>"
+          "h": "Why is Tri-Tachyon after your colonies?",
+          "body": "<p>Tri-Tachyon cares about competing commodities. If a raid threatens your system, check which industries produce exports. For a separate look at your exposure, list the commodities that actually earn you income and the colonies that produce them.</p><p>Leave crew and marines out of an export revenue estimate. Recreational drugs and harvested organs only earn export revenue at a free port. Those are income rules. They do not tell you which goods triggered a raid.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "High-tech ships",
-            "Energy weapons",
-            "Phase ships",
-            "AI cores",
-            "Markets"
-          ]
+          "h": "What if the mercenary raid is over?",
+          "body": "<p>Check the crisis again before sending your fleet away. The mercenary attack and commerce raiding are parts of the same conflict. The condition for ending it is enough disruption to Tri-Tachyon’s commercial operations. A successful defense by itself gives you no assurance the conflict is over.</p><p>If a different faction is now threatening your system, check the <a href=\"/colonies/colony-threats/\">new warning</a>. A <a href=\"/factions/persean-league/\">Persean League blockade</a> calls for a different response.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Will a trade agreement increase your market share?",
+          "body": "<p>A trade agreement can become available after the crisis. It raises accessibility for both sides. For a quick comparison, assume just two colonies export equal amounts of the same commodity and neither is limited by shipping capacity.</p><p>If yours has 80% accessibility and the Tri-Tachyon colony has 120%, your share is 80 divided by 200, or 40%. Suppose the two readings later rise to 100% and 150%. Your share stays at 40% because 100 divided by 250 gives the same fraction. Both ports improved by a quarter.</p><p>Use the actual readings from your campaign. If production differs or more colonies compete, the two numbers alone cannot tell you your share.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Should you build another copy of that industry?",
+          "body": "<p>Try adding a third exporter to the original example. Suppose a <a href=\"/colonies/industries/\">new industry</a> on your second colony produces the same amount at 80% accessibility. The three weights are now 80, 80 and 120. Each of your colonies gets 80 out of 280, or about 28.6%.</p><p>Together they claim 160 out of 280, about 57.1%. Your first colony lost share, yet your faction gained about 17.1 percentage points overall. Compare that gain with the <a href=\"/colonies/hazard-rating/\">extra upkeep</a> and the other uses for that industry slot.</p>"
         }
       ],
       "related": [
         {
-          "label": "High-tech ships",
-          "href": "/factions"
+          "label": "Check available industry slots",
+          "href": "/colonies/industries/"
         },
         {
-          "label": "Energy weapons",
-          "href": "/factions"
+          "label": "Plan around a blockade",
+          "href": "/factions/persean-league/"
         },
         {
-          "label": "Phase ships",
-          "href": "/factions"
+          "label": "Compare colony sites",
+          "href": "/colonies/best-colony-locations/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. The example uses equal, unrestricted exports and hypothetical accessibility readings. The final comparison uses unrounded fractions.",
+      "references": [
+        {
+          "label": "Mercenaries, commerce raiding and the possible trade agreement",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "Which exports earn income",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Income"
+        },
+        {
+          "label": "How access weights the share of equal exporters",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Accessibility"
+        },
+        {
+          "label": "Limits on industry slots",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Buildings"
+        },
+        {
+          "label": "The cost of running a second industry",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "persean-league",
-      "title": "Persean League",
-      "summary": "The Persean League is midline doctrine and political opposition to Hegemony control.",
+      "title": "Persean League Blockade",
+      "summary": "Blockaded costs 60 percentage points of accessibility. Check which imports still fit before spending credits on a port upgrade.",
       "stats": [
-        "Midline ships",
-        "Trade",
-        "League worlds",
-        "Mixed fleets",
-        "Diplomacy"
+        "System blockade",
+        "−60 points of access",
+        "Stockpile options",
+        "League membership"
       ],
       "tags": [
-        "Midline ships",
-        "Trade",
-        "League worlds",
-        "Mixed fleets",
-        "Diplomacy",
-        "factions",
-        "Persean League"
+        "System blockade",
+        "−60 points of access",
+        "Stockpile options",
+        "League membership",
+        "How much can you import during a blockade?",
+        "Can a colony still bring in five units?",
+        "Would a Waystation help?",
+        "Fight the blockade or join the League?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The Persean League is midline doctrine and political opposition to Hegemony control.</p>"
+          "h": "How much can you import during a blockade?",
+          "body": "<p>The Persean League targets growing colonies with a system blockade. If the Blockaded condition appears, read the current accessibility. Use that number directly if it already includes the penalty.</p><p>For trade with other factions, count one unit of capacity per ten full percentage points of accessibility. Round down. Trade within your own faction gets five more units. These limits apply separately to each commodity, both coming in and going out.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Midline ships",
-            "Trade",
-            "League worlds",
-            "Mixed fleets",
-            "Diplomacy"
-          ]
+          "h": "Can a colony still bring in five units?",
+          "body": "<p>Start at 105% accessibility before the blockade. Losing 60 points leaves 45%. Your import limit from other factions falls from ten units to four. If you need five units of one commodity from outside your faction, you are one short.</p><p>The same colony can still bring in up to nine units per commodity from your own faction. Check whether another colony of yours can supply the goods. Capacity alone cannot fill the order.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Would a Waystation help?",
+          "body": "<p>A Waystation adds ten accessibility points. In this example it would take 45% to 55%, enough for five units from outside your faction. At 39% the same addition only gets you to 49%, still one point below the 50% you need.</p><p>For an immediate shortage, look at the resource stockpile. If it holds the right goods, enable <strong>Use stockpiles during shortages</strong>. The setting starts off. Personal storage is separate. Compare the remaining gap with the <a href=\"/colonies/hazard-rating/\">monthly cost of another building</a>.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Fight the blockade or join the League?",
+          "body": "<p>Defeating the fleets and joining the League are two ways to resolve the crisis. Established Polity and League Development Programs each give ten extra points of accessibility. You get one of these bonuses on your colonies.</p><p>If your original 105% was unchanged apart from the blockade, removing the penalty and applying one bonus leaves 115%. That supports eleven units per commodity in trade with other factions. The access bonus alone gives you no reason to favor membership. Read the terms before deciding whether to join.</p>"
         }
       ],
       "related": [
         {
-          "label": "Midline ships",
-          "href": "/factions"
+          "label": "Identify other trade threats",
+          "href": "/colonies/colony-threats/"
         },
         {
-          "label": "Trade",
-          "href": "/factions"
+          "label": "Compare sites for imports",
+          "href": "/colonies/best-colony-locations/"
         },
         {
-          "label": "League worlds",
-          "href": "/factions"
+          "label": "Estimate building upkeep",
+          "href": "/colonies/hazard-rating/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. The 105% starting value excludes the blockade and any new Waystation. The resolution example assumes no new building.",
+      "references": [
+        {
+          "label": "League pressure, resolution and colony conditions",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "Trade capacity and accessibility modifiers",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Accessibility"
+        },
+        {
+          "label": "Stockpiles, storage and shortages",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Resources"
+        },
+        {
+          "label": "Monthly upkeep and changes to local supply",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        }
       ]
     },
     {

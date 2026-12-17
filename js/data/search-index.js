@@ -461,48 +461,51 @@
       ]
     },
     {
-      "title": "Hegemony",
+      "title": "Hegemony AI Inspections",
       "slug": "/factions/hegemony/",
       "category": "factions",
-      "summary": "The Hegemony is armored doctrine, inspections, low-tech fleets and old Domain authority.",
+      "summary": "The Hegemony targets colony AI use. Count defeated inspection groups, then weigh the value of installing your next core against turning it in.",
       "tags": [
-        "Low-tech ships",
-        "Heavy armor",
-        "AI inspections",
-        "Military markets",
-        "Hostility risk",
-        "factions",
-        "Hegemony"
+        "AI core use",
+        "Inspection fleets",
+        "Three sets to defeat",
+        "Core rewards",
+        "What ends AI inspections?",
+        "Where is the AI interest coming from?",
+        "Should you turn in a spare Beta core?",
+        "How long would the core take to earn that much?"
       ]
     },
     {
-      "title": "Tri-Tachyon",
+      "title": "Tri-Tachyon Commerce Raiding",
       "slug": "/factions/tri-tachyon/",
       "category": "factions",
-      "summary": "Tri-Tachyon favors high-tech ships, advanced markets and corporate deniability.",
+      "summary": "Disrupt Tri-Tachyon trade to end the crisis. Then compare the effect of a trade agreement and a second exporter on your share of the market.",
       "tags": [
-        "High-tech ships",
-        "Energy weapons",
-        "Phase ships",
-        "AI cores",
-        "Markets",
-        "factions",
-        "Tri-Tachyon"
+        "Export competition",
+        "Mercenary raids",
+        "Trade agreement",
+        "Market share",
+        "Why is Tri-Tachyon after your colonies?",
+        "What if the mercenary raid is over?",
+        "Will a trade agreement increase your market share?",
+        "Should you build another copy of that industry?"
       ]
     },
     {
-      "title": "Persean League",
+      "title": "Persean League Blockade",
       "slug": "/factions/persean-league/",
       "category": "factions",
-      "summary": "The Persean League is midline doctrine and political opposition to Hegemony control.",
+      "summary": "Blockaded costs 60 percentage points of accessibility. Check which imports still fit before spending credits on a port upgrade.",
       "tags": [
-        "Midline ships",
-        "Trade",
-        "League worlds",
-        "Mixed fleets",
-        "Diplomacy",
-        "factions",
-        "Persean League"
+        "System blockade",
+        "−60 points of access",
+        "Stockpile options",
+        "League membership",
+        "How much can you import during a blockade?",
+        "Can a colony still bring in five units?",
+        "Would a Waystation help?",
+        "Fight the blockade or join the League?"
       ]
     },
     {

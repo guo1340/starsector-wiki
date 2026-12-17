@@ -135,7 +135,10 @@
       '/colonies/hazard-rating': 'Compare upkeep at the same colony size. Larger colonies pay more for their buildings.',
       '/colonies/industries': 'Keep a slot open if you plan to upgrade Patrol HQ to Military Base.',
       '/colonies/ai-cores': 'Compare upkeep bills before installing a Beta core. A quarter of a larger bill saves more credits.',
-      '/colonies/colony-threats': 'Read the alert before leaving port. A local pirate base and a faction crisis need different responses.'
+      '/colonies/colony-threats': 'Read the alert before leaving port. A local pirate base and a faction crisis need different responses.',
+      '/factions/hegemony': 'Count defeated inspection groups. One inspection can cost the Hegemony several ships.',
+      '/factions/persean-league': 'Check the current accessibility first. The displayed value may already include the blockade.',
+      '/factions/tri-tachyon': 'Compare both ports after a trade deal. Your competitor gains accessibility too.'
     }[route()];
     const tx = onFleetPage() ? 'Enter the full trip time. An extra day at your destination still counts toward the supply budget.'
       : colonyTip || D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
