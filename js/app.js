@@ -138,7 +138,10 @@
       '/colonies/colony-threats': 'Read the alert before leaving port. A local pirate base and a faction crisis need different responses.',
       '/factions/hegemony': 'Count defeated inspection groups. One inspection can cost the Hegemony several ships.',
       '/factions/persean-league': 'Check the current accessibility first. The displayed value may already include the blockade.',
-      '/factions/tri-tachyon': 'Compare both ports after a trade deal. Your competitor gains accessibility too.'
+      '/factions/tri-tachyon': 'Compare both ports after a trade deal. Your competitor gains accessibility too.',
+      '/factions/sindrian-diktat': 'Apply the 25% reward to fuel exports alone. A full stockpile can come from a Waystation.',
+      '/factions/luddic-church': 'Check whether the stability on screen already includes Recent Unrest before you subtract any points.',
+      '/factions/luddic-path': 'Count local interest again if you appoint an Alpha administrator. The appointment adds ten points.'
     }[route()];
     const tx = onFleetPage() ? 'Enter the full trip time. An extra day at your destination still counts toward the supply budget.'
       : colonyTip || D.transmissions[Math.floor(Math.random() * D.transmissions.length)];

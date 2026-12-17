@@ -554,9 +554,18 @@ code { background: #03080d; border: 1px solid var(--line); color: var(--orange2)
 }
 @media (max-width: 760px) {
   .command-top { grid-template-columns: 1fr auto; gap: 10px; }
+  .menu-toggle { grid-area: 1 / 2; }
   .sector-search { grid-column: 1 / -1; }
   .command-grid { display: block; padding: 12px; }
-  .sector-index { display: none; position: fixed; left: 10px; right: 10px; top: 104px; z-index: 90; }
+  .sector-index {
+    display: none;
+    position: fixed;
+    inset: 120px 10px 10px;
+    align-self: stretch;
+    max-height: none;
+    z-index: 70;
+    background: #09141f;
+  }
   .sector-index.open { display: block; }
   .sector-hero { min-height: 560px; }
   .hero-copy { padding: 38px 22px; }

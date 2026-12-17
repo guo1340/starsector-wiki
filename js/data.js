@@ -2688,223 +2688,271 @@ window.WikiData = {
     {
       "category": "factions",
       "id": "sindrian-diktat",
-      "title": "Sindrian Diktat",
-      "summary": "The Diktat is fuel politics, propaganda and bright-orange military pride.",
+      "title": "Sindrian Diktat Fuel Crisis",
+      "summary": "Choose a Waystation for fleet refueling. If you export fuel, estimate what defeating the Diktat expedition could add to your income.",
       "stats": [
-        "Fuel production",
-        "Sindria",
-        "Lions Guard",
-        "Energy weapons",
-        "Relations"
+        "Fuel Production",
+        "Waystation",
+        "Export income",
+        "Saturation bombardment"
       ],
       "tags": [
-        "Fuel production",
-        "Sindria",
-        "Lions Guard",
-        "Energy weapons",
-        "Relations",
-        "factions",
-        "Sindrian Diktat"
+        "Fuel Production",
+        "Waystation",
+        "Export income",
+        "Saturation bombardment",
+        "Do you just need a refueling stop?",
+        "Read the output before expanding",
+        "Which fleet earns the reward?",
+        "Is the defense worth the cost?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The Diktat is fuel politics, propaganda and bright-orange military pride.</p>"
+          "h": "Do you just need a refueling stop?",
+          "body": "<p>A Waystation stockpiles fuel even on a world with no Fuel Production. Check how much is available before you <a href=\"/beginner-guides/supply-fuel-basics/\">budget the return trip</a>. Taking stockpiled fuel for your fleet normally costs its full market value on your monthly account. If you deposited fuel yourself, you can take back that amount without paying for it again, provided the colony hasn’t used it.</p><p>The Diktat objects to competing fuel production. Seeing fuel in your stockpile tells you little about whether this colony is a producer.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Fuel production",
-            "Sindria",
-            "Lions Guard",
-            "Energy weapons",
-            "Relations"
-          ]
+          "h": "Read the output before expanding",
+          "body": "<p>Base Fuel Production equals colony size minus two. A size 5 colony produces three economic units. On a world without an atmosphere, installing a Synchrotron Core adds three more, bringing that example to six. Assume full inputs and no other production modifiers.</p><p>Use the production figure to compare industries. To forecast revenue, check export income separately. Accessibility affects how much of the market you reach, so doubling output alone cannot promise twice the credits.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Which fleet earns the reward?",
+          "body": "<p>If the Sindrian Diktat launches its major colony attack, the threat is saturation bombardment. Defeating the attacking fleets resolves that crisis and increases income from fuel exports by 25%. Look for the Diktat attack in your <a href=\"/colonies/colony-threats/\">colony warnings</a> before counting on the bonus.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Is the defense worth the cost?",
+          "body": "<p>Suppose fuel exports earn 24,000 credits a month and other income adds 16,000. One quarter of the fuel earnings adds 6,000. Monthly income rises from 40,000 to 46,000 before upkeep, assuming nothing else changes.</p><p>If you spent 30,000 extra credits on the defense, the bonus alone would cover that after five full months. At zero fuel exports, it adds nothing. Consider the danger to the colony separately when deciding whether to send your fleet.</p>"
         }
       ],
       "related": [
         {
-          "label": "Fuel production",
-          "href": "/factions"
+          "label": "Estimate fuel for both legs",
+          "href": "/beginner-guides/supply-fuel-basics/"
         },
         {
-          "label": "Sindria",
-          "href": "/factions"
+          "label": "Check industry slots",
+          "href": "/colonies/industries/"
         },
         {
-          "label": "Lions Guard",
-          "href": "/factions"
+          "label": "Compare monthly upkeep",
+          "href": "/colonies/hazard-rating/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Starsector 0.98.5a, normal campaign. Fuel production and the reward for defeating an active Diktat expedition. No story outcomes or fixed crisis threshold assumed.",
+      "references": [
+        {
+          "label": "Waystation supplies and stockpile charges",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Resources"
+        },
+        {
+          "label": "Base fuel output and the Synchrotron Core",
+          "url": "https://starsector.wiki.gg/wiki/Fuel"
+        },
+        {
+          "label": "Colony size and industry output",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_size"
+        },
+        {
+          "label": "Accessibility and market share",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Accessibility"
+        },
+        {
+          "label": "Faction triggers, attacks and rewards",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "Which activities earn export income",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Income"
+        },
+        {
+          "label": "Monthly building expenses",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        },
+        {
+          "label": "Alexander Mosolov on the 0.98.5a RC10 hotfix",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "luddic-church",
-      "title": "Luddic Church",
-      "summary": "The Luddic Church fields rugged low-tech fleets and ideological gravity.",
+      "title": "Luddic Church Takeover",
+      "summary": "Check for Luddic Majority on the threatened colony. Defeating the Church takeover fleets doubles the benefits of that condition.",
       "stats": [
-        "Low tech",
-        "Faith",
-        "Pilgrimage worlds",
-        "Relations",
-        "Doctrine"
+        "Luddic Majority",
+        "Takeover fleets",
+        "Stability",
+        "Recent Unrest"
       ],
       "tags": [
-        "Low tech",
-        "Faith",
-        "Pilgrimage worlds",
-        "Relations",
-        "Doctrine",
-        "factions",
-        "Luddic Church"
+        "Luddic Majority",
+        "Takeover fleets",
+        "Stability",
+        "Recent Unrest",
+        "Which warning did you get?",
+        "Can your patrols handle it?",
+        "How much income is at risk?",
+        "What counts as victory?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The Luddic Church fields rugged low-tech fleets and ideological gravity.</p>"
+          "h": "Which warning did you get?",
+          "body": "<p>A Church takeover concerns a player colony with Luddic Majority. Match the faction and target on the warning before you redirect your fleet. For a notice about sleeper cells or supplies for cell sabotage, check the <a href=\"/factions/luddic-path/\">Luddic Path</a>. A cell warning alone gives you no reason to hunt for a Church expedition.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Low tech",
-            "Faith",
-            "Pilgrimage worlds",
-            "Relations",
-            "Doctrine"
-          ]
+          "h": "Can your patrols handle it?",
+          "body": "<p>Check your relations with the approaching faction. Colony patrols attack hostile fleets, but they can let a crisis fleet from a non-hostile faction pass. Nearby patrols can join when you engage. If the Church is still neutral, plan for your own fleet to start the fight.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "How much income is at risk?",
+          "body": "<p>Read current stability before adding up penalties. Each point of Recent Unrest costs one stability. Each point of stability below five cuts income by 20% of the amount before that penalty.</p><p>For example, a colony at five stability earns 50,000 credits a month before upkeep. With two new points of unrest and no other changes, stability falls to three. The 40% cut costs 20,000 credits a month. At four stability the loss would be 10,000. If the display already shows three with the unrest included, use three as it stands.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "What counts as victory?",
+          "body": "<p>Restoring stability can reduce the income loss. To earn the Church reward, defeat the takeover fleets. The doubling applies to the benefits from Luddic Majority. Compare those bonuses before and after the battle. The reward specifies no fixed increase to total colony income.</p>"
         }
       ],
       "related": [
         {
-          "label": "Low tech",
-          "href": "/factions"
+          "label": "Calculate Pather interest",
+          "href": "/factions/luddic-path/"
         },
         {
-          "label": "Faith",
-          "href": "/factions"
+          "label": "Identify a colony threat",
+          "href": "/colonies/colony-threats/"
         },
         {
-          "label": "Pilgrimage worlds",
-          "href": "/factions"
+          "label": "Separate income from upkeep",
+          "href": "/colonies/hazard-rating/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Starsector 0.98.5a, normal campaign. An existing Luddic Majority and a Church takeover warning. The unrest example assumes two new points and makes no prediction about the expedition’s timing.",
+      "references": [
+        {
+          "label": "Faction triggers, attacks and rewards",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "Cell thresholds, local interest and base support",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Luddic_Path_cells"
+        },
+        {
+          "label": "Which fleets patrols engage",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Fleets"
+        },
+        {
+          "label": "Stability factors and income penalties",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Stability"
+        },
+        {
+          "label": "Monthly building expenses",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        },
+        {
+          "label": "Alexander Mosolov on the 0.98.5a RC10 hotfix",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "luddic-path",
-      "title": "Luddic Path",
-      "summary": "The Luddic Path is asymmetric pressure, cells, raids and colony disruption.",
+      "title": "Luddic Path Cell Thresholds",
+      "summary": "Count Pather interest per colony. The usual cell threshold rises from seven to fourteen after you defeat the Path’s major attack.",
       "stats": [
-        "Pather cells",
-        "Raids",
-        "Low-tech ships",
-        "Colony threat",
-        "Hostility"
+        "Pather interest",
+        "Sleeper cells",
+        "AI cores",
+        "Base support"
       ],
       "tags": [
-        "Pather cells",
-        "Raids",
-        "Low-tech ships",
-        "Colony threat",
-        "Hostility",
-        "factions",
-        "Luddic Path"
+        "Pather interest",
+        "Sleeper cells",
+        "AI cores",
+        "Base support",
+        "Can this colony take one more core?",
+        "What does an active cell change?",
+        "Trace the supply route",
+        "Why can cells return after victory?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The Luddic Path is asymmetric pressure, cells, raids and colony disruption.</p>"
+          "h": "Can this colony take one more core?",
+          "body": "<p>Suppose you have an Alpha core in one building and a Beta in another. They add four and two points of Pather interest. With no other sources, that colony sits at six. A Gamma in a third building adds one and reaches the usual seven-point threshold for a cell.</p><p>If a second colony has no interest, installing that Gamma there leaves the two colonies at six and one. Neither reaches seven on its own. Check both colonies for other sources first. Mining adds one point, so a mine on the first world would put it at seven even without the Gamma.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Pather cells",
-            "Raids",
-            "Low-tech ships",
-            "Colony threat",
-            "Hostility"
-          ]
+          "h": "What does an active cell change?",
+          "body": "<p>A sleeper cell has no immediate effect on local operations. An active cell costs one stability and can attempt sabotage with supplies from a Path base. If the warning names a <a href=\"/factions/luddic-church/\">Luddic Church takeover</a>, check Luddic Majority instead.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Trace the supply route",
+          "body": "<p>Inspect the flight plan of a suspected smuggler near the affected colony. Following it can lead you to the supporting base. Intercepting one shipment can interrupt delivery, but the base can send another. Destroying that base disrupts the cells it supports. Other bases can still appear.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Why can cells return after victory?",
+          "body": "<p>Defeating the Path’s major bombardment attack doubles the threshold. The same seven points now fall short by seven. An Alpha administrator alone adds ten, leaving room for three more points before a cell becomes possible. A separate Alpha in a building adds four and reaches fourteen.</p><p>Review <a href=\"/colonies/ai-cores/\">where each core will serve</a> before making the appointment. An Alpha that has governed for some time can become unsafe to remove.</p>"
         }
       ],
       "related": [
         {
-          "label": "Pather cells",
-          "href": "/factions"
+          "label": "Compare core assignments",
+          "href": "/colonies/ai-cores/"
         },
         {
-          "label": "Raids",
-          "href": "/factions"
+          "label": "Read a Church warning",
+          "href": "/factions/luddic-church/"
         },
         {
-          "label": "Low-tech ships",
-          "href": "/factions"
+          "label": "Check for an AI inspection",
+          "href": "/factions/hegemony/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Starsector 0.98.5a, normal campaign. Player colonies without a special agreement with the Path. Count all local sources before comparing with the threshold. No mission spoilers.",
+      "references": [
+        {
+          "label": "Cell thresholds, local interest and base support",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Luddic_Path_cells"
+        },
+        {
+          "label": "Interest from each building core and an administrator",
+          "url": "https://starsector.wiki.gg/wiki/AI_core#Types"
+        },
+        {
+          "label": "One core per building and faction interest",
+          "url": "https://starsector.wiki.gg/wiki/Colony#AI_cores"
+        },
+        {
+          "label": "Faction triggers, attacks and rewards",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "Risks of replacing an Alpha administrator",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Administrator"
+        },
+        {
+          "label": "Stability factors and income penalties",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Stability"
+        },
+        {
+          "label": "Alexander Mosolov on the 0.98.5a RC10 hotfix",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o"
+        }
       ]
     },
     {

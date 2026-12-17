@@ -509,48 +509,51 @@
       ]
     },
     {
-      "title": "Sindrian Diktat",
+      "title": "Sindrian Diktat Fuel Crisis",
       "slug": "/factions/sindrian-diktat/",
       "category": "factions",
-      "summary": "The Diktat is fuel politics, propaganda and bright-orange military pride.",
+      "summary": "Choose a Waystation for fleet refueling. If you export fuel, estimate what defeating the Diktat expedition could add to your income.",
       "tags": [
-        "Fuel production",
-        "Sindria",
-        "Lions Guard",
-        "Energy weapons",
-        "Relations",
-        "factions",
-        "Sindrian Diktat"
+        "Fuel Production",
+        "Waystation",
+        "Export income",
+        "Saturation bombardment",
+        "Do you just need a refueling stop?",
+        "Read the output before expanding",
+        "Which fleet earns the reward?",
+        "Is the defense worth the cost?"
       ]
     },
     {
-      "title": "Luddic Church",
+      "title": "Luddic Church Takeover",
       "slug": "/factions/luddic-church/",
       "category": "factions",
-      "summary": "The Luddic Church fields rugged low-tech fleets and ideological gravity.",
+      "summary": "Check for Luddic Majority on the threatened colony. Defeating the Church takeover fleets doubles the benefits of that condition.",
       "tags": [
-        "Low tech",
-        "Faith",
-        "Pilgrimage worlds",
-        "Relations",
-        "Doctrine",
-        "factions",
-        "Luddic Church"
+        "Luddic Majority",
+        "Takeover fleets",
+        "Stability",
+        "Recent Unrest",
+        "Which warning did you get?",
+        "Can your patrols handle it?",
+        "How much income is at risk?",
+        "What counts as victory?"
       ]
     },
     {
-      "title": "Luddic Path",
+      "title": "Luddic Path Cell Thresholds",
       "slug": "/factions/luddic-path/",
       "category": "factions",
-      "summary": "The Luddic Path is asymmetric pressure, cells, raids and colony disruption.",
+      "summary": "Count Pather interest per colony. The usual cell threshold rises from seven to fourteen after you defeat the Path’s major attack.",
       "tags": [
-        "Pather cells",
-        "Raids",
-        "Low-tech ships",
-        "Colony threat",
-        "Hostility",
-        "factions",
-        "Luddic Path"
+        "Pather interest",
+        "Sleeper cells",
+        "AI cores",
+        "Base support",
+        "Can this colony take one more core?",
+        "What does an active cell change?",
+        "Trace the supply route",
+        "Why can cells return after victory?"
       ]
     },
     {
