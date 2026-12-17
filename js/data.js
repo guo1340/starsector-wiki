@@ -3258,223 +3258,271 @@ window.WikiData = {
     {
       "category": "colonies",
       "id": "industries",
-      "title": "Industries",
-      "summary": "Industries define colony identity, exports and what enemies care about.",
+      "title": "How Many Industries Can a Colony Support?",
+      "summary": "A size 3 colony has one industry slot. Patrol HQ leaves it free, but upgrading to a Military Base uses a slot. Plan your next two builds together.",
       "stats": [
-        "Farming",
-        "Mining",
-        "Fuel Production",
-        "Heavy Industry",
-        "Commerce"
+        "Size 3 · one slot",
+        "Size 4 · two slots",
+        "Size 5 · three slots",
+        "Size 6 · four slots"
       ],
       "tags": [
-        "Farming",
-        "Mining",
-        "Fuel Production",
-        "Heavy Industry",
-        "Commerce",
-        "colonies",
-        "Industries"
+        "Size 3 · one slot",
+        "Size 4 · two slots",
+        "Size 5 · three slots",
+        "Size 6 · four slots",
+        "Count industry slots before spending credits",
+        "Can you keep Mining and add a Military Base?",
+        "Check stability before choosing Commerce",
+        "What if every slot is occupied?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Industries define colony identity, exports and what enemies care about.</p>"
+          "h": "Count industry slots before spending credits",
+          "body": "<p>Subtract two from colony size to get the industry limit. Then subtract the industries already operating. Structures such as Patrol HQ use no industry slot, although they still cost credits each month. Commerce and Military Base count even if you built them for trade or defense.</p><p>When choosing your first export, check the full survey for deposits and compare <a href=\"/colonies/best-colony-locations/\">accessibility at each site</a>. High production alone cannot tell you how much you can export. Check <a href=\"/colonies/hazard-rating/\">hazard and upkeep</a> before committing to a building bill.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Farming",
-            "Mining",
-            "Fuel Production",
-            "Heavy Industry",
-            "Commerce"
-          ]
+          "h": "Can you keep Mining and add a Military Base?",
+          "body": "<p>Suppose a size 3 colony already has Mining and Patrol HQ. Mining fills the only industry slot. The headquarters can still send out two light patrols. Keep it while you wait for growth if you want to retain the mine.</p><p>At size 4, you have two slots in total. Upgrading Patrol HQ to Military Base uses the second and gives you larger patrols. Adding Commerce as well would take three slots. You can keep Mining and choose one of those projects now, then revisit the other at size 5.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Check stability before choosing Commerce",
+          "body": "<p>Commerce gives you an open market where normal tariffs apply. It also costs three stability. If you start at seven and nothing else changes, you drop to four. That puts you one point below five, where the stability penalty cuts income by 20%.</p><p>Starting at eight would leave five, avoiding that penalty. These figures isolate stability. Compare the full income and upkeep figures before deciding whether the extra market pays for itself.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "What if every slot is occupied?",
+          "body": "<p>At size 6, four industries fill the normal limit. If your immediate goal is lower running costs, compare the upkeep on the buildings you already have. A <a href=\"/colonies/ai-cores/\">Beta core</a> can reduce one building’s upkeep without a new industry, though using it attracts faction attention.</p><p>For defense, check which fleet is approaching. Patrols can attack hostiles, but they can let a crisis fleet from a non-hostile faction pass. Review the <a href=\"/colonies/colony-threats/\">colony warning</a> before giving up a productive slot for stronger patrols.</p>"
         }
       ],
       "related": [
         {
-          "label": "Farming",
-          "href": "/colonies"
+          "label": "Estimate monthly upkeep",
+          "href": "/colonies/hazard-rating/"
         },
         {
-          "label": "Mining",
-          "href": "/colonies"
+          "label": "Compare building cores",
+          "href": "/colonies/ai-cores/"
         },
         {
-          "label": "Fuel Production",
-          "href": "/colonies"
+          "label": "Identify the threat",
+          "href": "/colonies/colony-threats/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. The mine and patrol sequence is an example. The Commerce comparison isolates the stability penalty.",
+      "references": [
+        {
+          "label": "Industry slots and structures by colony size",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Buildings"
+        },
+        {
+          "label": "Patrol HQ, upgrades and response to hostile fleets",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Fleets"
+        },
+        {
+          "label": "Commerce and the colony market",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Resources"
+        },
+        {
+          "label": "Stability modifiers and income penalties",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Stability"
+        },
+        {
+          "label": "Building costs and core discounts",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        },
+        {
+          "label": "How trade capacity limits exports",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Accessibility"
+        },
+        {
+          "label": "Deposits and full surveys",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        }
       ]
     },
     {
       "category": "colonies",
       "id": "ai-cores",
-      "title": "AI Cores",
-      "summary": "AI cores are profit, efficiency and Hegemony attention bundled together.",
+      "title": "Gamma, Beta or Alpha Core for a Colony?",
+      "summary": "Start with the building’s problem. A Gamma core reduces demand, a Beta also cuts upkeep by 25%, and an Alpha adds a bonus specific to that building.",
       "stats": [
-        "Alpha cores",
-        "Beta cores",
-        "Gamma cores",
-        "Inspections",
-        "Risk"
+        "One core per building",
+        "Gamma · lower demand",
+        "Beta · lower upkeep too",
+        "Alpha · building bonus"
       ],
       "tags": [
-        "Alpha cores",
-        "Beta cores",
-        "Gamma cores",
-        "Inspections",
-        "Risk",
-        "colonies",
-        "AI Cores"
+        "One core per building",
+        "Gamma · lower demand",
+        "Beta · lower upkeep too",
+        "Alpha · building bonus",
+        "How AI cores affect a shortage",
+        "Where does a Beta core save more?",
+        "Decide what the Alpha is for",
+        "Check Luddic Path interest before installing"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>AI cores are profit, efficiency and Hegemony attention bundled together.</p>"
+          "h": "How AI cores affect a shortage",
+          "body": "<p>Suppose an industry demands four units of one input and three of another. A Gamma core lowers those demands to three and two. If you already supply three and two, that closes both gaps. A Beta or Alpha gives the same demand reduction. Only one core fits in the building.</p><p>Check the other <a href=\"/colonies/industries/\">industries on the colony</a> before committing a Beta or Alpha here. If all you needed was that last unit of each input, a Gamma does the job.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Alpha cores",
-            "Beta cores",
-            "Gamma cores",
-            "Inspections",
-            "Risk"
-          ]
+          "h": "Where does a Beta core save more?",
+          "body": "<p>Compare two monthly upkeep bills before core discounts. At 12,000 credits, a Beta saves 3,000 and leaves 9,000. At 4,000 credits it saves 1,000 and leaves 3,000. With only one Beta, the more expensive building saves you 2,000 more per month.</p><p>This comparison holds <a href=\"/colonies/hazard-rating/\">hazard</a> and other discounts fixed. Recheck the colony total after installation. Changing input demand can change the share supplied by your own faction, which affects upkeep across the colony.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Decide what the Alpha is for",
+          "body": "<p>An Alpha in a building keeps the demand and upkeep benefits and adds a special effect. For example, an Alpha in a Spaceport adds 20 percentage points of accessibility. Check whether trade capacity is limiting your exports before using it there.</p><p>Appointing an Alpha as colony administrator is a separate choice. It draws no salary and has Industrial Planning and Hypercognition. After it has governed for a while, removal can have consequences. Avoid treating that appointment as a short trial.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Check Luddic Path interest before installing",
+          "body": "<p>For building installations, a Gamma adds one point of Pather interest, a Beta adds two and an Alpha adds four. An Alpha administrator adds ten. All of these uses also attract Hegemony attention.</p><p>Suppose this colony has five points of Pather interest before you add a core to a building that has none. Gamma takes it to six. Beta takes it to seven, the usual threshold for a cell before you defeat the major Luddic Path attack. That threshold concerns local cells. For Hegemony inspections, check the separate <a href=\"/colonies/colony-threats/\">colony crisis warning</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Alpha cores",
-          "href": "/colonies"
+          "label": "Choose the next industry",
+          "href": "/colonies/industries/"
         },
         {
-          "label": "Beta cores",
-          "href": "/colonies"
+          "label": "Check faction threats",
+          "href": "/colonies/colony-threats/"
         },
         {
-          "label": "Gamma cores",
-          "href": "/colonies"
+          "label": "Check operating costs",
+          "href": "/colonies/hazard-rating/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. Colony buildings and administrators only. The input quantities, upkeep bills and starting interest are examples.",
+      "references": [
+        {
+          "label": "Individual core bonuses and faction interest",
+          "url": "https://starsector.wiki.gg/wiki/AI_core#Types"
+        },
+        {
+          "label": "One installation per building and cumulative benefits",
+          "url": "https://starsector.wiki.gg/wiki/Colony#AI_cores"
+        },
+        {
+          "label": "Direct discount and the in-faction supply share",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Upkeep"
+        },
+        {
+          "label": "Spaceport bonus and export capacity",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Accessibility"
+        },
+        {
+          "label": "Administrator skills, salary and removal risk",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Administrator"
+        },
+        {
+          "label": "Interest by source and cell thresholds",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Luddic_Path_cells"
+        },
+        {
+          "label": "Hegemony inspection trigger",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        }
       ]
     },
     {
       "category": "colonies",
       "id": "colony-threats",
-      "title": "Colony Threats",
-      "summary": "Colonies invite pirates, Pathers, inspections and expedition pressure.",
+      "title": "Colony Threats and Crisis Warnings",
+      "summary": "Check which warning you have. A lost convoy, a local pirate base, an active Pather cell and a faction crisis call for different responses.",
       "stats": [
-        "Pirates",
-        "Pather cells",
-        "Raids",
-        "Expeditions",
-        "Defenses"
+        "Shipping Disruption · lost trade",
+        "Pirate Activity · check the bar",
+        "Active cell · −1 stability",
+        "Crisis · identify the faction"
       ],
       "tags": [
-        "Pirates",
-        "Pather cells",
-        "Raids",
-        "Expeditions",
-        "Defenses",
-        "colonies",
-        "Colony Threats"
+        "Shipping Disruption · lost trade",
+        "Pirate Activity · check the bar",
+        "Active cell · −1 stability",
+        "Crisis · identify the faction",
+        "Shipping Disruption or Pirate Activity?",
+        "Find out whether a Pather cell is active",
+        "Read the faction warning before sending your fleet",
+        "Did the warning name a territorial claim?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Colonies invite pirates, Pathers, inspections and expedition pressure.</p>"
+          "h": "Shipping Disruption or Pirate Activity?",
+          "body": "<p>If you see Shipping Disruption, check for a temporary loss of accessibility and shortages after a convoy was destroyed. Look at the colony resource stockpile. If it contains the missing goods, the “Use stockpiles during shortages” option can help cover the gap. It starts switched off.</p><p>Pirate Activity is another clue. A nearby base can lower both stability and accessibility. Check Intel for the base. If its location is unknown, visit the dockside bar on an affected colony. A grizzled spacer may tell you where it is for free.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Pirates",
-            "Pather cells",
-            "Raids",
-            "Expeditions",
-            "Defenses"
-          ]
+          "h": "Find out whether a Pather cell is active",
+          "body": "<p>A sleeper cell has no immediate effect. An active cell costs one stability and can attempt sabotage with supplies from a Luddic Path base. If stability was five, that one-point loss takes it to four and triggers a 20% income penalty from stability alone.</p><p>At the affected market’s dockside bar, look for a Pather who can identify the base system for 10,000 credits. Intercepting smugglers can interrupt supplies, but the base can send more. Review your <a href=\"/colonies/ai-cores/\">installed cores</a> and other sources of local interest as well.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Read the faction warning before sending your fleet",
+          "body": "<p>Watch for the faction selected at 500 crisis points. The next major milestone is 600. At 540 points you are 60 points from that mark. This is a progress gap, so use the event details for timing.</p><ul><li><strong>Hegemony.</strong> Check AI use and look for inspection fleets.</li><li><strong>Persean League.</strong> Check for a system blockade as your colonies grow.</li><li><strong>Tri-Tachyon.</strong> Check for mercenary raids and attacks on trade linked to competition in commodity markets.</li></ul><p>Local patrols may ignore crisis fleets from non-hostile factions. Before upgrading a <a href=\"/colonies/industries/\">Patrol HQ</a>, check who is actually approaching.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Did the warning name a territorial claim?",
+          "body": "<p>Another faction can send a territorial expedition if you settle in its claimed system. The <a href=\"/colonies/colony-setup-guide/\">founding screen</a> warns you about a claim. If you have yet to settle, compare an unclaimed system before committing your crew.</p><p>A commission with the claimant prevents these expeditions. They also stop at colony size 5. That protection applies to territorial expeditions only. Keep monitoring other faction crises and local activity.</p>"
         }
       ],
       "related": [
         {
-          "label": "Pirates",
-          "href": "/colonies"
+          "label": "Review AI use",
+          "href": "/colonies/ai-cores/"
         },
         {
-          "label": "Pather cells",
-          "href": "/colonies"
+          "label": "Compare patrol upgrades",
+          "href": "/colonies/industries/"
         },
         {
-          "label": "Raids",
-          "href": "/colonies"
+          "label": "Check before settling",
+          "href": "/colonies/colony-setup-guide/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. The stability and crisis readings are examples. No fixed attack date is assumed.",
+      "references": [
+        {
+          "label": "Pirate bases, bar leads and shipping disruption",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Pirates"
+        },
+        {
+          "label": "Resource stockpiles during shortages",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Resources"
+        },
+        {
+          "label": "Cell states, supply routes and locating the base",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Luddic_Path_cells"
+        },
+        {
+          "label": "Income effects of lost stability",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Stability"
+        },
+        {
+          "label": "Progress milestones and faction responses",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis"
+        },
+        {
+          "label": "Limits of patrol intervention",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Fleets"
+        },
+        {
+          "label": "System claims, commissions and size limits",
+          "url": "https://starsector.wiki.gg/wiki/Colony#Territorial_expeditions"
+        }
       ]
     },
     {

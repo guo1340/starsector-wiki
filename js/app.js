@@ -132,7 +132,10 @@
     const colonyTip = {
       '/colonies/colony-setup-guide': 'Check your supplies again after the full survey. Keep enough for your fleet to make it home.',
       '/colonies/best-colony-locations': 'Compare both sites with the same port. Then check how much ore each could export.',
-      '/colonies/hazard-rating': 'Compare upkeep at the same colony size. Larger colonies pay more for their buildings.'
+      '/colonies/hazard-rating': 'Compare upkeep at the same colony size. Larger colonies pay more for their buildings.',
+      '/colonies/industries': 'Keep a slot open if you plan to upgrade Patrol HQ to Military Base.',
+      '/colonies/ai-cores': 'Compare upkeep bills before installing a Beta core. A quarter of a larger bill saves more credits.',
+      '/colonies/colony-threats': 'Read the alert before leaving port. A local pirate base and a faction crisis need different responses.'
     }[route()];
     const tx = onFleetPage() ? 'Enter the full trip time. An extra day at your destination still counts toward the supply budget.'
       : colonyTip || D.transmissions[Math.floor(Math.random() * D.transmissions.length)];

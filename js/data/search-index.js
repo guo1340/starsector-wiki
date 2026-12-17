@@ -629,48 +629,51 @@
       ]
     },
     {
-      "title": "Industries",
+      "title": "How Many Industries Can a Colony Support?",
       "slug": "/colonies/industries/",
       "category": "colonies",
-      "summary": "Industries define colony identity, exports and what enemies care about.",
+      "summary": "A size 3 colony has one industry slot. Patrol HQ leaves it free, but upgrading to a Military Base uses a slot. Plan your next two builds together.",
       "tags": [
-        "Farming",
-        "Mining",
-        "Fuel Production",
-        "Heavy Industry",
-        "Commerce",
-        "colonies",
-        "Industries"
+        "Size 3 · one slot",
+        "Size 4 · two slots",
+        "Size 5 · three slots",
+        "Size 6 · four slots",
+        "Count industry slots before spending credits",
+        "Can you keep Mining and add a Military Base?",
+        "Check stability before choosing Commerce",
+        "What if every slot is occupied?"
       ]
     },
     {
-      "title": "AI Cores",
+      "title": "Gamma, Beta or Alpha Core for a Colony?",
       "slug": "/colonies/ai-cores/",
       "category": "colonies",
-      "summary": "AI cores are profit, efficiency and Hegemony attention bundled together.",
+      "summary": "Start with the building’s problem. A Gamma core reduces demand, a Beta also cuts upkeep by 25%, and an Alpha adds a bonus specific to that building.",
       "tags": [
-        "Alpha cores",
-        "Beta cores",
-        "Gamma cores",
-        "Inspections",
-        "Risk",
-        "colonies",
-        "AI Cores"
+        "One core per building",
+        "Gamma · lower demand",
+        "Beta · lower upkeep too",
+        "Alpha · building bonus",
+        "How AI cores affect a shortage",
+        "Where does a Beta core save more?",
+        "Decide what the Alpha is for",
+        "Check Luddic Path interest before installing"
       ]
     },
     {
-      "title": "Colony Threats",
+      "title": "Colony Threats and Crisis Warnings",
       "slug": "/colonies/colony-threats/",
       "category": "colonies",
-      "summary": "Colonies invite pirates, Pathers, inspections and expedition pressure.",
+      "summary": "Check which warning you have. A lost convoy, a local pirate base, an active Pather cell and a faction crisis call for different responses.",
       "tags": [
-        "Pirates",
-        "Pather cells",
-        "Raids",
-        "Expeditions",
-        "Defenses",
-        "colonies",
-        "Colony Threats"
+        "Shipping Disruption · lost trade",
+        "Pirate Activity · check the bar",
+        "Active cell · −1 stability",
+        "Crisis · identify the faction",
+        "Shipping Disruption or Pirate Activity?",
+        "Find out whether a Pather cell is active",
+        "Read the faction warning before sending your fleet",
+        "Did the warning name a territorial claim?"
       ]
     },
     {
