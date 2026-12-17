@@ -25,30 +25,32 @@
       "title": "How to Make Credits Fast",
       "slug": "/beginner-guides/make-credits-fast/",
       "category": "beginner-guides",
-      "summary": "Reliable credits come from low-risk contracts before you bet the fleet on bounty heroics.",
+      "summary": "Compare what you keep per campaign day, then check whether you can pay the crew before the buyer pays you. A short cargo run can beat a much larger mission reward.",
       "tags": [
-        "Survey missions",
-        "Delivery contracts",
-        "Bounties",
-        "Trading",
-        "Salvage",
-        "beginner-guides",
-        "How to Make Credits Fast"
+        "Net credits per day",
+        "Trade or exploration",
+        "Month-end cash",
+        "Break-even sale",
+        "Check which bills land first",
+        "Price a complete run",
+        "Which offer pays faster?",
+        "Set a minimum sale price"
       ]
     },
     {
       "title": "Best Starting Ships",
       "slug": "/beginner-guides/best-starting-ships/",
       "category": "beginner-guides",
-      "summary": "The best starting ships are forgiving, cheap to maintain and strong enough to teach combat without bankrupting you.",
+      "summary": "Choose a Shepherd for surveying, a Dram for extra fuel or a Hammerhead for a stronger front line. Check spare crew and running costs before adding a hull.",
       "tags": [
-        "Wolf",
-        "Hammerhead",
-        "Lasher",
-        "Condor",
-        "Wayfarer",
-        "beginner-guides",
-        "Best Starting Ships"
+        "Shepherd · survey support",
+        "Dram · fuel tanker",
+        "Hammerhead · combat",
+        "Minimum crew",
+        "A Shepherd for your first survey trip",
+        "A Dram when the tanks are too small",
+        "A Hammerhead when you need a fighting ship",
+        "Test the purchase against your crew roster"
       ]
     },
     {
@@ -70,15 +72,16 @@
       "title": "Exploration Basics",
       "slug": "/beginner-guides/exploration-basics/",
       "category": "beginner-guides",
-      "summary": "Exploration is profitable when you plan range, sensor profile and cargo space before jumping out.",
+      "summary": "Get a free preliminary survey at an uninhabited planet. Before committing supplies to a full survey, protect the fuel and supplies your fleet needs to reach home.",
       "tags": [
-        "Surveying",
-        "Ruins",
-        "Derelicts",
-        "Warning beacons",
-        "Salvage rigs",
-        "beginner-guides",
-        "Exploration Basics"
+        "Free preliminary survey",
+        "Crew and machinery",
+        "Supply reserve",
+        "Survey Data",
+        "Pick a way home before a target",
+        "Read the free survey first",
+        "Can you afford a second world?",
+        "Decide whether to stay after the survey"
       ]
     },
     {

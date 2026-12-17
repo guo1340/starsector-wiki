@@ -283,148 +283,156 @@ window.WikiData = {
       "category": "beginner-guides",
       "id": "make-credits-fast",
       "title": "How to Make Credits Fast",
-      "summary": "Reliable credits come from low-risk contracts before you bet the fleet on bounty heroics.",
+      "summary": "Compare what you keep per campaign day, then check whether you can pay the crew before the buyer pays you. A short cargo run can beat a much larger mission reward.",
       "stats": [
-        "Survey missions",
-        "Delivery contracts",
-        "Bounties",
-        "Trading",
-        "Salvage"
+        "Net credits per day",
+        "Trade or exploration",
+        "Month-end cash",
+        "Break-even sale"
       ],
       "tags": [
-        "Survey missions",
-        "Delivery contracts",
-        "Bounties",
-        "Trading",
-        "Salvage",
-        "beginner-guides",
-        "How to Make Credits Fast"
+        "Net credits per day",
+        "Trade or exploration",
+        "Month-end cash",
+        "Break-even sale",
+        "Check which bills land first",
+        "Price a complete run",
+        "Which offer pays faster?",
+        "Set a minimum sale price"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Reliable credits come from low-risk contracts before you bet the fleet on bounty heroics.</p>"
+          "h": "Check which bills land first",
+          "body": "<p>Open the third tab of the Command screen. Check the monthly income and expenses together. The balance settles on the first day of the month. If that date falls before your next sale, set aside enough credits to cover a net expense.</p><p>Suppose you have 13,500 credits and tomorrow’s net bill is 4,000. You can tie up at most <strong>9,500 credits</strong> before the bill, even with fuel and supplies already aboard. Spending 10,000 now leaves 3,500, a shortfall of 500. Look for a smaller purchase or a job that needs no advance payment.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Survey missions",
-            "Delivery contracts",
-            "Bounties",
-            "Trading",
-            "Salvage"
-          ]
+          "h": "Price a complete run",
+          "body": "<p>Compare a cargo purchase you can make now with an exploration offer. For cargo, use the total cost to buy the batch and a conservative estimate of what the sale will put in your wallet. Account for any fees once. For the mission, use the payment offered and leave speculative loot out.</p><p>Estimate the time until your fleet can start another job, including any empty return leg. Charge the route for the fuel and supplies you expect to replace, even if you already own them. Use the <a href=\"/beginner-guides/supply-fuel-basics/\">fleet planner</a> to separate consumption from reserves you intend to bring home.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Which offer pays faster?",
+          "body": "<p>Here is a hypothetical comparison with enough cash for either route, the same fleet and no battle damage. The figures exclude recurring overhead shared by both choices.</p><ul><li><strong>Cargo.</strong> Sell for 18,000 credits, subtract 10,000 for the goods and 3,200 to restock. That leaves 4,800 over four days, or <strong>1,200 credits per day</strong>.</li><li><strong>Exploration.</strong> Collect 24,000 credits and spend 9,000 to restock. That leaves 15,000 over fifteen days, or <strong>1,000 credits per day</strong>.</li></ul><p>I would take the cargo run if I could finish it in four days. A fifth day drops the rate to 960 even before charging for the extra supplies. If I expect that delay, I would take the mission instead.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Set a minimum sale price",
+          "body": "<p>The cargo must bring in 13,200 credits just to recover the purchase and restocking costs. To match the mission’s pace over four days, add 4,000 more. Your target is <strong>17,200 credits for the batch</strong>.</p><p>If the buyer might pay only 16,000, you still make 2,800, or 700 per day. Pass on that purchase if the mission is within reach. If you can afford only a smaller batch, recalculate with its own sale estimate and the full trip cost.</p>"
         }
       ],
       "related": [
         {
-          "label": "Survey missions",
-          "href": "/beginner-guides"
+          "label": "Budget fuel and supplies",
+          "href": "/beginner-guides/supply-fuel-basics/"
         },
         {
-          "label": "Delivery contracts",
-          "href": "/beginner-guides"
-        },
-        {
-          "label": "Bounties",
-          "href": "/beginner-guides"
+          "label": "Check a survey stop",
+          "href": "/beginner-guides/exploration-basics/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Standard campaign, 0.98.5a. Community references. All prices, payments and travel times here are examples.",
+      "references": [
+        {
+          "label": "Credits · monthly settlement, trade and missions",
+          "url": "https://starsector.wiki.gg/wiki/Credits"
+        },
+        {
+          "label": "Supplies · maintenance and combat recovery",
+          "url": "https://starsector.wiki.gg/wiki/Supplies"
+        },
+        {
+          "label": "Fuel · hyperspace use and refilling",
+          "url": "https://starsector.wiki.gg/wiki/Fuel"
+        }
       ]
     },
     {
       "category": "beginner-guides",
       "id": "best-starting-ships",
       "title": "Best Starting Ships",
-      "summary": "The best starting ships are forgiving, cheap to maintain and strong enough to teach combat without bankrupting you.",
+      "summary": "Choose a Shepherd for surveying, a Dram for extra fuel or a Hammerhead for a stronger front line. Check spare crew and running costs before adding a hull.",
       "stats": [
-        "Wolf",
-        "Hammerhead",
-        "Lasher",
-        "Condor",
-        "Wayfarer"
+        "Shepherd · survey support",
+        "Dram · fuel tanker",
+        "Hammerhead · combat",
+        "Minimum crew"
       ],
       "tags": [
-        "Wolf",
-        "Hammerhead",
-        "Lasher",
-        "Condor",
-        "Wayfarer",
-        "beginner-guides",
-        "Best Starting Ships"
+        "Shepherd · survey support",
+        "Dram · fuel tanker",
+        "Hammerhead · combat",
+        "Minimum crew",
+        "A Shepherd for your first survey trip",
+        "A Dram when the tanks are too small",
+        "A Hammerhead when you need a fighting ship",
+        "Test the purchase against your crew roster"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The best starting ships are forgiving, cheap to maintain and strong enough to teach combat without bankrupting you.</p>"
+          "h": "A Shepherd for your first survey trip",
+          "body": "<p>My first pick for a small fleet that already wins its fights is the <strong>Shepherd</strong>. It adds 100 cargo capacity and carries Surveying Equipment and a Salvage Gantry. Surveying Equipment reduces the machinery requirement and supplies spent on a full survey. Check the final quote at the planet.</p><p>The drone tender needs 15 crew, uses 3 supplies per month for base maintenance and adds 1 fuel per light-year. Its hull has little armor. If your combat ships cannot protect a tender, solve that problem first.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Wolf",
-            "Hammerhead",
-            "Lasher",
-            "Condor",
-            "Wayfarer"
-          ]
+          "h": "A Dram when the tanks are too small",
+          "body": "<p>The <strong>Dram</strong> adds 300 fuel capacity but only 15 cargo capacity. Its minimum crew is 5. Budget 2 supplies per month and 1 fuel per light-year for the tanker itself.</p><p>Suppose the tanks are full but a planned round trip still needs 120 more fuel. Across 30 light-years of hyperspace travel, adding the Dram also adds 30 fuel to the travel bill. You need room for 150 extra fuel, so the tanker covers the gap with 150 capacity to spare. That calculation holds other costs fixed. Check the fleet’s new total and buy the fuel before departure.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "A Hammerhead when you need a fighting ship",
+          "body": "<p>For a destroyer that can fight head-on, look at the standard <strong>Hammerhead</strong>. Its two medium ballistic mounts and front shield reward keeping the bow toward the target. Watch the flanks when enemies split up.</p><p>It takes 50 crew and adds 100 cargo capacity. Base maintenance costs 10 supplies per month and travel costs 2 fuel per light-year. Deployment and recovery can cost you more. Buying one for cargo alone commits far more crew and maintenance than a Shepherd with the same cargo capacity.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Test the purchase against your crew roster",
+          "body": "<p>Imagine you have 20 crew beyond your current fleet’s minimum. A Shepherd leaves 5 spare. A Dram leaves 15. Taking both uses all 20, so a single crew loss would put you below the combined minimum and hurt combat readiness. A Hammerhead alone needs another 30.</p><p>These are candidates for your first additions. Buy only the hull that solves the immediate problem, then recheck the ship’s actual stats, your remaining crew and the <a href=\"/beginner-guides/supply-fuel-basics/\">round-trip budget</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Wolf",
-          "href": "/beginner-guides"
+          "label": "Choose a survey target",
+          "href": "/beginner-guides/exploration-basics/"
         },
         {
-          "label": "Hammerhead",
-          "href": "/beginner-guides"
-        },
-        {
-          "label": "Lasher",
-          "href": "/beginner-guides"
+          "label": "Compare early income",
+          "href": "/beginner-guides/make-credits-fast/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base hulls in the standard 0.98.5a campaign, without modifiers. Excludes Survival mode. Community ship data. Trip and crew scenarios are illustrative.",
+      "references": [
+        {
+          "label": "Shepherd · logistics, equipment and defenses",
+          "url": "https://starsector.wiki.gg/wiki/Shepherd"
+        },
+        {
+          "label": "Dram · fuel capacity and upkeep",
+          "url": "https://starsector.wiki.gg/wiki/Dram"
+        },
+        {
+          "label": "Hammerhead · standard hull and forward armament",
+          "url": "https://starsector.wiki.gg/wiki/Hammerhead"
+        },
+        {
+          "label": "Crew · minimums and readiness",
+          "url": "https://starsector.wiki.gg/wiki/Crew"
+        },
+        {
+          "label": "Supplies · maintenance modifiers and recovery",
+          "url": "https://starsector.wiki.gg/wiki/Supplies"
+        },
+        {
+          "label": "Survey · equipment effects",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        },
+        {
+          "label": "Survival mode · altered tank capacity",
+          "url": "https://starsector.wiki.gg/wiki/Survival_mode"
+        }
       ]
     },
     {
@@ -507,74 +515,74 @@ window.WikiData = {
       "category": "beginner-guides",
       "id": "exploration-basics",
       "title": "Exploration Basics",
-      "summary": "Exploration is profitable when you plan range, sensor profile and cargo space before jumping out.",
+      "summary": "Get a free preliminary survey at an uninhabited planet. Before committing supplies to a full survey, protect the fuel and supplies your fleet needs to reach home.",
       "stats": [
-        "Surveying",
-        "Ruins",
-        "Derelicts",
-        "Warning beacons",
-        "Salvage rigs"
+        "Free preliminary survey",
+        "Crew and machinery",
+        "Supply reserve",
+        "Survey Data"
       ],
       "tags": [
-        "Surveying",
-        "Ruins",
-        "Derelicts",
-        "Warning beacons",
-        "Salvage rigs",
-        "beginner-guides",
-        "Exploration Basics"
+        "Free preliminary survey",
+        "Crew and machinery",
+        "Supply reserve",
+        "Survey Data",
+        "Pick a way home before a target",
+        "Read the free survey first",
+        "Can you afford a second world?",
+        "Decide whether to stay after the survey"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Exploration is profitable when you plan range, sensor profile and cargo space before jumping out.</p>"
+          "h": "Pick a way home before a target",
+          "body": "<p>Choose a market you can return to and write down the fuel and supplies you will keep for that leg. Count the fuel to enter hyperspace as well as the distance home. Add a margin for delays and keep room for recovery if you expect trouble.</p><p>At each stop, use your current position and fleet readings to update that return budget. If fuel is already tight, skip a distant prospect even if you can afford its survey. Running out in hyperspace leaves the fleet unable to move under its own power.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Surveying",
-            "Ruins",
-            "Derelicts",
-            "Warning beacons",
-            "Salvage rigs"
-          ]
+          "h": "Read the free survey first",
+          "body": "<p>Approach an uninhabited planet or moon and choose <strong>Perform a survey</strong>. You must select the option to get the free preliminary result. It shows the hazard rating, conditions that affect that rating and what a full survey would require. It will not settle whether there are ruins or exploitable deposits.</p><p>For a full survey, check the crew and heavy machinery minimums separately. Meeting either one alone is insufficient. The survey spends supplies. It does not use up the listed crew or machinery. Use the displayed requirements after any equipment or skill reductions.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Can you afford a second world?",
+          "body": "<p>Suppose you have enough fuel, crew and machinery for both stops. You have 75 supplies left, and you want 32 for the trip home plus 8 in reserve. That leaves <strong>35 supplies for surveys</strong>. Assume the two stops are close and ignore time between them for this example.</p><ol><li>The first full survey costs 20 supplies. You have 55 left, of which 40 are protected.</li><li>The next world asks for 20. Paying would leave 35, five below your return target. Keep the free preliminary result and leave.</li><li>If the second quote were 15 instead, paying would leave exactly 40. Any additional travel or repair cost would make that too tight.</li></ol><p>If you do spend time or supplies between stops, subtract those costs before assessing the second quote. When your stock is already below the protected amount, there is nothing left to spend on another survey.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Decide whether to stay after the survey",
+          "body": "<p>A full survey reveals deposits and any ruins, opens those ruins for exploration and awards Survey Data based on the world’s class. You can sell the data. Leave the sale out of your return budget until you actually reach a buyer.</p><p>If ruins appear, pause before exploring them. Check how many supplies you still have and price the trip home again. A promising discovery is worth recording even when the next visit has to wait.</p>"
         }
       ],
       "related": [
         {
-          "label": "Surveying",
-          "href": "/beginner-guides"
+          "label": "Calculate the trip home",
+          "href": "/beginner-guides/supply-fuel-basics/"
         },
         {
-          "label": "Ruins",
-          "href": "/beginner-guides"
-        },
-        {
-          "label": "Derelicts",
-          "href": "/beginner-guides"
+          "label": "Compare survey and fuel ships",
+          "href": "/beginner-guides/best-starting-ships/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Standard 0.98.5a campaign. Community references. All stock and survey quotes are hypothetical. Survival mode changes requirements.",
+      "references": [
+        {
+          "label": "Survey · preliminary and full results, costs and ruins",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        },
+        {
+          "label": "Supplies · upkeep, recovery and survey spending",
+          "url": "https://starsector.wiki.gg/wiki/Supplies"
+        },
+        {
+          "label": "Fuel · entering hyperspace and running dry",
+          "url": "https://starsector.wiki.gg/wiki/Fuel"
+        },
+        {
+          "label": "Heavy Machinery · survey requirement",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Machinery"
+        }
       ]
     },
     {
