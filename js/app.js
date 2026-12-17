@@ -197,7 +197,10 @@
       return;
     }
     const low = q.toLowerCase();
-    const matches = searchIndex.filter((x) => (x.title + ' ' + x.sub + ' ' + x.tags).toLowerCase().includes(low)).slice(0, 14);
+    const matches = searchIndex
+      .filter((x) => (x.title + ' ' + x.sub + ' ' + x.tags).toLowerCase().includes(low))
+      .sort((a, b) => Number(b.title.toLowerCase() === low) - Number(a.title.toLowerCase() === low))
+      .slice(0, 14);
     searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(pageHref(m.href))}"><b>${esc(m.title)}</b><span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No sector records match.</div>';
     searchResults.classList.add('open');
   }

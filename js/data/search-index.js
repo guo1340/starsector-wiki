@@ -8,17 +8,16 @@
       "title": "Beginner Survival Guide",
       "slug": "/beginner-guides/beginner-survival-guide/",
       "category": "beginner-guides",
-      "summary": "A practical first-campaign route for surviving Starsector: keep logistics cheap, pick controlled fights, build credit buffers and learn when to disengage.",
+      "summary": "Before your first long trip, check both crew limits. Too few hands hurt combat readiness. Too many people aboard can eat into your return supplies.",
       "tags": [
-        "beginner guide",
-        "first campaign",
-        "supplies",
-        "fuel",
-        "fleet progression",
-        "credits",
-        "transponder",
-        "retreat",
-        "beginner-guides"
+        "Normal campaign",
+        "Crew minimum vs capacity",
+        "Excess cost per day",
+        "Separate fuel budget",
+        "Start in Normal mode",
+        "Read both crew limits",
+        "Would you leave port with 33 supplies?",
+        "Pick a safer departure"
       ]
     },
     {
@@ -88,15 +87,16 @@
       "title": "Frigates",
       "slug": "/ships/frigates/",
       "category": "ships",
-      "summary": "Frigates win through speed, pressure, capture points and cheap deployment.",
+      "summary": "Choose an escort pair by the problem you need to solve. A Lasher and an Omen fit a smaller deployment budget, while a Wolf and an Omen need fewer crew.",
       "tags": [
-        "Harassers",
-        "Point capture",
-        "Wolfpack",
-        "Low DP",
-        "Fragility",
-        "ships",
-        "Frigates"
+        "Lasher · 4 DP",
+        "Wolf · 5 DP",
+        "Omen · 6 DP",
+        "Protect a crew margin",
+        "What is getting through?",
+        "Compare three budgets",
+        "Try pairing the escort",
+        "Plan for the return"
       ]
     },
     {
@@ -178,15 +178,16 @@
       "title": "Logistics Ships",
       "slug": "/ships/logistics-ships/",
       "category": "ships",
-      "summary": "Logistics ships are the reason combat ships reach the battlefield.",
+      "summary": "A Buffalo adds 400 cargo capacity. A Phaeton adds 800 fuel capacity. Check what the new ship will consume before counting its tanks toward a longer trip.",
       "tags": [
-        "Tankers",
-        "Freighters",
-        "Salvage rigs",
-        "Tugs",
-        "Civilian hulls",
-        "ships",
-        "Logistics Ships"
+        "Buffalo freighter",
+        "Phaeton tanker",
+        "10 crew per hull",
+        "2 fuel per light-year each",
+        "Measure two shortfalls",
+        "What one ship adds",
+        "One contract, two constraints",
+        "When to leave the tanker behind"
       ]
     },
     {

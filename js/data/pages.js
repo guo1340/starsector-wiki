@@ -8,93 +8,53 @@
       "category": "beginner-guides",
       "id": "beginner-survival-guide",
       "title": "Beginner Survival Guide",
-      "summary": "A practical first-campaign route for surviving Starsector: keep logistics cheap, pick controlled fights, build credit buffers and learn when to disengage.",
+      "summary": "Before your first long trip, check both crew limits. Too few hands hurt combat readiness. Too many people aboard can eat into your return supplies.",
       "stats": [
-        "First month plan",
-        "Credit safety buffer",
-        "Cheap fleet growth",
-        "Transponder discipline",
-        "Retreat decisions"
+        "Normal campaign",
+        "Crew minimum vs capacity",
+        "Excess cost per day",
+        "Separate fuel budget"
       ],
       "tags": [
-        "beginner guide",
-        "first campaign",
-        "supplies",
-        "fuel",
-        "fleet progression",
-        "credits",
-        "transponder",
-        "retreat",
-        "beginner-guides"
+        "Normal campaign",
+        "Crew minimum vs capacity",
+        "Excess cost per day",
+        "Separate fuel budget",
+        "Start in Normal mode",
+        "Read both crew limits",
+        "Would you leave port with 33 supplies?",
+        "Pick a safer departure"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The first Starsector campaign is usually lost before the decisive battle. New captains run out of supplies, accept a bounty that is too large, chase salvage into deep space without fuel, or buy a flashy cruiser before they can afford to deploy and recover it. Survival is less about one perfect ship and more about keeping your campaign options open.</p><p>A strong opening route is simple: do low-risk work near the core worlds, build a small combat wing, add just enough logistics capacity, then branch into exploration or bounties once you have a cash reserve. If a decision makes you unable to retreat, repair, or refuel, it is probably too early.</p>"
+          "h": "Start in Normal mode",
+          "body": "<p>For a first campaign I’d choose Normal so the tutorial is available. The separate Survival mode removes the tutorial and Easy difficulty and changes ship fuel capacities.</p><p>Choose a nearby destination with a place to resupply on the way back. Set aside fuel for entering and crossing hyperspace and allow for abilities such as Emergency Burn. Then check supplies separately. A full tank cannot cover maintenance.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Starsector quietly punishes overconfidence. Supplies tick down during travel and repairs, fuel limits how far you can explore, and combat losses often cost more than the bounty paid. Experienced players talk about early logistics constantly because the campaign layer decides which battles are profitable. A beginner who understands burn speed, sensor profile, cargo space and retreat routes will progress faster than a beginner who only memorizes ship names.</p>"
+          "h": "Read both crew limits",
+          "body": "<p>Before hiring, compare your crew with the fleet’s combined skeleton requirement. Going below that minimum reduces combat readiness. A margin helps after combat losses, but check how many people your ships can accommodate.</p><p>Every unit above crew capacity costs <strong>0.1 extra supplies per day</strong>. Excess cargo and fuel also incur a penalty. Check all three after salvaging, when you may also have lost crew or supplies in an accident.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this page as a checklist for the first several in-game months. Before leaving port, ask whether you can pay for supplies, fuel, crew losses and emergency repairs after the job goes wrong. Before accepting a fight, check whether your fleet can disengage. Before exploring, check whether the return trip is covered.</p><p>Think in loops rather than single jobs. A good beginner loop might start at a core market, accept a nearby survey or scan mission, buy enough fuel for the round trip, fight only pirates you can clearly beat, then return to sell loot and repair. A bad loop sends you across half the sector for one payout while every storm, detour and pirate fleet eats into the reward.</p><p>The useful mental habit is to price every trip before you take it. If a bounty, scan contract or exploration lead cannot plausibly pay for supplies, fuel, repairs and the time spent reaching it, treat it as optional until your fleet is stronger. Starsector rewards curiosity, but early curiosity works best when it is tied to a nearby market, a safe retreat path or a mission that pays before your cargo holds run dry.</p>",
-          "list": [
-            "Start with delivery, survey, scan and small bounty work rather than high-danger contracts.",
-            "Keep a credit reserve instead of spending every payout on hulls.",
-            "Add logistics ships only when they solve a real range or cargo problem.",
-            "Turn the transponder off only when you understand who can see you and why it matters.",
-            "Retreat from fights that start badly; saving a fleet is often more profitable than forcing a win."
-          ]
+          "h": "Would you leave port with 33 supplies?",
+          "body": "<p>Imagine a five-day trip home. Your estimate for routine use is 16 supplies for the whole trip. You expect another 6 for combat readiness recovery and want 4 left on arrival. These are example figures. Without an overload you need <strong>26 supplies</strong>, leaving 7 spare from a stock of 33.</p><p>Now suppose you carry 165 crew with room for 145 and no other excess. Those 20 extra people add 2 supplies per day. Across five days that adds 10, so the target rises to <strong>36</strong>. With 33 aboard you would miss it by 3.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>A cautious beginner route compounds quickly. You learn combat without risking the campaign, earn contacts and reputation, and build enough capital to choose between exploration, trade, bounties and colonies. Small fleets are cheap, fast and forgiving; they let you make mistakes without turning every mistake into bankruptcy.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The safe route can feel slow if you are expecting immediate capital-ship battles. You may pass on tempting derelicts, avoid dangerous beacons, or delay a colony even after finding a promising planet. That restraint is intentional. Starsector opens up dramatically once you can afford failure; before that point, ambition is expensive.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice for new players is remarkably consistent: do not rush colonies, do not overbuy ships, respect supplies and fuel, and learn flux before judging combat. Players debate the best starting ship, but the underlying recommendation is the same. Pick something affordable, keep the fleet mobile, and learn what fights look like before you commit to expensive hulls.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Most early failures come from treating the campaign like a linear RPG instead of a logistics sandbox.</p>",
-          "list": [
-            "Buying a cruiser because it looks strong, then discovering deployment and recovery costs are too high.",
-            "Leaving the core worlds with barely enough fuel for the outbound trip.",
-            "Repairing every damaged ship immediately instead of deciding whether the hull is worth saving.",
-            "Taking bounties with unknown enemy composition and no plan to disengage.",
-            "Starting a colony before having money, defenses and a plan for pirate and Pather attention."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For a first stable run, aim for a small mixed fleet: a flagship you enjoy piloting, two or three escorts, one cargo ship and enough tankers to make short exploration trips comfortable. Build toward a cash reserve before you build toward prestige. When you win a fight, compare the payout against supply use, crew losses and recovered damage. If the profit is thin, the fight was practice, not income.</p><p>Once your fleet can defeat modest pirate groups without limping home, move into exploration contracts and low-to-medium bounties. Delay colonies until you understand what makes a system defensible and profitable.</p><p>A useful rule is to upgrade only after identifying the bottleneck. If pirates escape, add pursuit frigates. If you win fights but take heavy armor damage, improve shields, range control or officer skills. If exploration trips end early, add cargo or fuel. This prevents the classic beginner habit of buying a big warship to solve a logistics problem.</p><p>By the time you are ready for colonies or high-value bounties, you should have three habits: check supplies before every departure, evaluate fights before deployment, and keep enough credits to recover from one mistake. Those habits matter for the entire campaign, not just the tutorial stage.</p><p>Use the first campaign as a logistics lesson rather than a race to own impressive ships. Buy only what your officers, cargo capacity and monthly income can support. When you find a ship that looks exciting, ask whether it solves a current problem: catching targets, surviving missiles, carrying loot or winning harder fights. If it only looks powerful on paper, leave it in storage until your economy can feed it.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Follow this guide with <a href=\"/beginner-guides/supply-fuel-basics\">Supply &amp; Fuel Basics</a>, <a href=\"/beginner-guides/best-starting-ships\">Best Starting Ships</a>, <a href=\"/fleet-building/early-game-fleets\">Early Game Fleets</a>, <a href=\"/beginner-guides/make-credits-fast\">How to Make Credits Fast</a> and <a href=\"/colonies/colony-setup-guide\">Colony Setup Guide</a>.</p>"
+          "h": "Pick a safer departure",
+          "body": "<p>I’d buy the shortfall before leaving if it fits, then check the consumption estimate again. If buying supplies would overload the hold, check the next closer stop instead. At the same crew count each extra day adds 2 supplies in penalties alone, plus ordinary upkeep.</p><p>Alternatively, if you can leave port with only 159 crew and still cover the minimum with a margin, the excess falls to 14. That costs 7 over five days and brings the total back to 33. It meets the target exactly, with no allowance beyond the 4 you set aside.</p>"
         }
       ],
       "related": [
         {
-          "label": "Supply & Fuel Basics",
-          "href": "/beginner-guides/supply-fuel-basics"
+          "label": "Plan the return trip",
+          "href": "/beginner-guides/supply-fuel-basics/"
         },
         {
-          "label": "Best Starting Ships",
-          "href": "/beginner-guides/best-starting-ships"
+          "label": "Check tanker and freighter space",
+          "href": "/ships/logistics-ships/"
         },
         {
-          "label": "Early Game Fleets",
-          "href": "/fleet-building/early-game-fleets"
-        },
-        {
-          "label": "Colony Setup Guide",
-          "href": "/colonies/colony-setup-guide"
+          "label": "Choose a starting hull",
+          "href": "/beginner-guides/best-starting-ships/"
         }
       ],
       "sources": [
@@ -102,6 +62,26 @@
         "officialForums",
         "reddit",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, 0.98.5a. Community references. The return trip uses hypothetical costs, a constant crew count, no marines and no new battles. Use your fleet’s displayed rates.",
+      "references": [
+        {
+          "url": "https://starsector.wiki.gg/wiki/Survival_mode",
+          "label": "Survival mode changes to the tutorial and fuel tanks"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Crew",
+          "label": "Skeleton crew requirements and losses"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Supplies",
+          "label": "Excess capacity penalties, deployment and maintenance"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Fuel",
+          "label": "Fuel use in hyperspace and for abilities"
+        }
       ]
     },
     {
@@ -414,74 +394,82 @@
       "category": "ships",
       "id": "frigates",
       "title": "Frigates",
-      "summary": "Frigates win through speed, pressure, capture points and cheap deployment.",
+      "summary": "Choose an escort pair by the problem you need to solve. A Lasher and an Omen fit a smaller deployment budget, while a Wolf and an Omen need fewer crew.",
       "stats": [
-        "Harassers",
-        "Point capture",
-        "Wolfpack",
-        "Low DP",
-        "Fragility"
+        "Lasher · 4 DP",
+        "Wolf · 5 DP",
+        "Omen · 6 DP",
+        "Protect a crew margin"
       ],
       "tags": [
-        "Harassers",
-        "Point capture",
-        "Wolfpack",
-        "Low DP",
-        "Fragility",
-        "ships",
-        "Frigates"
+        "Lasher · 4 DP",
+        "Wolf · 5 DP",
+        "Omen · 6 DP",
+        "Protect a crew margin",
+        "What is getting through?",
+        "Compare three budgets",
+        "Try pairing the escort",
+        "Plan for the return"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Frigates win through speed, pressure, capture points and cheap deployment.</p>"
+          "h": "What is getting through?",
+          "body": "<p>If fighters and missiles are reaching a valuable ship, I’d start with the <strong>Omen</strong>. Its EMP Emitter can destroy those threats and disable enemy weapons and engines. Keep it near the ship you want to protect.</p><p>If an opponent keeps pulling away, consider a <strong>Wolf</strong>. Its Phase Skimmer can close a gap or help it disengage. If you need ballistic fire instead, the <strong>Lasher</strong> has five small ballistic mounts and an Accelerated Ammo Feeder.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Harassers",
-            "Point capture",
-            "Wolfpack",
-            "Low DP",
-            "Fragility"
-          ]
+          "h": "Compare three budgets",
+          "body": "<p>Deployment points (DP) cover what you can field in the fight. Minimum crew and monthly upkeep apply to your fleet plan. Here are the base figures for one of each hull.</p><ul><li><strong>Lasher</strong> uses 4 DP, needs 25 crew and costs 4 supplies per month.</li><li><strong>Wolf</strong> uses 5 DP, needs 15 crew and costs 5 supplies per month.</li><li><strong>Omen</strong> uses 6 DP, needs 10 crew and costs 6 supplies per month.</li></ul>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Try pairing the escort",
+          "body": "<p>Assume you want an Omen plus one partner, with 10 DP left for both and 30 people above your existing minimum.</p><ul><li><strong>Omen and Lasher.</strong> Exactly 10 DP, but the pair needs 35 crew. You’re 5 short.</li><li><strong>Omen and Wolf.</strong> The pair needs 25 crew, leaving 5 spare. At 11 DP it exceeds your combat budget by 1.</li></ul><p>Neither pair meets both limits. I’d field the Omen alone for missile defense or free another deployment point for the Wolf. If the escort role is optional, the Lasher and Wolf together cost only 9 DP but need 40 crew. That still leaves you 10 short.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Plan for the return",
+          "body": "<p>At 11 DP and 30 spare crew the Wolf and Omen fit. Their 11 monthly supplies cover base upkeep only. Allow more for recovery after deployment. Recheck the roster after taking damage because falling below the fleet’s minimum reduces combat readiness.</p>"
         }
       ],
       "related": [
         {
-          "label": "Harassers",
-          "href": "/ships"
+          "label": "Budget a first trip home",
+          "href": "/beginner-guides/beginner-survival-guide/"
         },
         {
-          "label": "Point capture",
-          "href": "/ships"
+          "label": "Choose a starting hull",
+          "href": "/beginner-guides/best-starting-ships/"
         },
         {
-          "label": "Wolfpack",
-          "href": "/ships"
+          "label": "Check tanker and freighter space",
+          "href": "/ships/logistics-ships/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Standard 0.98.5a campaign, unmodified base hulls. Community ship data. The examples assume the stated DP are available for these ships and use minimum crew before losses.",
+      "references": [
+        {
+          "url": "https://starsector.wiki.gg/wiki/Lasher",
+          "label": "Lasher weapons, deployment points and logistics"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Wolf",
+          "label": "Wolf systems, deployment points and logistics"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Omen",
+          "label": "Omen escort role, EMP Emitter and logistics"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Crew",
+          "label": "Skeleton crew requirements and losses"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Supplies",
+          "label": "Excess capacity penalties, deployment and maintenance"
+        }
       ]
     },
     {
@@ -858,74 +846,86 @@
       "category": "ships",
       "id": "logistics-ships",
       "title": "Logistics Ships",
-      "summary": "Logistics ships are the reason combat ships reach the battlefield.",
+      "summary": "A Buffalo adds 400 cargo capacity. A Phaeton adds 800 fuel capacity. Check what the new ship will consume before counting its tanks toward a longer trip.",
       "stats": [
-        "Tankers",
-        "Freighters",
-        "Salvage rigs",
-        "Tugs",
-        "Civilian hulls"
+        "Buffalo freighter",
+        "Phaeton tanker",
+        "10 crew per hull",
+        "2 fuel per light-year each"
       ],
       "tags": [
-        "Tankers",
-        "Freighters",
-        "Salvage rigs",
-        "Tugs",
-        "Civilian hulls",
-        "ships",
-        "Logistics Ships"
+        "Buffalo freighter",
+        "Phaeton tanker",
+        "10 crew per hull",
+        "2 fuel per light-year each",
+        "Measure two shortfalls",
+        "What one ship adds",
+        "One contract, two constraints",
+        "When to leave the tanker behind"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Logistics ships are the reason combat ships reach the battlefield.</p>"
+          "h": "Measure two shortfalls",
+          "body": "<p>Before buying either ship, plan the entire route including the return. Record how much more cargo space you need after setting aside room for supplies. Separately, compare your fuel requirement with your current tanks. If your ships can already carry the load, compare restocking with the cost of maintaining another hull.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Tankers",
-            "Freighters",
-            "Salvage rigs",
-            "Tugs",
-            "Civilian hulls"
-          ]
+          "h": "What one ship adds",
+          "body": "<ul><li><strong>Buffalo.</strong> A freighter with 400 cargo capacity, 80 fuel capacity and a base maintenance cost of 3 supplies per month.</li><li><strong>Phaeton.</strong> A tanker with 20 cargo capacity, 800 fuel capacity and base maintenance of 4 supplies per month.</li></ul><p>Each needs 10 crew at minimum and uses 2 fuel per light-year. The figures describe capacity. You still need to fill the tanks.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "One contract, two constraints",
+          "body": "<p>Suppose your existing fleet needs another 310 cargo spaces and is short of tank capacity by 120 fuel. The complete route is 20 light-years. Budget <strong>40 fuel per added ship</strong> for that distance. Hold all other costs constant for this comparison.</p><ul><li>The Buffalo fits the cargo with 90 spaces left. After allowing for its own travel, its tank adds only 40 usable fuel toward the shortfall. You still need room for 80.</li><li>The Phaeton adds 760 usable fuel, but the cargo still needs 290 more spaces.</li><li>Both ships give 420 cargo spaces and 880 fuel capacity. After allowing 80 for their own travel, you gain 800 toward the original fuel requirement. That leaves room for another 110 cargo and 680 fuel.</li></ul>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When to leave the tanker behind",
+          "body": "<p>Both together call for 20 more crew at minimum and 7 more supplies per month before modifiers. With only 19 spare crew, I would delay or reduce the load.</p><p>Try the same 20-light-year trip with a different starting fleet. If the original fuel shortfall is only 40, the Buffalo’s tank exactly covers that gap and its own 40 fuel. At a shortfall of 41 the tank is one unit too small to avoid an overload. A refueling stop may make the freighter alone practical. Recheck each leg’s distance, hyperspace entry and ability costs whenever your route changes.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tankers",
-          "href": "/ships"
+          "label": "Plan the return trip",
+          "href": "/beginner-guides/supply-fuel-basics/"
         },
         {
-          "label": "Freighters",
-          "href": "/ships"
+          "label": "Price a cargo run",
+          "href": "/beginner-guides/make-credits-fast/"
         },
         {
-          "label": "Salvage rigs",
-          "href": "/ships"
+          "label": "Budget a first trip home",
+          "href": "/beginner-guides/beginner-survival-guide/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, 0.98.5a. Standard hulls without modifiers. Community figures. This example reserves space for supplies in advance and isolates distance costs. Survival mode changes tank capacities.",
+      "references": [
+        {
+          "url": "https://starsector.wiki.gg/wiki/Buffalo",
+          "label": "Buffalo freighter figures"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Phaeton",
+          "label": "Phaeton tanker figures"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Fuel",
+          "label": "Fuel use in hyperspace and for abilities"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Crew",
+          "label": "Skeleton crew requirements and losses"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Supplies",
+          "label": "Excess capacity penalties, deployment and maintenance"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Survival_mode",
+          "label": "Survival mode changes to the tutorial and fuel tanks"
+        }
       ]
     },
     {
