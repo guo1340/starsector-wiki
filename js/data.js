@@ -3030,93 +3030,54 @@ window.WikiData = {
     {
       "category": "colonies",
       "id": "colony-setup-guide",
-      "title": "Colony Setup Guide",
-      "summary": "Colonies are profitable only when you settle at the right time, choose a defensible system, build industries in order and prepare for raids before they arrive.",
+      "title": "Colony Setup Guide and Founding Costs",
+      "summary": "In Normal mode, founding costs 1,000 crew, 100 heavy machinery and 200 supplies. Check what your fleet will have left after you settle.",
       "stats": [
-        "Settle timing",
-        "System quality",
-        "Hazard rating",
-        "Industry order",
-        "Threat management"
+        "Normal mode",
+        "1,000 crew",
+        "100 heavy machinery",
+        "200 supplies"
       ],
       "tags": [
-        "colony guide",
-        "best colony",
-        "hazard rating",
-        "industries",
-        "AI cores",
-        "patrols",
-        "stability",
-        "colonies"
+        "Normal mode",
+        "1,000 crew",
+        "100 heavy machinery",
+        "200 supplies",
+        "Check the planet first",
+        "Pack for the return trip",
+        "Can you settle with 234 supplies?",
+        "What happens when you found it?"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Colonies are one of Starsector's biggest power spikes, but they are not an early-game prize to rush blindly. A colony turns your campaign from a mobile fleet story into a strategic defense problem. You gain income, production and storage, but you also invite pirates, Pathers, inspections and hostile attention.</p><p>The right colony plan begins before the first administrator is hired. You need money, a defendable system, a reason to settle there, and enough fleet strength to answer trouble while the colony is weak.</p>"
+          "h": "Check the planet first",
+          "body": "<p>Pick a planet without an existing faction market. Complete the full survey and explore any ruins. A preliminary survey shows the hazard rating and survey requirements, but it does not clear the planet for settlement.</p><p>Meet the crew and machinery requirements shown for the full survey. The survey consumes supplies, so check your stock again after surveying and exploring. If you have yet to choose a site, <a href=\"/colonies/best-colony-locations/\">compare two possible locations</a> before loading the colony fleet.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>A strong colony can fund endgame fleets and remove dependence on random markets. A bad colony can drain credits, create constant crises and distract you from everything else. Community colony discussions repeatedly warn new players not to settle just because they found a habitable planet. System context matters more than a single good world.</p>"
+          "h": "Pack for the return trip",
+          "body": "<p>Make three separate checks in orbit, after any exploration losses. These are my departure checks for a fleet that will return without resupplying.</p><ul><li><strong>Crew.</strong> Subtract 1,000. Keep at least the fleet’s minimum crew aboard. Falling short hurts combat readiness.</li><li><strong>Heavy machinery.</strong> Subtract 100. Keep extra if you intend to survey another planet on the way back.</li><li><strong>Supplies.</strong> Subtract 200. Compare the rest with your <a href=\"/beginner-guides/supply-fuel-basics/\">return trip budget</a>. Check fuel separately.</li></ul>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use colonies when you are ready to convert exploration finds into long-term infrastructure. Good candidates usually combine resources, low or manageable hazard, useful neighboring planets, accessibility and defensibility. One perfect planet in an awkward system may be worse than two decent planets that support each other.</p><p>Before founding, make a colony budget that includes the settlement cost, early construction, patrol and defense upgrades, and enough spare credits to keep campaigning. If founding the colony leaves you unable to answer a raid or buy supplies for your fleet, you are not ready. Colonies become easier when they are funded by an already successful campaign rather than expected to rescue a struggling one.</p><p>Before committing to a world, run a boring checklist: can the system defend itself, can it support at least two useful industries, can you reach it quickly from your normal operating area and can you afford several months of disruption? The best colony candidates are not always the flashiest planets. A modest world in a strong system can outperform a beautiful isolated planet because patrols, accessibility and travel time matter every time a crisis appears.</p>",
-          "list": [
-            "Delay founding until you have a large credit reserve and a combat fleet that can answer raids.",
-            "Prefer systems with multiple useful worlds over a single isolated trophy planet.",
-            "Build industries that match resources and demand instead of chasing every profitable icon.",
-            "Plan patrols and defenses before colony threats become routine.",
-            "Use AI cores deliberately; they are powerful but change the political risk profile."
-          ]
+          "h": "Can you settle with 234 supplies?",
+          "body": "<p>Suppose you arrive with 264 supplies and spend 30 on a full survey. There are no ruins or further losses. You now have 234 supplies, 1,220 crew and 120 heavy machinery. Your fleet needs 200 crew to operate and you want 40 supplies for the trip home.</p><p>Founding would leave 220 crew, 20 machinery and only <strong>34 supplies</strong>. You can pay the founding cost, but you would be six supplies short of your travel target. I’d wait until I had at least 240 supplies in orbit after the survey. If you leave to buy more, allow for what you’ll use coming back.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>Colonies provide recurring income, production access, storage convenience and campaign identity. They let you build toward endgame fleets without relying entirely on markets. A good colony network also makes exploration more rewarding because rare items, blueprints and resources have obvious strategic uses.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Colonies demand attention. They can be raided, disrupted, inspected or destabilized. They also require upfront investment before becoming comfortable. The weakness is not that colonies are bad; it is that they shift the campaign into a management layer some players underestimate.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Veterans often advise waiting longer than your first instinct. A common community line is that colonies become easier once you already have money and mobility. Players debate ideal planet traits and industry combinations, but the practical agreement is clear: settle a system, not just a planet, and do not ignore defenses.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Most colony problems are predictable.</p>",
-          "list": [
-            "Founding too early because the first decent planet feels rare.",
-            "Building too many industries before stability, access and defenses can support them.",
-            "Ignoring nearby hostile bases or Pather interest until disruption starts.",
-            "Choosing a low-hazard planet in a system with poor overall resources and no strategic value.",
-            "Using AI cores everywhere without understanding inspection pressure."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Wait until you can spend heavily without risking campaign collapse. Look for a system with complementary worlds: resources, habitability, room for patrols and acceptable travel distance. Start with industries that match the planet, then add defenses and patrol strength before expanding aggressively. Treat the first colony as infrastructure, not passive income.</p><p>If you are unsure whether to settle, keep exploring. A delayed good colony is usually better than an early mediocre one that keeps demanding rescue.</p><p>Build in phases. The first phase is survival: stability, accessibility, patrols and basic income. The second phase is specialization: industries that match the planet and system. The third phase is optimization: AI cores, special items, heavy production chains and stronger defenses. Skipping straight to optimization is how new colonies become expensive alarms.</p><p>When comparing locations, prefer a system that gives you several useful decisions later. A single farming planet can be profitable, but a system with farming, mining, volatiles and room for industry gives you options as the campaign changes. Good colony play is less about finding a magic seed and more about recognizing a system that can grow with your goals.</p><p>Also decide what role the colony plays in your campaign. A money colony, a production base and a forward operating hub are not identical projects. If you want income, prioritize stable industries and accessibility. If you want military production, plan heavy industry, defenses and blueprint access. If you want a remote exploration base, storage and location may matter more than perfect profitability.</p><p>That role-based thinking prevents overbuilding. Every structure should answer a current campaign problem or prepare for a predictable threat.</p><p>As the colony matures, keep checking whether each new industry improves resilience or merely adds another problem you must defend. A smaller stable colony that quietly funds exploration, refits and officer salaries is usually stronger than an impressive-looking outpost that drags you away from profitable campaigns every few weeks.</p><p>Do not treat colonies as an escape from the early game. They are a multiplier for an already stable campaign, not a replacement for one. If your fleet cannot handle pirate pressure, inspections or surprise expeditions without bankrupting itself, wait. Spend that time building relationships, storing useful hulls and learning nearby trade routes so the first colony becomes a controlled investment instead of a permanent emergency.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Read <a href=\"/colonies/best-colony-locations\">Best Colony Locations</a>, <a href=\"/colonies/hazard-rating\">Hazard Rating</a>, <a href=\"/colonies/industries\">Industries</a>, <a href=\"/colonies/ai-cores\">AI Cores</a> and <a href=\"/beginner-guides/beginner-survival-guide\">Beginner Survival Guide</a>.</p>"
+          "h": "What happens when you found it?",
+          "body": "<p>The new colony starts at size 3. Population &amp; Infrastructure is in place and a Spaceport enters the construction queue at no construction cost. Check the queue before planning your next expense. You still need to cover monthly upkeep, which depends in part on the planet’s hazard rating.</p>"
         }
       ],
       "related": [
         {
-          "label": "Best Colony Locations",
-          "href": "/colonies/best-colony-locations"
+          "label": "Compare colony sites",
+          "href": "/colonies/best-colony-locations/"
         },
         {
-          "label": "Hazard Rating",
-          "href": "/colonies/hazard-rating"
+          "label": "Estimate monthly upkeep",
+          "href": "/colonies/hazard-rating/"
         },
         {
-          "label": "Industries",
-          "href": "/colonies/industries"
-        },
-        {
-          "label": "AI Cores",
-          "href": "/colonies/ai-cores"
+          "label": "Budget a full survey",
+          "href": "/beginner-guides/exploration-basics/"
         }
       ],
       "sources": [
@@ -3124,154 +3085,174 @@ window.WikiData = {
         "officialForums",
         "reddit",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. Community references. The fleet, survey quote and return budget are hypothetical. Survival mode has different requirements.",
+      "references": [
+        {
+          "label": "Colony requirements, starting size and Spaceport queue",
+          "url": "https://starsector.wiki.gg/wiki/Colony"
+        },
+        {
+          "label": "Preliminary and full survey costs",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        },
+        {
+          "label": "Crew requirements and combat readiness",
+          "url": "https://starsector.wiki.gg/wiki/Crew"
+        },
+        {
+          "label": "Heavy machinery for founding and surveys in Normal mode",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Machinery"
+        },
+        {
+          "label": "Fleet maintenance and founding supplies",
+          "url": "https://starsector.wiki.gg/wiki/Supplies"
+        },
+        {
+          "label": "How Survival mode differs from Normal",
+          "url": "https://starsector.wiki.gg/wiki/Survival_mode"
+        }
       ]
     },
     {
       "category": "colonies",
       "id": "best-colony-locations",
-      "title": "Best Colony Locations",
-      "summary": "The best colony location balances resources, hazard, access and strategic risk.",
+      "title": "Best Colony Locations for a First Settlement",
+      "summary": "For a first trading colony, look for a low-hazard world near other markets. Check that it can produce and ship what you intend to sell.",
       "stats": [
-        "Habitable worlds",
-        "Ore",
-        "Volatiles",
-        "Farmland",
-        "System quality"
+        "First colony",
+        "Planet survey",
+        "Accessibility",
+        "Export capacity"
       ],
       "tags": [
-        "Habitable worlds",
-        "Ore",
-        "Volatiles",
-        "Farmland",
-        "System quality",
-        "colonies",
-        "Best Colony Locations"
+        "First colony",
+        "Planet survey",
+        "Accessibility",
+        "Export capacity",
+        "Choose what you want to sell",
+        "Check trade access before settling",
+        "A choice between two ore worlds",
+        "When the cheaper site wins"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The best colony location balances resources, hazard, access and strategic risk.</p>"
+          "h": "Choose what you want to sell",
+          "body": "<p>Take two promising worlds and write down the product you want from each. If you want to supply ore, check each world for its own deposits before planning a mine. A rich deposit elsewhere in the system is a reason to survey that planet too.</p><p>Use the free preliminary survey to compare hazards. Spend supplies on a <a href=\"/beginner-guides/exploration-basics/\">full survey</a> to check deposits and ruins. I’d eliminate a mining candidate that lacks the resource I came for, even if it has the lower hazard rating.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Habitable worlds",
-            "Ore",
-            "Volatiles",
-            "Farmland",
-            "System quality"
-          ]
+          "h": "Check trade access before settling",
+          "body": "<p>Nearby markets help accessibility. Isolation, hostilities and pirate activity can reduce it. Your port also matters, so compare both sites with the same port plan. Treat any estimate before settlement as provisional.</p><p>For trade with other factions, each full 10 percentage points of positive accessibility supports one unit of each commodity in either direction. These are market units. The rule for trade within your own faction is different.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "A choice between two ore worlds",
+          "body": "<p>Suppose both sites can produce seven market units of ore. Your goal is to export all seven to other factions. The numbers below are projected values after construction.</p><ul><li><strong>Outer moon.</strong> Hazard of 100% keeps upkeep lower. At 65% accessibility, however, only six full groups of ten fit. One of the seven units is above the external export limit.</li><li><strong>Inner planet.</strong> Hazard of 125% means higher upkeep for equivalent buildings. At 85% accessibility the limit is eight units, enough for all seven with one unit of capacity left over.</li></ul><p>I’d choose the inner planet for this particular target if I could afford its upkeep. The limit tells you what can move. It does not guarantee a buyer or a profit.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When the cheaper site wins",
+          "body": "<p>If the outer moon can reach <strong>70% accessibility</strong>, it also has room for seven units. That takes a five percentage point increase from 65%. Compare the cost of achieving that increase with the <a href=\"/colonies/hazard-rating/\">extra upkeep on the inner planet</a>. If your goal is only six units, the outer moon already clears that test.</p>"
         }
       ],
       "related": [
         {
-          "label": "Habitable worlds",
-          "href": "/colonies"
+          "label": "Load the colony fleet",
+          "href": "/colonies/colony-setup-guide/"
         },
         {
-          "label": "Ore",
-          "href": "/colonies"
+          "label": "Compare hazard costs",
+          "href": "/colonies/hazard-rating/"
         },
         {
-          "label": "Volatiles",
-          "href": "/colonies"
+          "label": "Plan a survey trip",
+          "href": "/beginner-guides/exploration-basics/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. Illustrative worlds with identical output and no trade disruptions. The comparison concerns cross-faction capacity only.",
+      "references": [
+        {
+          "label": "Colony accessibility, trade limits, upkeep and site selection",
+          "url": "https://starsector.wiki.gg/wiki/Colony"
+        },
+        {
+          "label": "What a survey reveals about hazards and resources",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        }
       ]
     },
     {
       "category": "colonies",
       "id": "hazard-rating",
-      "title": "Hazard Rating",
-      "summary": "Hazard rating quietly decides whether your colony prints credits or eats them.",
+      "title": "Hazard Rating and Monthly Colony Upkeep",
+      "summary": "A 150% hazard rating makes 8,000 credits of base monthly upkeep cost 12,000 before other modifiers. Here’s how to compare two planets.",
       "stats": [
-        "Upkeep",
+        "Monthly upkeep",
+        "Hazard multiplier",
         "Growth",
-        "Accessibility",
-        "Industry profit",
-        "Terraforming mods"
+        "Hazard pay"
       ],
       "tags": [
-        "Upkeep",
+        "Monthly upkeep",
+        "Hazard multiplier",
         "Growth",
-        "Accessibility",
-        "Industry profit",
-        "Terraforming mods",
-        "colonies",
-        "Hazard Rating"
+        "Hazard pay",
+        "Read the percentage as a multiplier",
+        "What does a tougher planet cost?",
+        "Why the actual bill can differ",
+        "Check growth separately"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Hazard rating quietly decides whether your colony prints credits or eats them.</p>"
+          "h": "Read the percentage as a multiplier",
+          "body": "<p>Planetary conditions determine the hazard rating. You can see it on a preliminary survey. Take the number before the percent sign, divide it by 100 and multiply by the buildings’ monthly upkeep before hazard and other adjustments.</p><p>At 150% hazard, the multiplier is 1.5. The increase over the 100% baseline is <strong>50%</strong>. If you are starting with an expense that already includes hazard, applying 1.5 again would count it twice.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Upkeep",
-            "Growth",
-            "Accessibility",
-            "Industry profit",
-            "Terraforming mods"
-          ]
+          "h": "What does a tougher planet cost?",
+          "body": "<p>Suppose the same set of buildings at the same colony size costs 8,000 credits a month before modifiers. Each 25 percentage point change in hazard moves that bill by 2,000 credits.</p><ul><li><strong>75% hazard</strong> brings the bill down to 6,000 credits.</li><li><strong>100% hazard</strong> leaves it at 8,000.</li><li><strong>125% hazard</strong> raises it to 10,000.</li><li><strong>175% hazard</strong> raises it to 14,000.</li></ul><p>With 13,000 credits available each month for these buildings, the 125% site leaves 3,000 to spare. The 175% site runs 1,000 over budget. To match the cheaper site’s margin, the tougher world would have to earn or save another <strong>4,000 credits per month</strong> with everything else held equal.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Why the actual bill can differ",
+          "body": "<p>Use the same colony size for the comparison. Growing a colony increases building upkeep. A Beta or Alpha Core installed in a building can reduce that building’s upkeep, and meeting demand within your own faction can also cut costs. Check these factors before blaming the planet for a change in expenses.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Check growth separately",
+          "body": "<p>Hazard above 100% also slows population growth. Hazard pay can counter that growth penalty. Keep the buildings’ hazard multiplier in your monthly estimate even if you turn on hazard pay.</p><p>If the colony can cover upkeep but struggles to sell enough goods, check <a href=\"/colonies/best-colony-locations/\">accessibility and export capacity</a> next.</p>"
         }
       ],
       "related": [
         {
-          "label": "Upkeep",
-          "href": "/colonies"
+          "label": "Compare two colony sites",
+          "href": "/colonies/best-colony-locations/"
         },
         {
-          "label": "Growth",
-          "href": "/colonies"
+          "label": "Check settlement costs",
+          "href": "/colonies/colony-setup-guide/"
         },
         {
-          "label": "Accessibility",
-          "href": "/colonies"
+          "label": "Preview hazards on survey",
+          "href": "/beginner-guides/exploration-basics/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Normal campaign, version 0.98.5a. The sample budget uses hypothetical building costs, fixed size and no other upkeep modifiers. It excludes hazard pay and other expenses.",
+      "references": [
+        {
+          "label": "Colony hazard, building upkeep, growth and hazard pay",
+          "url": "https://starsector.wiki.gg/wiki/Colony"
+        },
+        {
+          "label": "Hazard preview during a preliminary survey",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        }
       ]
     },
     {

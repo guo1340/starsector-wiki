@@ -581,49 +581,51 @@
       ]
     },
     {
-      "title": "Colony Setup Guide",
+      "title": "Colony Setup Guide and Founding Costs",
       "slug": "/colonies/colony-setup-guide/",
       "category": "colonies",
-      "summary": "Colonies are profitable only when you settle at the right time, choose a defensible system, build industries in order and prepare for raids before they arrive.",
+      "summary": "In Normal mode, founding costs 1,000 crew, 100 heavy machinery and 200 supplies. Check what your fleet will have left after you settle.",
       "tags": [
-        "colony guide",
-        "best colony",
-        "hazard rating",
-        "industries",
-        "AI cores",
-        "patrols",
-        "stability",
-        "colonies"
+        "Normal mode",
+        "1,000 crew",
+        "100 heavy machinery",
+        "200 supplies",
+        "Check the planet first",
+        "Pack for the return trip",
+        "Can you settle with 234 supplies?",
+        "What happens when you found it?"
       ]
     },
     {
-      "title": "Best Colony Locations",
+      "title": "Best Colony Locations for a First Settlement",
       "slug": "/colonies/best-colony-locations/",
       "category": "colonies",
-      "summary": "The best colony location balances resources, hazard, access and strategic risk.",
+      "summary": "For a first trading colony, look for a low-hazard world near other markets. Check that it can produce and ship what you intend to sell.",
       "tags": [
-        "Habitable worlds",
-        "Ore",
-        "Volatiles",
-        "Farmland",
-        "System quality",
-        "colonies",
-        "Best Colony Locations"
+        "First colony",
+        "Planet survey",
+        "Accessibility",
+        "Export capacity",
+        "Choose what you want to sell",
+        "Check trade access before settling",
+        "A choice between two ore worlds",
+        "When the cheaper site wins"
       ]
     },
     {
-      "title": "Hazard Rating",
+      "title": "Hazard Rating and Monthly Colony Upkeep",
       "slug": "/colonies/hazard-rating/",
       "category": "colonies",
-      "summary": "Hazard rating quietly decides whether your colony prints credits or eats them.",
+      "summary": "A 150% hazard rating makes 8,000 credits of base monthly upkeep cost 12,000 before other modifiers. Here’s how to compare two planets.",
       "tags": [
-        "Upkeep",
+        "Monthly upkeep",
+        "Hazard multiplier",
         "Growth",
-        "Accessibility",
-        "Industry profit",
-        "Terraforming mods",
-        "colonies",
-        "Hazard Rating"
+        "Hazard pay",
+        "Read the percentage as a multiplier",
+        "What does a tougher planet cost?",
+        "Why the actual bill can differ",
+        "Check growth separately"
       ]
     },
     {

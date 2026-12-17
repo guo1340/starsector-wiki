@@ -129,8 +129,13 @@
     });
   }
   function renderRightNav() {
+    const colonyTip = {
+      '/colonies/colony-setup-guide': 'Check your supplies again after the full survey. Keep enough for your fleet to make it home.',
+      '/colonies/best-colony-locations': 'Compare both sites with the same port. Then check how much ore each could export.',
+      '/colonies/hazard-rating': 'Compare upkeep at the same colony size. Larger colonies pay more for their buildings.'
+    }[route()];
     const tx = onFleetPage() ? 'Enter the full trip time. An extra day at your destination still counts toward the supply budget.'
-      : D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
+      : colonyTip || D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
     rightNav.innerHTML = `<div class="rail-title">INTEL FEED</div><a href="/ships/best-ships/">Best Ships</a><a href="/colonies/colony-setup-guide/">Colony Guide</a><a href="/mods/best-mods/">Best Mods</a><a href="/combat/flux-management/">Flux Warfare</a><a href="/factions/hegemony/">Hegemony</a><a href="/fleet-building/endgame-fleets/">Endgame Fleets</a><div class="transmission-card"><span>OPEN CHANNEL</span><p>${esc(tx)}</p></div>${adSlot('rectangle')}`;
   }
   function renderHome() {
