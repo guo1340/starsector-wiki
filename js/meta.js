@@ -64,7 +64,7 @@
       return { '@context': 'https://schema.org', '@type': 'WebSite', name: S.name, url: S.baseUrl, description: S.defaultDescription, publisher, potentialAction: { '@type': 'SearchAction', target: S.baseUrl + '/?q={search_term_string}', 'query-input': 'required name=search_term_string' } };
     }
     if (info.kind === 'detail') {
-      return { '@context': 'https://schema.org', '@type': 'Article', headline: info.page.title, description: seo.description, image: seo.ogImage, url: seo.canonical, datePublished: '2026-05-24', dateModified: S.lastUpdated, author: { '@type': 'Organization', name: S.name }, publisher, mainEntityOfPage: { '@type': 'WebPage', '@id': seo.canonical } };
+      return { '@context': 'https://schema.org', '@type': 'Article', headline: info.page.title, description: seo.description, image: seo.ogImage, url: seo.canonical, datePublished: '2026-05-24', dateModified: info.page.lastUpdated || S.lastUpdated, author: { '@type': 'Organization', name: S.name }, publisher, mainEntityOfPage: { '@type': 'WebPage', '@id': seo.canonical } };
     }
     return { '@context': 'https://schema.org', '@type': info.kind === 'category' ? 'CollectionPage' : 'WebPage', name: seo.title, description: seo.description, url: seo.canonical, publisher };
   }

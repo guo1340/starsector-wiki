@@ -1269,33 +1269,27 @@
       ]
     },
     {
-      "title": "Patch Notes",
+      "title": "Patch Notes for Starsector 0.98.5a",
       "slug": "/patch-notes/patch-notes/",
       "category": "patch-notes",
-      "summary": "Patch notes matter because balance, ship stats and campaign systems can shift doctrine.",
+      "summary": "Track the Sindrian Diktat release and RC10, and learn what to check if an older campaign stopped loading in RC8.",
       "tags": [
-        "Version changes",
-        "Balance",
-        "Ships",
-        "Campaign changes",
-        "Compatibility",
-        "patch-notes",
-        "Patch Notes"
+        "0.98.5a",
+        "RC8 saves",
+        "RC10 hotfix",
+        "Survival mode"
       ]
     },
     {
-      "title": "Mod Compatibility Notes",
+      "title": "Mod Compatibility Checks for 0.98.5a",
       "slug": "/patch-notes/mod-compatibility/",
       "category": "patch-notes",
-      "summary": "Compatibility notes keep the sector from collapsing under its own modlist.",
+      "summary": "Distinguish an RC8 loading problem from a mod dependency issue and keep a working campaign while you test a hotfix.",
       "tags": [
-        "Load order",
-        "Dependencies",
-        "Version match",
-        "Save safety",
-        "Known issues",
-        "patch-notes",
-        "Mod Compatibility Notes"
+        "0.98.5a",
+        "RC8",
+        "RC10",
+        "Save recovery"
       ]
     }
   ]

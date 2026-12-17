@@ -6474,149 +6474,115 @@ window.WikiData = {
     {
       "category": "patch-notes",
       "id": "patch-notes",
-      "title": "Patch Notes",
-      "summary": "Patch notes matter because balance, ship stats and campaign systems can shift doctrine.",
+      "title": "Patch Notes for Starsector 0.98.5a",
+      "summary": "Track the Sindrian Diktat release and RC10, and learn what to check if an older campaign stopped loading in RC8.",
       "stats": [
-        "Version changes",
-        "Balance",
-        "Ships",
-        "Campaign changes",
-        "Compatibility"
+        "0.98.5a",
+        "RC8 saves",
+        "RC10 hotfix",
+        "Survival mode"
       ],
       "tags": [
-        "Version changes",
-        "Balance",
-        "Ships",
-        "Campaign changes",
-        "Compatibility",
-        "patch-notes",
-        "Patch Notes"
+        "0.98.5a",
+        "RC8 saves",
+        "RC10 hotfix",
+        "Survival mode"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Patch notes matter because balance, ship stats and campaign systems can shift doctrine.</p>"
+          "h": "December 8, 2026 · RC10 hotfix",
+          "body": "<p>Alexander Mosolov announced 0.98.5a-RC10 as a round of fixes. Write down the whole build string when comparing a bug with another player. Two screenshots that both say 0.98.5a can come from different hotfixes.</p><p><strong>For an existing run</strong>, copy the campaign saves before updating. Keep a record of the mod versions and enabled libraries. Change the game build first, then try the copied save with the same mod setup if the authors support it. That gives you one change to investigate.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Version changes",
-            "Balance",
-            "Ships",
-            "Campaign changes",
-            "Compatibility"
-          ]
+          "h": "November 23, 2026 · A loading problem in RC8",
+          "body": "<p>The developer reported a fix for some saves from an earlier hotfix that would fail to open in RC8. A failure on that build alone is a poor reason to discard a campaign. Try the copy on a later compatible build before removing mods or starting again.</p><p>If the problem persists, record the build that last wrote the save and the build that failed to load it. Check whether the same installation can start a separate new game. Include both results when asking for help so someone can distinguish a startup failure from a save-specific failure.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "November 11, 2026 · The 0.98.5a release",
+          "body": "<p>This is the release to look for if you came back for the Sindrian Diktat storyline or Survival mode. Those additions arrived before the December hotfix. An older 0.98a guide may describe a different stage of the faction story.</p><p>To avoid story spoilers, use the release announcement to check the version and leave detailed campaign walkthroughs for later. For a modded run, confirm support for 0.98.5a before upgrading the only installation that can still open your campaign.</p>"
         }
       ],
       "related": [
         {
-          "label": "Version changes",
-          "href": "/patch-notes"
+          "label": "Sindrian Diktat",
+          "href": "/factions/sindrian-diktat/"
         },
         {
-          "label": "Balance",
-          "href": "/patch-notes"
-        },
-        {
-          "label": "Ships",
-          "href": "/patch-notes"
+          "label": "Mod compatibility",
+          "href": "/patch-notes/mod-compatibility/"
         }
       ],
-      "sources": [
-        "wikiGG",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Alexander Mosolov · RC10 announcement",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o"
+        },
+        {
+          "label": "Alexander Mosolov · RC8 save issue and fix",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n2ytandozc26"
+        },
+        {
+          "label": "Alexander Mosolov · 0.98.5a release",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n22l5odtbc2x"
+        },
+        {
+          "label": "Fractal Softworks · Full patch notes",
+          "url": "https://fractalsoftworks.com/forum/index.php?topic=35147.0"
+        }
       ]
     },
     {
       "category": "patch-notes",
       "id": "mod-compatibility",
-      "title": "Mod Compatibility Notes",
-      "summary": "Compatibility notes keep the sector from collapsing under its own modlist.",
+      "title": "Mod Compatibility Checks for 0.98.5a",
+      "summary": "Distinguish an RC8 loading problem from a mod dependency issue and keep a working campaign while you test a hotfix.",
       "stats": [
-        "Load order",
-        "Dependencies",
-        "Version match",
-        "Save safety",
-        "Known issues"
+        "0.98.5a",
+        "RC8",
+        "RC10",
+        "Save recovery"
       ],
       "tags": [
-        "Load order",
-        "Dependencies",
-        "Version match",
-        "Save safety",
-        "Known issues",
-        "patch-notes",
-        "Mod Compatibility Notes"
+        "0.98.5a",
+        "RC8",
+        "RC10",
+        "Save recovery"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Compatibility notes keep the sector from collapsing under its own modlist.</p>"
+          "h": "Record the last working setup",
+          "body": "<p>Keep a separate copy of your saves and record the exact game build, mod versions and library versions that wrote them. If you can still open a campaign, note a distinctive modded ship in your fleet and a modded market you can check after the update.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Load order",
-            "Dependencies",
-            "Version match",
-            "Save safety",
-            "Known issues"
-          ]
+          "h": "Test a new campaign first",
+          "body": "<p>Launch a temporary campaign with the proposed mod setup. If that fails before creation, check the required libraries and the version supported by each mod. If it works, try opening the copied save. Inspect the ship and market you noted before committing to the upgrade.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When only the old save fails",
+          "body": "<p>On November 23, 2026 the developer described an RC8 issue affecting saves from an earlier hotfix. Check the exact build before blaming a mod. The December 8 announcement identifies RC10 as a later hotfix. Confirm that each required mod supports the target build and test on a copy. If it still fails, report both build strings and whether the temporary campaign worked.</p>"
         }
       ],
       "related": [
         {
-          "label": "Load order",
-          "href": "/patch-notes"
+          "label": "Patch notes",
+          "href": "/patch-notes/patch-notes/"
         },
         {
-          "label": "Dependencies",
-          "href": "/patch-notes"
-        },
-        {
-          "label": "Version match",
-          "href": "/patch-notes"
+          "label": "Mod guides",
+          "href": "/mods/"
         }
       ],
-      "sources": [
-        "wikiGG",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Alexander Mosolov · RC10 announcement",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o"
+        },
+        {
+          "label": "Alexander Mosolov · RC8 save issue and fix",
+          "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n2ytandozc26"
+        }
       ]
     }
   ]
