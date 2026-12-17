@@ -128,7 +128,10 @@ body.shell-ready .site-footer {
 body.is-loading #main {
   opacity: 0;
   transform: translateY(12px);
-  pointer-events: none;
+}
+/* With scripts off the static page keeps its loading class. */
+@media (scripting: enabled) {
+  body.is-loading #main { pointer-events: none; }
 }
 body.main-ready #main {
   opacity: 1;
