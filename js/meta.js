@@ -34,7 +34,7 @@
   }
   function seoFor(route) {
     const info = routeInfo(route);
-    const canonical = S.baseUrl + (info.route === '/' ? '/' : info.route);
+    const canonical = S.baseUrl + (info.route.endsWith('/') || info.route.endsWith('.html') ? info.route : info.route + '/');
     let title = S.shortName + ' - Persean Sector Command Database';
     let description = S.defaultDescription;
     let keywords = ['Starsector wiki', 'Starsector guide'];

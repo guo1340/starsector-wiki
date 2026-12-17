@@ -131,7 +131,7 @@ function outPath(route) {
 }
 function writeSitemap(allRoutes) {
   const urls = allRoutes.map((r) => {
-    const loc = D.site.baseUrl + (r === '/' ? '/' : r);
+    const loc = M.seoFor(r).canonical;
     const depth = r.split('/').filter(Boolean).length;
     return `  <url><loc>${loc}</loc><lastmod>${M.routeInfo(r).page?.lastUpdated || D.site.lastUpdated}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
   }).join('\n');
