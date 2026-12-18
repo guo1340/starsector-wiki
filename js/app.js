@@ -130,6 +130,7 @@
   }
   function renderRightNav() {
     const colonyTip = {
+      '/fleet-building/early-game-fleets': 'Price the return journey before spending the last of your credits on cargo.',
       '/': 'Check your fuel separately. A fleet with enough supplies can still run out of fuel in hyperspace.',
       '/colonies/colony-setup-guide': 'Check your supplies again after the full survey. Keep enough for your fleet to make it home.',
       '/colonies/best-colony-locations': 'Compare both sites with the same port. Then check how much ore each could export.',

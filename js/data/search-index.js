@@ -760,16 +760,16 @@
       "title": "Early Game Fleets",
       "slug": "/fleet-building/early-game-fleets/",
       "category": "fleet-building",
-      "summary": "The best early Starsector fleet is cheap, fast and flexible: enough combat power to beat pirates, enough logistics to finish jobs and enough speed to refuse bad fights.",
+      "summary": "Is a freighter worth buying? Check your cargo shortfall and compare two early fleets to see how many trips it takes to repay a new ship.",
       "tags": [
         "early game fleet",
         "fleet composition",
-        "frigates",
-        "destroyers",
-        "logistics",
-        "pirates",
-        "beginner fleet",
-        "fleet-building"
+        "freighter",
+        "escort",
+        "tanker",
+        "trade profit",
+        "cargo capacity",
+        "break even"
       ]
     },
     {

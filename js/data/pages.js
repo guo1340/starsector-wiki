@@ -3816,99 +3816,77 @@
       "category": "fleet-building",
       "id": "early-game-fleets",
       "title": "Early Game Fleets",
-      "summary": "The best early Starsector fleet is cheap, fast and flexible: enough combat power to beat pirates, enough logistics to finish jobs and enough speed to refuse bad fights.",
+      "summary": "Is a freighter worth buying? Check your cargo shortfall and compare two early fleets to see how many trips it takes to repay a new ship.",
       "stats": [
-        "Fast burn",
-        "Cheap deployment",
-        "Escort roles",
-        "Cargo and fuel",
-        "Disengage options"
+        "Cargo room",
+        "Fuel per LY",
+        "Supplies per day"
       ],
       "tags": [
         "early game fleet",
         "fleet composition",
-        "frigates",
-        "destroyers",
-        "logistics",
-        "pirates",
-        "beginner fleet",
-        "fleet-building"
+        "freighter",
+        "escort",
+        "tanker",
+        "trade profit",
+        "cargo capacity",
+        "break even"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>An early-game fleet should not be a miniature endgame fleet. It should be a problem-solving tool for the first stage of the campaign: kill small pirate groups, escort deliveries, survey nearby systems, recover useful salvage and leave when the odds become bad. That means speed and operating cost matter as much as raw firepower.</p><p>The reliable pattern is a small core of combat ships supported by one or two logistics hulls. You want enough ships to cover each other, not so many that every trip becomes a supply bill.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>Fleet composition determines which activities are available. Too little combat power locks you out of bounties and salvage defense. Too little cargo and fuel makes exploration inefficient. Too many expensive combat hulls bankrupts you between fights. Community fleet advice often sounds contradictory because players optimize for different goals, but nearly everyone agrees that early fleets should stay flexible until your income is stable.</p>"
-        },
-        {
-          "h": "Practical Uses",
-          "body": "<p>Build around roles rather than names. You need a flagship or anchor, fast flankers, point-defense or escort coverage, cargo space and fuel range. A destroyer-led fleet with a few frigates is usually easier to manage than a pile of random recovered hulls.</p><p>For decision-making, divide every possible ship purchase into three questions: does it help me win fights I already want to take, does it help me avoid fights I do not want, or does it make my campaign range better? If the answer is no, the ship is probably a trophy rather than an upgrade. Early Starsector rewards practical hulls more than impressive hangar screenshots.</p><p>A good starter fleet should answer four questions before it leaves port: who catches the target, who wins the main exchange, who carries the loot and who gets everyone home? If one answer is missing, the fleet will feel unreliable even when the individual ships are strong. New players often buy another combat hull when the real fix is a tanker, freighter or cheap pursuit frigate that turns narrow victories into profitable trips.</p>",
+          "h": "Choose the next ship by the job it solves",
+          "body": "<p>Start with the ships you already have. Pick a job you want to repeat, then record why you turned back or left money behind. Buy a freighter only if you can fill the extra space with cargo worth carrying. If your last run ended with empty holds, try another buyer or a smaller purchase first.</p>",
           "list": [
-            "Use frigates to chase, screen and capture objectives.",
-            "Use destroyers as the early damage core once pirate frigates stop being the main threat.",
-            "Add a carrier only if you understand replacement rate and fighter pressure.",
-            "Keep civilian logistics ships protected or fast enough to avoid being trapped.",
-            "Upgrade gradually after the fleet proves it can pay for itself."
+            "Cargo left at port — Pack supplies and equipment first. Compare the space left with the space your proposed cargo needs.",
+            "Too little fuel capacity — Check the fuel target against maximum fuel. If the tank fits the target but is half empty, price a refill before a tanker.",
+            "Losing fights — Decide whether you need an escort or can avoid that fight. Check the cost of repairs and recovery after a similar encounter before setting a budget."
           ]
         },
         {
-          "h": "Strengths",
-          "body": "<p>A good early fleet is forgiving. It can run, recover quickly, and accept different mission types. It teaches flux, positioning and pursuit without forcing you into high deployment costs. It also keeps the campaign fun because you spend more time making decisions and less time crawling home broke.</p>"
+          "h": "Measure the extra carrying room",
+          "body": "<p>Suppose your planned cargo takes 100 space and you have 80 free after loading for the round trip. You need another 20. A second fleet configuration with 110 free solves that problem and leaves 10 spare. Compare free space after packing each fleet separately. Extra supplies can change the answer.</p><p>Check the <a href=\"/beginner-guides/supply-fuel-basics/#fleet-planner\">round-trip fuel and supply planner</a> twice. For a hypothetical 20 light-years (LY) over 10 days, the current fleet at 3 fuel per LY and 2 supplies per day uses 60 fuel and 20 supplies. With the freighter at 4 fuel per LY and 2.5 supplies per day, budget 80 fuel and 25 supplies. Keep a separate reserve for each fleet. Do not count it as spent if you bring it home.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>Small flexible fleets can struggle against armored targets, organized bounty fleets and stations. They also rely on player judgment; if you accept every fight, the fleet will eventually meet something it was designed to avoid. Early fleets are not supposed to solve everything. They are supposed to carry you to the midgame with money and options intact.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Common recommendations include Wolves, Lashers, Hammerheads, Enforcers, Condors and practical freighters or tankers, but players argue about exact favorites. The deeper consensus is role balance: a fleet with only fast frigates lacks staying power, while a fleet with only heavy destroyers may lose speed and campaign flexibility. New captains should learn why a ship is recommended before copying a list.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Early fleet mistakes usually come from collecting hulls instead of designing a fleet.</p>",
+          "h": "Test the freighter against your current fleet",
+          "body": "<p>In this example, replacing fuel costs 20 credits per unit and replacing supplies costs 100. The extra 20 fuel and 5 supplies cost 900 credits together. If you also expect 300 more in other expenses, the extra cargo must earn more than 1,200 after its purchase price to improve the trip.</p><p>Put these illustrative totals into the <a href=\"/beginner-guides/supply-fuel-basics/#trade-plan\">trade profit calculator</a>. Both routes use the same ports. Include fees in the sale and purchase amounts.</p>",
           "list": [
-            "Recovering every disabled ship and dragging damaged liabilities around.",
-            "Buying a capital or heavy cruiser before the economy can support it.",
-            "Ignoring point defense and then blaming missiles or fighters for every loss.",
-            "Skipping logistics ships, then abandoning profitable exploration because cargo is full.",
-            "Letting civilian ships slow the whole fleet below a comfortable burn speed."
+            "A · Current fleet — Buy for 8,000 and sell for 14,000. Enter 1,200 fuel cost, 2,000 supply cost, 800 other costs and 10 days. Net profit is 2,000 credits.",
+            "B · Add the freighter — Buy for 10,000 and sell for 18,000. Enter 1,600 fuel cost, 2,500 supply cost, 1,100 other costs and 10 days. Net profit is 2,800 credits."
           ]
         },
         {
-          "h": "Recommendations",
-          "body": "<p>Start with a flagship you can pilot confidently, add two to four escorts, then add logistics capacity only as needed. If your fleet wins but repairs are painful, downsize or avoid harder fights. If your fleet has range but cannot defend itself, add combat escorts before deeper exploration. Your goal is not to own the strongest ship early; it is to reach the midgame with enough money to choose a doctrine deliberately.</p><p>A balanced early fleet usually wants one ship that can hold attention, several ships that can punish openings, and enough logistics support to keep moving. If you personally pilot aggressively, make the flagship your damage tool and let escorts screen. If you prefer command-map play, choose ships the AI handles well and avoid loadouts that require perfect timing. The best fleet is the one that performs reliably under your actual piloting habits.</p><p>Transition to midgame when your fleet can beat ordinary pirate groups without emergency repairs and when your income supports a cruiser or several stronger destroyers. Do not transition just because you found a recoverable hull. Recovery is only a bargain if the ship fits the doctrine and does not slow the campaign.</p><p>If you are unsure what to buy next, run one more contract before purchasing. The next fight often reveals the real weakness: maybe you need a faster pursuit ship, maybe you need a sturdier anchor, or maybe you simply need more cargo space for loot. Buying after evidence keeps the fleet coherent.</p><p>Think in pairs rather than single favorite hulls. A fragile damage dealer is much better when it has a shielded escort; a fast frigate is more useful when the rest of the fleet can force enemies to retreat toward it; a cargo ship is safer when the combat wing can disengage cleanly. Early fleet building is less about finding the perfect ship and more about removing the weak link that keeps ruining otherwise winnable runs.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Continue with <a href=\"/beginner-guides/best-starting-ships\">Best Starting Ships</a>, <a href=\"/beginner-guides/supply-fuel-basics\">Supply &amp; Fuel Basics</a>, <a href=\"/ships/frigates\">Frigates</a>, <a href=\"/ships/destroyers\">Destroyers</a> and <a href=\"/fleet-building/mid-game-fleets\">Mid Game Fleets</a>.</p>"
+          "h": "How many trips until it pays for itself?",
+          "body": "<p>The freighter earns an extra 800 credits per trip. If buying and fitting it costs 6,000, seven trips recover only 5,600. Eight recover 6,400. I would wait if I expected the opportunity to last only three trips. This calculation assumes identical prices and costs each time, no resale value and enough starting cash to pay for the ship and the larger load.</p><p>Test the delay that would erase the advantage. A earns 200 credits per day. At an unchanged net of 2,800, B matches that rate at 14 days. If the delay adds supply costs, B falls behind sooner. Enter the longer duration and revise the expenses together. Skip the purchase if you cannot cover the return leg after paying for the cargo.</p>"
         }
       ],
       "related": [
         {
-          "label": "Best Starting Ships",
-          "href": "/beginner-guides/best-starting-ships"
+          "label": "Logistics ships",
+          "href": "/ships/logistics-ships/"
         },
         {
-          "label": "Supply & Fuel Basics",
-          "href": "/beginner-guides/supply-fuel-basics"
+          "label": "Starting ships",
+          "href": "/beginner-guides/best-starting-ships/"
         },
         {
-          "label": "Frigates",
-          "href": "/ships/frigates"
-        },
-        {
-          "label": "Mid Game Fleets",
-          "href": "/fleet-building/mid-game-fleets"
+          "label": "Fuel and supply calculator",
+          "href": "/beginner-guides/supply-fuel-basics/"
         }
       ],
       "sources": [
-        "wikiGG",
-        "officialForums",
-        "reddit",
-        "communityGuides"
+        "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Campaign planning with player-entered rates. Units and capacity checks use the 0.98a-RC7 API mirror. Prices, fleets and trip lengths are fictional.",
+      "references": [
+        {
+          "label": "Cargo, fuel capacity and free space",
+          "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/campaign/CargoAPI.java#L126-L161"
+        },
+        {
+          "label": "Fleet rates, repair and recovery costs",
+          "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/fleet/FleetLogisticsAPI.java#L6-L43"
+        }
       ]
     },
     {
