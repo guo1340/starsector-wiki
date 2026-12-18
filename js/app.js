@@ -130,6 +130,7 @@
   }
   function renderRightNav() {
     const colonyTip = {
+      '/': 'Check your fuel separately. A fleet with enough supplies can still run out of fuel in hyperspace.',
       '/colonies/colony-setup-guide': 'Check your supplies again after the full survey. Keep enough for your fleet to make it home.',
       '/colonies/best-colony-locations': 'Compare both sites with the same port. Then check how much ore each could export.',
       '/colonies/hazard-rating': 'Compare upkeep at the same colony size. Larger colonies pay more for their buildings.',
@@ -150,7 +151,32 @@
   function renderHome() {
     const popular = ['supply-fuel-basics', 'best-starting-ships', 'exploration-basics', 'best-ships', 'colony-setup-guide', 'best-mods', 'make-credits-fast', 'flux-management', 'beginner-survival-guide'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
     const factions = ['hegemony', 'tri-tachyon', 'persean-league', 'sindrian-diktat', 'luddic-church', 'luddic-path', 'pirates', 'remnants'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="sector-hero"><img src="/assets/images/hero/sector-command.svg" alt="Persean Sector tactical command display" /><div class="radar"></div><div class="hero-copy"><span class="kicker">Recovered Persean Sector database</span><h1>STARSECTOR WIKI</h1><p>Ships, factions, colonies, combat systems, fleet doctrine, exploration, mods and survival across the Persean Sector.</p><div class="hero-actions"><a href="/beginner-guides/supply-fuel-basics/">Fuel Calculator</a><a href="/ships/">Explore Ships</a><a href="/beginner-guides/beginner-survival-guide/">Beginner Guide</a><a href="/factions/">Factions</a><a href="/colonies/colony-setup-guide/">Colony Guide</a><a href="/mods/best-mods/">Mods</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="starsector" href="https://gamewikihub.com/news/#starsector">Starsector news on GameWikiHub</a><a href="/patch-notes/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<section class="dashboard-band"><div><span class="panel-label">POPULAR CATEGORIES</span><div class="category-matrix">${D.categories.slice(0, 14).map((c) => `<a class="matrix-card ${esc(c.accent)}" href="/${esc(c.id)}/"><span class="matrix-icon">${icon(c.icon)}</span><b>${esc(c.title)}</b><small>${esc(c.summary)}</small></a>`).join('')}</div></div></section><section class="split-panels"><div class="data-panel"><span class="panel-label">BEGINNER COMMAND CENTER</span>${popular.map((p) => `<a class="signal-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</div><div class="data-panel faction-panel"><span class="panel-label">FACTION SHOWCASE</span>${factions.map((f) => `<a class="faction-row" href="/${esc(f.category)}/${esc(f.id)}"><b>${esc(f.title)}</b><span>${esc(f.stats.slice(0, 3).join(' / '))}</span></a>`).join('')}</div></section>${adSlot('in-article')}`;
+    const prompts = {
+      'supply-fuel-basics': 'How much should you buy for the round trip?',
+      'best-starting-ships': 'Which gap should your next ship fill?',
+      'exploration-basics': 'What should you check before a full survey?',
+      'best-ships': 'Which hull fits your fleet?',
+      'colony-setup-guide': 'What will founding a colony leave aboard?',
+      'best-mods': 'Which changes do you want in your next campaign?',
+      'make-credits-fast': 'How much do you keep per day away?',
+      'flux-management': 'When should you stop firing?',
+      'beginner-survival-guide': 'Do you have the right crew for the trip?'
+    };
+    main.innerHTML = `<section class="sector-hero"><img src="/assets/images/hero/sector-command.svg" alt="Persean Sector tactical command display" /><div class="radar"></div><div class="hero-copy"><span class="kicker">Recovered Persean Sector database</span><h1>STARSECTOR WIKI</h1><p>Plan an expedition, compare ships and check what your fleet can afford to spend before the trip home.</p><div class="hero-actions"><a href="/beginner-guides/supply-fuel-basics/">Fuel Calculator</a><a href="/ships/">Explore Ships</a><a href="/beginner-guides/beginner-survival-guide/">Beginner Guide</a><a href="/factions/">Factions</a><a href="/colonies/colony-setup-guide/">Colony Guide</a><a href="/mods/best-mods/">Mods</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="starsector" href="https://gamewikihub.com/news/#starsector">Starsector news on GameWikiHub</a><a href="/patch-notes/patch-notes/">Patch guide</a></nav>
+      <section class="data-panel intel-section">
+        <h2>Can you afford one more survey?</h2>
+        <p>At an uninhabited planet, select <strong>Perform a survey</strong>. The free preliminary check shows the hazard rating and what a full survey would require. Before you commit, check the crew and heavy machinery minimums. Then compare the supply cost with what you can spare.</p>
+        <h3>Set aside the trip home first</h3>
+        <p>Suppose you have 86 supplies. Home is 12 days away, your fleet uses 3 supplies per day and you want 15 left when you dock. Assume steady maintenance, no repairs and no resupply.</p>
+        <ul>
+          <li>Keep 36 supplies for travel and 15 in reserve. That leaves 35 to spend.</li>
+          <li>If the survey costs 30, you can do it and expect to arrive with 20 supplies.</li>
+          <li>If a detour adds two days, travel now costs 42. The same survey would leave only 14. Skip it or drop the detour to protect your reserve.</li>
+        </ul>
+        <p>Check fuel separately for the route through hyperspace. In the <a href="/beginner-guides/supply-fuel-basics/">fuel and supply calculator</a>, enter the survey under <strong>Extra supply costs</strong> and the 15 under your supply reserve. If you are already at the planet, enter zero for the outbound distance and count only the remaining days.</p>
+        <p>These are example rates. For Starsector 0.98.5a, see the wiki entries on <a href="https://starsector.wiki.gg/wiki/Surveying">surveys</a>, <a href="https://starsector.wiki.gg/wiki/Supplies">supplies</a> and <a href="https://starsector.wiki.gg/wiki/Fuel">fuel</a>.</p>
+      </section>
+      ${adSlot('banner')}<section class="dashboard-band"><div><span class="panel-label">BROWSE BY TOPIC</span><div class="category-matrix">${D.categories.slice(0, 14).map((c) => `<a class="matrix-card ${esc(c.accent)}" href="/${esc(c.id)}/"><span class="matrix-icon">${icon(c.icon)}</span><b>${esc(c.title)}</b><small>${esc(c.summary)}</small></a>`).join('')}</div></div></section><section class="split-panels"><div class="data-panel"><span class="panel-label">GUIDES BY DECISION</span>${popular.map((p) => `<a class="signal-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(prompts[p.id])}</span></a>`).join('')}</div><div class="data-panel faction-panel"><span class="panel-label">FACTION GUIDES</span>${factions.map((f) => `<a class="faction-row" href="/${esc(f.category)}/${esc(f.id)}"><b>${esc(f.title)}</b></a>`).join('')}</div></section>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);
