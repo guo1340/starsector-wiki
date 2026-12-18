@@ -912,13 +912,13 @@
       "title": "Fighter Control",
       "slug": "/combat/fighter-control/",
       "category": "combat",
-      "summary": "Fighter control is about timing, replacement rate and target pressure.",
+      "summary": "Target an enemy before you engage. Use Z to call wings back when they chase the wrong ship or your next bomber run lacks an escort.",
       "tags": [
-        "Engage orders",
+        "Engage",
         "Regroup",
-        "Bombers",
-        "Interceptors",
-        "Carrier safety",
+        "Broadsword",
+        "Dagger",
+        "Replacement rate",
         "combat",
         "Fighter Control"
       ]

@@ -4750,75 +4750,78 @@ window.WikiData = {
       "category": "combat",
       "id": "fighter-control",
       "title": "Fighter Control",
-      "summary": "Fighter control is about timing, replacement rate and target pressure.",
+      "summary": "Target an enemy before you engage. Use Z to call wings back when they chase the wrong ship or your next bomber run lacks an escort.",
       "stats": [
-        "Engage orders",
-        "Regroup",
-        "Bombers",
-        "Interceptors",
-        "Carrier safety"
+        "Z toggles Engage and Regroup",
+        "Broadsword replacement 10 s at 100%",
+        "Dagger replacement 18 s at 100%"
       ],
       "tags": [
-        "Engage orders",
+        "Engage",
         "Regroup",
-        "Bombers",
-        "Interceptors",
-        "Carrier safety",
+        "Broadsword",
+        "Dagger",
+        "Replacement rate",
         "combat",
         "Fighter Control"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Fighter control is about timing, replacement rate and target pressure.</p>"
+          "h": "Redirect a wasted attack",
+          "body": "<p>Suppose a frigate is closer than the cruiser you want to hit. Without a selected target, wings in Engage mode can head for the nearest hostile. If they are already chasing the frigate, press <strong>Z</strong> to switch to Regroup and bring them back to your carrier. Select the cruiser and switch back to Engage when you want to send the group.</p><p>Check the target before the second press. Selecting a friendly ship can send fighters to escort it. A support wing with zero engagement range stays with its own carrier even when you select a distant enemy.</p>"
         },
         {
-          "h": "Tactical Readout",
+          "h": "Send the escort with the bombers",
+          "body": "<p>Consider a Broadsword fighter wing and a Dagger bomber wing on the same carrier. Both list 4,000 engagement range. The Broadswords can move at 200, but a mixed formation travels at the speed of its slowest type, here the Daggers at 175. Plan the approach around the bombers.</p><p>Fighters tend to move ahead to draw point defense. If the Broadswords are depleted and the target still has strong defenses, try regrouping before the next run. For defense against incoming missiles and fighters, look at interceptors instead.</p>"
+        },
+        {
+          "h": "Will a replacement fit a 20-second opening?",
+          "body": "<p>For one destroyed craft, divide the listed replacement time by the replacement rate as a fraction. Suppose the rate stays at 75% and each replacement starts immediately. Compare the two losses separately.</p>",
           "list": [
-            "Engage orders",
-            "Regroup",
-            "Bombers",
-            "Interceptors",
-            "Carrier safety"
+            "One Broadsword takes 10 ÷ 0.75, about 13.3 seconds. It could be ready with roughly 6.7 seconds left.",
+            "One Dagger takes 18 ÷ 0.75, or 24 seconds. It misses the opening by 4 seconds.",
+            "At 100%, that Dagger would take 18 seconds, leaving just 2 seconds to reach the target."
           ]
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Why the countdown can slip",
+          "body": "<p>A bomber returning to rearm after firing also counts against replacement rate. Regroup slows the drain, but the rate can still change. The example ignores travel, launch delays and bonuses. It estimates when a replacement could be ready, without promising a hit before the opening closes.</p>"
         }
       ],
       "related": [
         {
-          "label": "Engage orders",
-          "href": "/combat"
+          "label": "Fighter wings",
+          "href": "/fighters/fighter-wings/"
         },
         {
-          "label": "Regroup",
-          "href": "/combat"
+          "label": "Bomber wings",
+          "href": "/fighters/bomber-wings/"
         },
         {
-          "label": "Bombers",
-          "href": "/combat"
+          "label": "Carrier doctrine",
+          "href": "/fighters/carrier-doctrine/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
-      ]
+      ],
+      "references": [
+        {
+          "label": "Engage, Regroup, escort behavior and replacement rate",
+          "url": "https://starsector.wiki.gg/wiki/Fighter"
+        },
+        {
+          "label": "Broadsword range, speed and base replacement",
+          "url": "https://starsector.wiki.gg/wiki/Broadsword"
+        },
+        {
+          "label": "Dagger range, speed and base replacement",
+          "url": "https://starsector.wiki.gg/wiki/Dagger"
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Starsector 0.98a, player-controlled carrier with default controls and unmodified wings. Check bindings and wing stats in later versions."
     },
     {
       "category": "combat",
