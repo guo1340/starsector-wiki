@@ -882,7 +882,7 @@
       "title": "Armor Mechanics",
       "slug": "/combat/armor-mechanics/",
       "category": "combat",
-      "summary": "Armor rewards angled pressure, high-explosive follow-up and patience.",
+      "summary": "Compare four 150-damage shots against fresh armor in Starsector 0.98a and see when to switch weapons or turn your ship.",
       "tags": [
         "Armor grid",
         "HE damage",

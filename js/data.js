@@ -4597,13 +4597,12 @@ window.WikiData = {
       "category": "combat",
       "id": "armor-mechanics",
       "title": "Armor Mechanics",
-      "summary": "Armor rewards angled pressure, high-explosive follow-up and patience.",
+      "summary": "Compare four 150-damage shots against fresh armor in Starsector 0.98a and see when to switch weapons or turn your ship.",
       "stats": [
-        "Armor grid",
-        "HE damage",
-        "Kinetics",
-        "Hull damage",
-        "Armor tanks"
+        "0.98a",
+        "600 armor",
+        "150 per shot",
+        "85% reduction cap"
       ],
       "tags": [
         "Armor grid",
@@ -4616,56 +4615,62 @@ window.WikiData = {
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Armor rewards angled pressure, high-explosive follow-up and patience.</p>"
+          "h": "Where to aim",
+          "body": "<p>If the target still has its shields up, favor kinetic fire. When the shield drops, aim a heavy high-explosive (HE) shot at a patch you can hit again. Watch the target turn. If your next shot lands on the opposite side, it may face fresh armor.</p><p>Use that same turn defensively. When the armor grid shows a black patch under fire, try to bring a green section toward the attacker. Green marks intact armor. The darker cells have taken damage.</p>"
         },
         {
-          "h": "Tactical Readout",
+          "h": "Why the impact point matters",
+          "body": "<p>Each intact cell starts with one fifteenth of the ship’s armor rating. For a ship rated at 600, that gives 40 per cell. A hit counts nine central cells at full strength and twelve surrounding cells at half strength. On an untouched patch, that adds up to 9 × 40 + 12 × 20 = 600.</p><p>Call that local total A. Multiply the projectile’s base damage by its armor multiplier to get D. For a standard hit on fresh armor, the amount to distribute across the cells is <strong>D × max(0.15, D / (D + A))</strong>. The 0.15 sets a floor because standard armor can reduce the adjusted hit by at most 85%.</p>"
+        },
+        {
+          "h": "Four shots compared on separate fresh targets",
+          "body": "<p>Each example starts with one 150-damage projectile and 600 local armor. The shield multiplier is shown for choosing a weapon before the shield falls. Only the armor multiplier enters the calculation here.</p>",
           "list": [
-            "Armor grid",
-            "HE damage",
-            "Kinetics",
-            "Hull damage",
-            "Armor tanks"
+            "High explosive (0.5× shields, 2× armor) gives D = 300. The hit deals 300 × 300 / 900 = 100 armor damage.",
+            "Energy (1× shields, 1× armor) gives D = 150. The hit deals 150 × 150 / 750 = 30 armor damage.",
+            "Kinetic (2× shields, 0.5× armor) gives D = 75. The fraction is 1/9, so the floor applies. The hit deals 75 × 0.15 = 11.25 armor damage.",
+            "Fragmentation (0.25× shields, 0.25× armor) gives D = 37.5. The fraction is 1/17, so the hit deals 37.5 × 0.15 = 5.625 armor damage."
           ]
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "One big hit or two small ones?",
+          "body": "<p>Split the 150 HE shot into two 75 HE shots on separate, untouched patches. Each has D = 150 and deals 30 armor damage. That gives 60 total against the single shot’s 100. When comparing weapons with similar damage per second, check damage per shot too.</p><p>If both shots hit the same patch, the second meets damaged cells. Reusing 600 for that second hit would overstate the protection. These examples stop at the first impact on fresh armor and exclude beams, EMP, skills, hull damage and other modifiers.</p>"
         }
       ],
       "related": [
         {
-          "label": "Armor grid",
-          "href": "/combat"
+          "label": "Shield Mechanics",
+          "href": "/combat/shield-mechanics/"
         },
         {
-          "label": "HE damage",
-          "href": "/combat"
+          "label": "Flux Management",
+          "href": "/combat/flux-management/"
         },
         {
-          "label": "Kinetics",
-          "href": "/combat"
+          "label": "Patch Notes",
+          "href": "/patch-notes/patch-notes/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
-      ]
+      ],
+      "scope": "Projectile examples use Starsector 0.98a. Only the damage type multipliers were cross-checked for 0.98.5a.",
+      "references": [
+        {
+          "url": "https://starsector.wiki.gg/wiki/Armor",
+          "label": "Armor grid, reduction formula and exceptions (0.98a)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jaghaimo/starsector-api/0.98a-RC7/src/com/fs/starfarer/api/combat/DamageType.java",
+          "label": "DamageType values in the 0.98a-RC7 API mirror"
+        },
+        {
+          "url": "https://starsector.wiki.gg/wiki/Damage_Types",
+          "label": "Damage types and shield multipliers (0.98.5a)"
+        }
+      ],
+      "lastUpdated": "2026-12-18"
     },
     {
       "category": "combat",
