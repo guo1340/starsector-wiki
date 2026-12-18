@@ -49,3 +49,36 @@
     <p id="fleet-margin" hidden></p>
   </div>
 </section>
+
+<section id="trade-plan" aria-labelledby="trade-title">
+  <h2 id="trade-title">Trade route profit calculator</h2>
+  <p>Which run makes better use of your fleet? Compare two complete round trips from the same starting point. Enter whole credits for the entire cargo batch, including any fees in the amounts paid and received. Estimate the replacement cost of fuel and supplies consumed, even if already aboard. Exclude untouched reserves.</p>
+  <p>Use the <a href="#fleet-planner">fleet planner</a> above for quantities. This comparison has separate inputs. Include wages or repairs under other costs only if you have not counted them elsewhere. Use 0 to 999,999,999 credits per field and 1 to 9,999 whole days, including stops.</p>
+  <div id="trade-controls" hidden>
+    <div class="trade-grid">
+      <fieldset><legend>Route A</legend>
+        <label>Purchase total<input type="text" inputmode="numeric" value="30000" required></label>
+        <label>Sale proceeds<input type="text" inputmode="numeric" value="52000" required></label>
+        <label>Fuel cost<input type="text" inputmode="numeric" value="4000" required></label>
+        <label>Supply cost<input type="text" inputmode="numeric" value="3000" required></label>
+        <label>Other costs<input type="text" inputmode="numeric" value="1000" required></label>
+        <label>Round-trip days<input type="text" inputmode="numeric" value="14" required></label>
+        <p class="trade-line"></p>
+      </fieldset>
+      <fieldset><legend>Route B</legend>
+        <label>Purchase total<input type="text" inputmode="numeric" value="40000" required></label>
+        <label>Sale proceeds<input type="text" inputmode="numeric" value="70000" required></label>
+        <label>Fuel cost<input type="text" inputmode="numeric" value="5000" required></label>
+        <label>Supply cost<input type="text" inputmode="numeric" value="4000" required></label>
+        <label>Other costs<input type="text" inputmode="numeric" value="3000" required></label>
+        <label>Round-trip days<input type="text" inputmode="numeric" value="24" required></label>
+        <p class="trade-line"></p>
+      </fieldset>
+    </div>
+    <div role="status" aria-atomic="true" id="trade-result"></div>
+    <button type="button">Reset trade example</button>
+  </div>
+  <h3>When a smaller profit wins</h3>
+  <p>In this hypothetical comparison, A costs 38,000 credits including cargo and returns 52,000. That leaves 14,000 over 14 days, or 1,000 per day. B costs 52,000 and returns 70,000. Its 18,000 profit over 24 days earns 750 per day. B needs 76,000 in sales to match A’s daily rate at the same costs.</p>
+  <p>Break-even sales equal purchase plus all trip costs. Subtract that sum from proceeds, then divide by days. Daily figures display two decimals, but rankings use the full ratios. Check actual prices, available cargo space and your cash before committing. Repeating a run at the same price is an assumption.</p>
+</section>

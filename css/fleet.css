@@ -74,3 +74,17 @@
   .intel-page, .intel-page * { background: white !important; color: black !important; border-color: #bbb !important; }
   #fleet-result { break-inside: avoid; position: static; }
 }
+
+#trade-plan, #fleet-planner { scroll-margin-top: 96px; min-width: 0; }
+#trade-plan { margin-block: 24px; padding-top: 16px; border-top: 1px solid var(--line2); }
+#trade-plan [hidden] { display: none; }
+.trade-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 12px; }
+#trade-plan fieldset { margin: 0; min-width: 0; border: 1px solid var(--line2); padding: 12px; }
+#trade-plan legend, #trade-result, #trade-plan .trade-line { color: var(--cyan2); font: 16px/1.5 var(--font-mono); }
+#trade-plan label { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-block: 6px; }
+#trade-plan input, #trade-plan button { font: 16px var(--font-mono); color: var(--text); background: #060f18; padding: 8px; border: 1px solid var(--line2); min-height: 44px; }
+#trade-plan input { width: 8em; max-width: 100%; margin-left: auto; }
+#trade-plan input[aria-invalid=true] { border: 2px solid #ff927f; }
+#trade-result { margin-block: 14px; }
+#trade-plan button { cursor: pointer; }
+#trade-plan :focus-visible { outline: 2px solid var(--cyan2); }

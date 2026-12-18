@@ -99,3 +99,59 @@
   update();
   form.hidden = false;
 })();
+
+(() => {
+  'use strict';
+  function trade(row) {
+    if (!Array.isArray(row) || row.length !== 6 || row.some((n,i) =>
+      !Number.isInteger(n) || (i === 5 ? n < 1 || n > 9999 : n < 0 || n > 999999999))) {
+      throw new RangeError('Invalid trade amounts or duration');
+    }
+    const [buy, sale, fuel, supplies, other, days] = row;
+    const cost = buy + fuel + supplies + other;
+    return { cost, net: sale - cost, days };
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports.trade = trade;
+  if (typeof document === 'undefined') return;
+  const panel = document.getElementById('trade-controls');
+  if (!panel) return;
+  const groups = [...panel.querySelectorAll('fieldset')];
+  const out = panel.querySelector('#trade-result');
+  const credits = n => n.toLocaleString('en-US');
+  function update() {
+    const rows = groups.map(group => {
+      const fields = [...group.querySelectorAll('input')];
+      const values = fields.map((field, i) => {
+        const value = Number(field.value);
+        const valid = /^\d+$/.test(field.value.trim()) &&
+          (i === 5 ? value >= 1 && value <= 9999 : value <= 999999999);
+        field.setAttribute('aria-invalid', String(!valid));
+        return valid ? value : null;
+      });
+      const line = group.querySelector('.trade-line');
+      line.textContent = '';
+      if (values.includes(null)) return null;
+      const row = trade(values);
+      line.textContent = 'Break-even sales ' + credits(row.cost) + ' · Net ' + credits(row.net) +
+        ' · ' + (row.net / row.days).toFixed(2) + ' credits/day';
+      return row;
+    });
+    const [a,b] = rows;
+    if (!a || !b) {
+      out.textContent = 'Check highlighted amounts. Use whole credits from 0 to 999,999,999 and days from 1 to 9,999.';
+      return;
+    }
+    const rank = (diff,label) => diff === 0 ? 'Tie on ' + label + '. ' :
+      'Route ' + (diff > 0 ? 'A' : 'B') + ' leads on ' + label + '. ';
+    // Maximum product is below 5e13, within the exact integer range.
+    out.textContent = (Math.max(a.net,b.net) <= 0 ? 'Neither trip earns a profit. ' : '') +
+      rank(a.net - b.net, 'total net') + rank(a.net * b.days - b.net * a.days, 'credits per day');
+  }
+  panel.addEventListener('input', update);
+  panel.querySelector('button').addEventListener('click', () => {
+    panel.querySelectorAll('input').forEach(field => field.value = field.defaultValue);
+    update();
+  });
+  update();
+  panel.hidden = false;
+})();
