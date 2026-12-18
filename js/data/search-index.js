@@ -194,15 +194,13 @@
       "title": "Best Ships in Starsector",
       "slug": "/ships/best-ships/",
       "category": "ships",
-      "summary": "The best ship is the one your doctrine, officers and logistics can support.",
+      "summary": "For a small combat budget, compare one Hammerhead with two Wolves. Both options cost ten deployment points in the base examples, but they solve different problems.",
       "tags": [
-        "DP efficiency",
-        "Officer fit",
-        "Fleet role",
-        "Skill support",
-        "Availability",
-        "ships",
-        "Best Ships in Starsector"
+        "best ships",
+        "Hammerhead",
+        "Wolf",
+        "Deployment points",
+        "Simulator"
       ]
     },
     {
@@ -560,30 +558,26 @@
       "title": "Pirates",
       "slug": "/factions/pirates/",
       "category": "factions",
-      "summary": "Pirates are opportunity, instability and cheap hulls with knives taped on.",
+      "summary": "For a colony suffering Pirate Activity, find the responsible base before spending supplies chasing nearby fleets.",
       "tags": [
-        "Raids",
-        "Black markets",
-        "Low-quality fleets",
-        "Bases",
-        "Bounties",
-        "factions",
-        "Pirates"
+        "pirates",
+        "Pirate Activity",
+        "Intel",
+        "Grizzled spacer",
+        "Station"
       ]
     },
     {
       "title": "Remnants",
       "slug": "/factions/remnants/",
       "category": "factions",
-      "summary": "Remnants are high-tech automated fleets that punish casual exploration.",
+      "summary": "Count the warning beacon pings in hyperspace before committing your survey fleet. The signal describes the system, not the strength of a single patrol.",
       "tags": [
-        "Warning beacons",
-        "Automated ships",
-        "High danger",
-        "AI cores",
-        "Endgame combat",
-        "factions",
-        "Remnants"
+        "remnants",
+        "Warning beacon",
+        "Low",
+        "Medium",
+        "High"
       ]
     },
     {
@@ -851,15 +845,13 @@
       "title": "Flux Management",
       "slug": "/combat/flux-management/",
       "category": "combat",
-      "summary": "Flux is the combat economy: ships die when they spend it badly.",
+      "summary": "Check the marker on the flux bar before you back away. It tells you how much pressure will remain if you stop firing but keep shields up.",
       "tags": [
+        "flux management",
         "Soft flux",
         "Hard flux",
-        "Venting",
         "Overload",
-        "Pressure",
-        "combat",
-        "Flux Management"
+        "Active venting"
       ]
     },
     {
@@ -1106,15 +1098,12 @@
       "title": "Best Mods for Starsector",
       "slug": "/mods/best-mods/",
       "category": "mods",
-      "summary": "The best mods expand the sector without breaking the campaign you meant to play.",
+      "summary": "Choose Nexerelin for a campaign built around diplomacy or Unthemed Weapons Collection for a fresh arsenal. Decide what you want to change before combining them.",
       "tags": [
+        "best mods",
         "Nexerelin",
-        "Industrial Evolution",
-        "Ship packs",
-        "QoL mods",
-        "Compatibility",
-        "mods",
-        "Best Mods for Starsector"
+        "Unthemed Weapons Collection",
+        "Dependencies"
       ]
     },
     {

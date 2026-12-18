@@ -1109,77 +1109,69 @@ window.WikiData = {
       ]
     },
     {
+      "title": "Best Ships in Starsector",
       "category": "ships",
       "id": "best-ships",
-      "title": "Best Ships in Starsector",
-      "summary": "The best ship is the one your doctrine, officers and logistics can support.",
+      "summary": "For a small combat budget, compare one Hammerhead with two Wolves. Both options cost ten deployment points in the base examples, but they solve different problems.",
       "stats": [
-        "DP efficiency",
-        "Officer fit",
-        "Fleet role",
-        "Skill support",
-        "Availability"
+        "Hammerhead",
+        "Wolf",
+        "Deployment points",
+        "Simulator"
       ],
       "tags": [
-        "DP efficiency",
-        "Officer fit",
-        "Fleet role",
-        "Skill support",
-        "Availability",
-        "ships",
-        "Best Ships in Starsector"
+        "best ships",
+        "Hammerhead",
+        "Wolf",
+        "Deployment points",
+        "Simulator"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The best ship is the one your doctrine, officers and logistics can support.</p>"
+          "h": "Choose one hull or two",
+          "body": "<p>My first pick for a single ship to pilot is the Hammerhead destroyer. If you need a second ship free to move separately, try a pair of Wolf frigates instead. These are candidates for a specific budget. A different matchup may reward a different choice.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "DP efficiency",
-            "Officer fit",
-            "Fleet role",
-            "Skill support",
-            "Availability"
-          ]
+          "h": "What ten deployment points buy",
+          "body": "<p>The standard Hammerhead costs 10 deployment points. Each Wolf costs 5, so two cost 10 together. Compare the base hulls before factoring in your own modifiers.</p><p>For a longer voyage, one Hammerhead lists 2 fuel per light-year and 10 supplies per month. Each Wolf lists 1 and 5 respectively. In this pair the base travel rates tie. Purchase costs and the expense of equipping the hulls are separate.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Run the same fight twice",
+          "body": "<p>In Refit, select your intended pilot ship and enter the simulator. Pick a familiar opponent. For the Wolf run, add the second frigate from Allies if you have it in your fleet. Keep the opponent and your goal fixed.</p><p>Try to keep the enemy away from an imaginary convoy behind you. Record whether it passes your line, whether you must retreat to vent and whether either frigate is lost. Winning after the enemy passes your convoy may still be a poor escort result.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Break a tie",
+          "body": "<p>If the pair succeeds only while you personally rescue the other frigate, I would take the destroyer for this job. If the second ship routinely catches an enemy that slips past you, I would take the pair. Repeat against a faster opponent before generalizing the result.</p>"
         }
       ],
       "related": [
         {
-          "label": "DP efficiency",
-          "href": "/ships"
+          "label": "Read the flux marker",
+          "href": "/combat/flux-management/"
         },
         {
-          "label": "Officer fit",
-          "href": "/ships"
-        },
-        {
-          "label": "Fleet role",
-          "href": "/ships"
+          "label": "Budget the next purchase",
+          "href": "/fleet-building/early-game-fleets/"
         }
       ],
       "sources": [
-        "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard hull listings for 0.98.5a and simulator controls documented for 0.98a. No officers or cost modifiers assumed.",
+      "references": [
+        {
+          "label": "Hammerhead destroyer deployment points and base logistics",
+          "url": "https://starsector.wiki.gg/wiki/Hammerhead"
+        },
+        {
+          "label": "Wolf frigate deployment points and base logistics",
+          "url": "https://starsector.wiki.gg/wiki/Wolf"
+        },
+        {
+          "label": "Refit simulator opponent selection and fleet allies",
+          "url": "https://starsector.wiki.gg/wiki/Simulator"
+        }
       ]
     },
     {
@@ -2961,151 +2953,123 @@ window.WikiData = {
       ]
     },
     {
+      "title": "Pirates",
       "category": "factions",
       "id": "pirates",
-      "title": "Pirates",
-      "summary": "Pirates are opportunity, instability and cheap hulls with knives taped on.",
+      "summary": "For a colony suffering Pirate Activity, find the responsible base before spending supplies chasing nearby fleets.",
       "stats": [
-        "Raids",
-        "Black markets",
-        "Low-quality fleets",
-        "Bases",
-        "Bounties"
+        "Pirate Activity",
+        "Intel",
+        "Grizzled spacer",
+        "Station"
       ],
       "tags": [
-        "Raids",
-        "Black markets",
-        "Low-quality fleets",
-        "Bases",
-        "Bounties",
-        "factions",
-        "Pirates"
+        "pirates",
+        "Pirate Activity",
+        "Intel",
+        "Grizzled spacer",
+        "Station"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Pirates are opportunity, instability and cheap hulls with knives taped on.</p>"
+          "h": "Identify the problem",
+          "body": "<p>Pirates start hostile in the standard campaign described here. A pirate fleet on your route and the Pirate Activity market condition call for different decisions. If your immediate job is delivering cargo, consider going around the fleet. If a market shows the condition, inspect the rest of the system.</p><p>A pirate base targeting a system can reduce accessibility and stability across its markets. It can also send raids. Seeing trouble at two colonies in that system need not mean two separate bases.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Raids",
-            "Black markets",
-            "Low-quality fleets",
-            "Bases",
-            "Bounties"
-          ]
+          "h": "Find the source",
+          "body": "<p>Check Intel for the location. If Pirate Activity is present but the location is missing, visit a bar in the affected system. Look for the grizzled spacer and buy the drinks to get the lead.</p><p>Read the location before departing. A base can orbit a planet or sit inside terrain such as an asteroid belt. Searching only inhabited markets can miss it entirely.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Budget the response",
+          "body": "<p>Suppose a freighter is waiting to bring supplies to a second colony and you have one combat group. Decide whether that shipment can wait. If it cannot, finish the delivery first and return with a fleet prepared for a station fight.</p><p>Destroying the station destroys that base. Another can appear later. After the sortie, check the market condition again and keep a note of which base you hit. If pressure returns, compare the new Intel entry before repeating the trip.</p>"
         }
       ],
       "related": [
         {
-          "label": "Raids",
-          "href": "/factions"
+          "label": "Other colony threats",
+          "href": "/colonies/colony-threats/"
         },
         {
-          "label": "Black markets",
-          "href": "/factions"
-        },
-        {
-          "label": "Low-quality fleets",
-          "href": "/factions"
+          "label": "Plan the round trip",
+          "href": "/beginner-guides/supply-fuel-basics/"
         }
       ],
       "sources": [
-        "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Campaign and combat mechanics documented for 0.98a. Check later builds and mods in your game.",
+      "references": [
+        {
+          "label": "Pirate faction and standard starting relations",
+          "url": "https://starsector.wiki.gg/wiki/Pirates"
+        },
+        {
+          "label": "System effects, location lead, station and replacement bases",
+          "url": "https://starsector.wiki.gg/wiki/Pirate_Base"
+        }
       ]
     },
     {
+      "title": "Remnants",
       "category": "factions",
       "id": "remnants",
-      "title": "Remnants",
-      "summary": "Remnants are high-tech automated fleets that punish casual exploration.",
+      "summary": "Count the warning beacon pings in hyperspace before committing your survey fleet. The signal describes the system, not the strength of a single patrol.",
       "stats": [
-        "Warning beacons",
-        "Automated ships",
-        "High danger",
-        "AI cores",
-        "Endgame combat"
+        "Warning beacon",
+        "Low",
+        "Medium",
+        "High"
       ],
       "tags": [
-        "Warning beacons",
-        "Automated ships",
-        "High danger",
-        "AI cores",
-        "Endgame combat",
-        "factions",
-        "Remnants"
+        "remnants",
+        "Warning beacon",
+        "Low",
+        "Medium",
+        "High"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Remnants are high-tech automated fleets that punish casual exploration.</p>"
+          "h": "What the beacon tells you",
+          "body": "<p>Spoilers for exploration. The Remnants are autonomous fleets. A warning beacon in hyperspace can tell you roughly what waits inside. Listen for a repeating pattern before deciding whether to enter.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Warning beacons",
-            "Automated ships",
-            "High danger",
-            "AI cores",
-            "Endgame combat"
-          ]
+          "h": "One ping · Low",
+          "body": "<p>Expect small frigate groups. If your fleet consists mostly of survey and cargo ships, compare the escorts you have with the ships you would be prepared to lose. Low danger can still be enough to end a lightly defended trip.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Two pings · Medium",
+          "body": "<p>The opposition can include destroyers and cruisers. A damaged battlestation may be present. If you have only planned for a short survey, decide in advance what sighting will make you leave. My cutoff for a lightly escorted expedition would be the first group I cannot confidently avoid.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
+          "h": "Three pings · High",
+          "body": "<p>Plan for large fleets. I would mark the system for a separate combat expedition and take fragile cargo home first. Beating a small group near your entry point tells you little about the next contact.</p>"
         },
         {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Choose between two stops",
+          "body": "<p>Imagine two equally valuable survey targets. The nearer one has a three-ping beacon and the farther one a single ping. Price the longer route with a return reserve. If that fits, take the lower-risk stop. If it fails the fuel check, shorten the expedition instead of assuming the nearer system is a safe shortcut.</p>"
         }
       ],
       "related": [
         {
-          "label": "Warning beacons",
-          "href": "/factions"
+          "label": "Check fuel and supplies",
+          "href": "/beginner-guides/supply-fuel-basics/"
         },
         {
-          "label": "Automated ships",
-          "href": "/factions"
-        },
-        {
-          "label": "High danger",
-          "href": "/factions"
+          "label": "Survey planning",
+          "href": "/beginner-guides/exploration-basics/"
         }
       ],
       "sources": [
-        "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Campaign and combat mechanics documented for 0.98a. Check later builds and mods in your game.",
+      "references": [
+        {
+          "label": "Fleet origins and warning beacon pings, fleet sizes and possible damaged battlestation",
+          "url": "https://starsector.wiki.gg/wiki/Remnants"
+        }
       ]
     },
     {
@@ -4435,77 +4399,65 @@ window.WikiData = {
       ]
     },
     {
+      "title": "Flux Management",
       "category": "combat",
       "id": "flux-management",
-      "title": "Flux Management",
-      "summary": "Flux is the combat economy: ships die when they spend it badly.",
+      "summary": "Check the marker on the flux bar before you back away. It tells you how much pressure will remain if you stop firing but keep shields up.",
       "stats": [
         "Soft flux",
         "Hard flux",
-        "Venting",
         "Overload",
-        "Pressure"
+        "Active venting"
       ],
       "tags": [
+        "flux management",
         "Soft flux",
         "Hard flux",
-        "Venting",
         "Overload",
-        "Pressure",
-        "combat",
-        "Flux Management"
+        "Active venting"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Flux is the combat economy: ships die when they spend it badly.</p>"
+          "h": "Read the divider",
+          "body": "<p>Hard flux sits to the left of the small marker on the bar. Soft flux fills the rest of the occupied space. Most gunfire from your own weapons adds soft flux. Keeping a shield raised also adds soft flux, and absorbing a projectile on it builds hard flux.</p><p>For an ordinary shield ship without special modifiers, passive dissipation can work on soft flux with shields up. To clear hard flux you normally need to lower them. Soft flux gets cleared first.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Soft flux",
-            "Hard flux",
-            "Venting",
-            "Overload",
-            "Pressure"
-          ]
+          "h": "Two ships at the same reading",
+          "body": "<p>Imagine a bar 80% full. On ship A the marker sits at 20% of total capacity. The remaining 60 percentage points are soft flux. On ship B the marker sits at 70%, leaving just 10 points of soft flux.</p><p>Stop shooting on A and see whether dissipation beats shield upkeep. If so, you can make room behind the shield. B can recover very little room that way. Start moving out of the firing lane while you still have some margin.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When to vent",
+          "body": "<p>If another shield hit would push you past capacity, the shield absorbs it and the ship overloads. You cannot start a vent during an overload. Try to create separation earlier.</p><p>With no incoming fire, lower shields for ordinary recovery. Active venting clears flux faster but locks you into movement alone until the bar drains. Before venting, check for another attacker coming around your cover.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Try this in Refit",
+          "body": "<p>Use the simulator against the same opponent twice. First watch the marker while firing from outside its reach. Then stop firing and take a few hits on your shield. Compare what disappears once you pull away with the shield still raised.</p>"
         }
       ],
       "related": [
         {
-          "label": "Soft flux",
-          "href": "/combat"
+          "label": "Compare two simulator lineups",
+          "href": "/ships/best-ships/"
         },
         {
-          "label": "Hard flux",
-          "href": "/combat"
-        },
-        {
-          "label": "Venting",
-          "href": "/combat"
+          "label": "Shield mechanics",
+          "href": "/combat/shield-mechanics/"
         }
       ],
       "sources": [
-        "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Campaign and combat mechanics documented for 0.98a. Check later builds and mods in your game.",
+      "references": [
+        {
+          "label": "Flux marker, soft and hard flux, overload and vent restrictions",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Refit simulator and choosing opponents",
+          "url": "https://starsector.wiki.gg/wiki/Simulator"
+        }
       ]
     },
     {
@@ -5701,77 +5653,63 @@ window.WikiData = {
       ]
     },
     {
+      "title": "Best Mods for Starsector",
       "category": "mods",
       "id": "best-mods",
-      "title": "Best Mods for Starsector",
-      "summary": "The best mods expand the sector without breaking the campaign you meant to play.",
+      "summary": "Choose Nexerelin for a campaign built around diplomacy or Unthemed Weapons Collection for a fresh arsenal. Decide what you want to change before combining them.",
       "stats": [
         "Nexerelin",
-        "Industrial Evolution",
-        "Ship packs",
-        "QoL mods",
-        "Compatibility"
+        "Unthemed Weapons Collection",
+        "Dependencies"
       ],
       "tags": [
+        "best mods",
         "Nexerelin",
-        "Industrial Evolution",
-        "Ship packs",
-        "QoL mods",
-        "Compatibility",
-        "mods",
-        "Best Mods for Starsector"
+        "Unthemed Weapons Collection",
+        "Dependencies"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The best mods expand the sector without breaking the campaign you meant to play.</p>"
+          "h": "Pick a campaign question",
+          "body": "<p>If your question is which faction to back and how to make allies, start with Nexerelin. It adds diplomacy and faction warfare, with options such as randomized core worlds. For a first comparison, try a separate campaign so that you can tell which political changes you enjoy.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Nexerelin",
-            "Industrial Evolution",
-            "Ship packs",
-            "QoL mods",
-            "Compatibility"
-          ]
+          "h": "Pick a fitting question",
+          "body": "<p>If you like the political map and want different weapons to try on familiar hulls, my pick is Unthemed Weapons Collection. The listed release also adds fortified caches. Skip it if your aim is a strictly unchanged exploration experience.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Read the dependency lists separately",
+          "body": "<p>For Nexerelin 0.12.3d the catalog lists LazyLib and MagicLib as required. For Unthemed Weapons Collection 0.7.6 it lists Particle Engine as optional. Check your actual release notes before treating a missing library as the cause of a failure.</p><p>Both entries list game version 0.98.5a. Matching that number alone cannot establish that a particular pair of mods works together.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Keep a rollback path",
+          "body": "<p>Back up your save and record your current game, mods and library versions. Test a new campaign with just one candidate and its requirements. Save and reload that test, then try the feature you chose it for.</p><p>If a second addition breaks the test, restore the earlier combination and use the matching backup. Avoid overwriting your original campaign to find out whether a removal is safe.</p>"
         }
       ],
       "related": [
         {
-          "label": "Nexerelin",
-          "href": "/mods"
+          "label": "Test weapon flux pressure",
+          "href": "/combat/flux-management/"
         },
         {
-          "label": "Industrial Evolution",
-          "href": "/mods"
-        },
-        {
-          "label": "Ship packs",
-          "href": "/mods"
+          "label": "Choose a comparison hull",
+          "href": "/ships/best-ships/"
         }
       ],
       "sources": [
-        "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Two catalog releases targeting 0.98.5a. No compatibility testing or ranking by popularity.",
+      "references": [
+        {
+          "label": "Nexerelin catalog description, target build and required libraries",
+          "url": "https://starmodder.wispborne.com/mods/nexerelin/"
+        },
+        {
+          "label": "Weapon collection catalog description, build and optional dependency",
+          "url": "https://starmodder.wispborne.com/mods/unthemed-weapons-collection/"
+        }
       ]
     },
     {

@@ -130,6 +130,11 @@
   }
   function renderRightNav() {
     const colonyTip = {
+      '/combat/flux-management': "Leave yourself room to disengage before starting a vent.",
+      '/factions/pirates': "Check Intel for the base location before looking for a bar tip.",
+      '/factions/remnants': "Set a return budget before approaching a warning beacon.",
+      '/mods/best-mods': "Record the exact versions that worked together before changing your mod list.",
+      '/ships/best-ships': "In the simulator, repeat the same matchup before changing another fitting.",
       '/fleet-building/early-game-fleets': 'Price the return journey before spending the last of your credits on cargo.',
       '/': 'Check your fuel separately. A fleet with enough supplies can still run out of fuel in hyperspace.',
       '/colonies/colony-setup-guide': 'Check your supplies again after the full survey. Keep enough for your fleet to make it home.',
