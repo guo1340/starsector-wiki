@@ -3,3 +3,4 @@
 /.env*
 /.dev.vars*
 /.github/
+/partials/layout.html
