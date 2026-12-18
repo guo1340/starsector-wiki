@@ -3435,75 +3435,86 @@
       "category": "exploration",
       "id": "domain-era-ruins",
       "title": "Domain-era Ruins",
-      "summary": "Ruins are the sector paying captains who prepared cargo, fuel and survey gear.",
+      "summary": "Spot orbital junk, price a full survey and check whether your fleet can work the ruins before spending your return supplies.",
       "stats": [
-        "Artifacts",
-        "Blueprints",
-        "AI cores",
-        "Surveying",
-        "Salvage"
+        "Free preliminary survey",
+        "Full survey reveals ruins",
+        "Salvage needs vary by site"
       ],
       "tags": [
-        "Artifacts",
-        "Blueprints",
-        "AI cores",
-        "Surveying",
-        "Salvage",
+        "Survey",
+        "Space junk",
+        "Salvaging",
+        "Tech-Mining",
         "exploration",
         "Domain-era Ruins"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Ruins are the sector paying captains who prepared cargo, fuel and survey gear.</p>"
+          "h": "Which planet gets your last survey?",
+          "body": "<p>Look for junk orbiting an uninhabited world. The 0.98a exploration guide links denser junk to larger ruins. If two worlds cost the same to survey, I would check the busier orbit first. A blueprint or a colony item is a possible find, so leave room for an ordinary haul of metals and supplies too.</p><p>In 0.98.5a, approach the planet and select <strong>Perform a survey</strong>. The free preliminary report gives the hazard rating and the full survey requirements. A missing ruins entry at this stage tells you nothing. Complete the full survey to reveal any ruins and open the option to explore them.</p>"
         },
         {
-          "h": "Tactical Readout",
+          "h": "Set a supply ceiling before committing",
+          "body": "<p>Suppose you carry 95 supplies and want to keep 60 for the trip home. That leaves 35 for surveying. A quote of 40 would leave 55, five short of your reserve. A quote of 30 leaves 65, so you have five to spare. These are example quotes. Set your own reserve and account for travel between stops.</p><p>The full survey consumes supplies. Crew and heavy machinery must be available, but the survey itself leaves them intact. Check the salvage requirements separately once you know the size of the ruins.</p>"
+        },
+        {
+          "h": "Can your fleet work the site?",
+          "body": "<p>Use these 0.98a figures as targets for effective salvage. Check the interaction screen if playing a later build.</p>",
           "list": [
-            "Artifacts",
-            "Blueprints",
-            "AI cores",
-            "Surveying",
-            "Salvage"
+            "Scattered ruins need 100 crew and 30 heavy machinery for full staffing.",
+            "Widespread ruins need 170 crew and 60 heavy machinery.",
+            "Extensive ruins need 230 crew and 80 heavy machinery.",
+            "Vast ruins need 300 crew and 100 heavy machinery."
           ]
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When to come back with more machinery",
+          "body": "<p>With 250 crew and 65 heavy machinery you meet both Widespread targets. At Extensive ruins you have 20 crew to spare but lack 15 machinery. If you want bulk cargo, consider returning with that extra machinery. If you want a rare blueprint, the 0.98a salvage rules give you less reason to delay. Higher salvage effectiveness improves common drops without improving rare drops.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "What changes if you settle here?",
+          "body": "<p>In 0.98a a colony with ruins can build Tech-Mining. Its monthly finds appear in Intel and go to your designated production point. Check that destination before flying back to the ruins to collect them. As the site depletes, review the industry description before you commit to another month of upkeep.</p>"
         }
       ],
       "related": [
         {
-          "label": "Artifacts",
-          "href": "/exploration"
+          "label": "Salvaging",
+          "href": "/exploration/salvaging/"
         },
         {
-          "label": "Blueprints",
-          "href": "/exploration"
+          "label": "Research stations",
+          "href": "/exploration/research-stations/"
         },
         {
-          "label": "AI cores",
-          "href": "/exploration"
+          "label": "Colony industries",
+          "href": "/colonies/industries/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
-      ]
+      ],
+      "references": [
+        {
+          "label": "Orbital junk and possible finds (0.98a)",
+          "url": "https://starsector.wiki.gg/wiki/Exploration"
+        },
+        {
+          "label": "Preliminary and full surveys (0.98.5a)",
+          "url": "https://starsector.wiki.gg/wiki/Survey"
+        },
+        {
+          "label": "Crew, machinery and salvage effectiveness (0.98a)",
+          "url": "https://starsector.wiki.gg/wiki/Salvaging"
+        },
+        {
+          "label": "Colony finds and depletion (0.98a)",
+          "url": "https://starsector.wiki.gg/wiki/Tech-Mining"
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded Starsector. Survey steps use 0.98.5a. Orbital clues, loot, salvage targets and Tech-Mining use 0.98a."
     },
     {
       "category": "exploration",

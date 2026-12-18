@@ -686,13 +686,12 @@
       "title": "Domain-era Ruins",
       "slug": "/exploration/domain-era-ruins/",
       "category": "exploration",
-      "summary": "Ruins are the sector paying captains who prepared cargo, fuel and survey gear.",
+      "summary": "Spot orbital junk, price a full survey and check whether your fleet can work the ruins before spending your return supplies.",
       "tags": [
-        "Artifacts",
-        "Blueprints",
-        "AI cores",
-        "Surveying",
-        "Salvage",
+        "Survey",
+        "Space junk",
+        "Salvaging",
+        "Tech-Mining",
         "exploration",
         "Domain-era Ruins"
       ]
