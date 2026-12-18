@@ -431,6 +431,7 @@ window.WikiData = {
         "Return reserves",
         "Choose the right fleet readings",
         "Worked example for a 26 LY trip",
+        "Is a side trip worth the delay?",
         "When to turn back",
         "Check the limits before loading"
       ],
@@ -442,6 +443,10 @@ window.WikiData = {
         {
           "h": "Worked example for a 26 LY trip",
           "body": "<p>Suppose the outbound trip covers 12 LY and the return covers 14 LY. Allow 30 days in all. You have <strong>100 fuel and 50 supplies</strong> before shopping. The extra costs below are planning allowances. Check the actual costs for your own route.</p><ul><li><strong>Fuel.</strong> At 4.5 fuel per LY the legs cost 54 and 63. That makes 117 for travel. Add 8 for extras and 25 for the return reserve. You need 150 fuel, so buy <strong>50 more</strong>.</li><li><strong>Supplies.</strong> At 1.25 per day, 30 days use 37.5. Round that up to 38 for shopping. Add 6 for extras and 10 in reserve. You need 54 supplies, so buy <strong>4 more</strong>.</li></ul><p>Already carrying 160 fuel? That leaves 10 above the target. The 25 in reserve is already inside the 150. A fuel surplus cannot cover a supply shortage.</p>"
+        },
+        {
+          "h": "Is a side trip worth the delay?",
+          "body": "<p>Try the 26 LY example with <strong>160 fuel and 56 supplies</strong> aboard. Set aside the 8 extra fuel and 25 reserve. That leaves 127 for travel. A 2 LY detour brings the route to 28 LY and costs 126 fuel in total for travel. A third extra LY would push travel alone to 130.5.</p><p>Now check time. The 6 extra supplies and 10 reserve leave 40 for daily use. At 1.25 per day that buys 32 days, just two beyond the original 30. A stop adding 2 LY and three days fits the tanks but needs 42 supplies for daily use after rounding. Bring two more supplies or cut a day. Count the distance back to your original route and enter any new jump costs separately.</p>"
         },
         {
           "h": "When to turn back",
@@ -470,7 +475,7 @@ window.WikiData = {
         "wikiGG",
         "officialSite"
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "scope": "Campaign estimate using your fleet’s rates. Units checked against the community mirror of the 0.98a-RC7 API. The example uses hypothetical values.",
       "references": [
         {

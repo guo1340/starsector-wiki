@@ -18,7 +18,15 @@
     const travelSupplies = scaled('days') * scaled('supplyRate') / 10000;
     const fuelNeeded = Math.ceil(travelFuel) + input.extraFuel + input.fuelReserve;
     const suppliesNeeded = Math.ceil(travelSupplies) + input.extraSupplies + input.supplyReserve;
+    // Use unrounded consumption so fractional margins carry through a detour.
+    const margin = (stock, fixed, rate, length) => {
+      if (!rate || stock < fixed) return null;
+      const hundredths = Math.floor((stock - fixed) * 10000 / rate) - length;
+      return hundredths < 0 ? null : Math.floor(hundredths / 100);
+    };
     return {
+      extraLY: margin(input.fuel, input.extraFuel + input.fuelReserve, scaled('fuelRate'), path),
+      extraDays: margin(input.supplies, input.extraSupplies + input.supplyReserve, scaled('supplyRate'), scaled('days')),
       distance: path / 100, travelFuel, travelSupplies, fuelNeeded, suppliesNeeded,
       buyFuel: Math.max(0, fuelNeeded - input.fuel),
       buySupplies: Math.max(0, suppliesNeeded - input.supplies),
@@ -67,6 +75,9 @@
     if (p.buySupplies) need.push(p.buySupplies === 1 ? '1 unit of supplies' : p.buySupplies + ' supplies');
     status.textContent = need.length ? 'Load ' + need.join(' and ') : 'Stock covers this plan';
     result.dataset.state = need.length ? 'short' : 'ready';
+    const room = document.getElementById('fleet-margin');
+    room.hidden = !!need.length || p.extraLY === null || p.extraDays === null;
+    room.textContent = room.hidden ? '' : `With reserves intact: up to ${p.extraLY} extra whole LY and ${p.extraDays} extra full days. A detour must fit both limits at unchanged rates and extra costs.`;
     note.textContent = (p.distance && (!values.days || !values.fuelRate)) || (values.days && !values.supplyRate)
       ? 'Check your days and rates. A zero input excludes that cost.'
       : 'Check tank and cargo space separately. Rerun the estimate if your rates change.';
