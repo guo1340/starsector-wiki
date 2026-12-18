@@ -145,7 +145,7 @@ function writeSitemap(allRoutes) {
   const urls = allRoutes.map((r) => {
     const loc = M.seoFor(r).canonical;
     const depth = r.split('/').filter(Boolean).length;
-    return `  <url><loc>${loc}</loc><lastmod>${r === '/' ? '2026-12-18' : M.routeInfo(r).page?.lastUpdated || D.site.lastUpdated}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
+    return `  <url><loc>${loc}</loc><lastmod>${r === '/privacy-policy' ? '2026-12-18' : r === '/' ? '2026-12-18' : M.routeInfo(r).page?.lastUpdated || D.site.lastUpdated}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (depth === 1 ? '0.8' : '0.7')}</priority></url>`;
   }).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, 'utf8');
 }
