@@ -4053,74 +4053,67 @@
       "category": "fleet-building",
       "id": "carrier-fleets",
       "title": "Carrier Fleets",
-      "summary": "Carrier fleets work when fighters have a screen, not when decks are left alone to solve everything.",
+      "summary": "Before adding another carrier, watch one attack from launch to recovery. An exposed flight deck, a depleted wing and an expensive loadout call for different changes.",
       "stats": [
-        "Deck count",
-        "Escort screen",
-        "Bombers",
-        "Interceptors",
-        "Leadership skills"
+        "Two bays per Condor",
+        "Check wing cost separately",
+        "Regroup before the next attack"
       ],
       "tags": [
-        "Deck count",
-        "Escort screen",
-        "Bombers",
-        "Interceptors",
-        "Leadership skills",
-        "fleet-building",
-        "Carrier Fleets"
+        "Two bays per Condor",
+        "Check wing cost separately",
+        "Regroup before the next attack",
+        "Count the ships holding the line",
+        "Price a change one deck at a time",
+        "Tell a lost wing from a slow turnaround"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Carrier fleets work when fighters have a screen, not when decks are left alone to solve everything.</p>"
+          "h": "Count the ships holding the line",
+          "body": "<p>Imagine deploying two Condors behind a cruiser. You have four fighter bays, yet only one hull in that group you intend to keep in gun range. If enemies keep coming around both sides of the cruiser, try spending the next deployment on a flank guard.</p><p>A dedicated carrier such as the Condor normally tries to stay outside enemy gun range under AI control. A battle carrier can close to fight with its own weapons. Check which behavior your formation depends on before assigning the front rank.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Deck count",
-            "Escort screen",
-            "Bombers",
-            "Interceptors",
-            "Leadership skills"
-          ]
+          "h": "Price a change one deck at a time",
+          "body": "<p>On a two-bay Condor, two Broadsword heavy fighter wings cost 16 ordnance points. Replace one with a Dagger bomber wing and the bill becomes 26. You need ten more points on that ship. Making the change on both Condors takes another ten on the second hull.</p><p>Try the mixed loadout on just one hull first. Watch whether the bombers reach the intended target and return. If you cannot spare the points without losing a fitting you rely on, keep the second ship as it was.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Tell a lost wing from a slow turnaround",
+          "body": "<p>Spent bombers heading home to rearm count against the replacement rate even when they survive the strike. Look for returning craft before blaming losses. If the wings keep arriving piecemeal, give them a break between attacks.</p><p>When personally flying the carrier, use Z under the default bindings to switch to Regroup. The wings return and the replacement rate declines more slowly while depleted. Watch for a fuller complement, pick a target and switch back to Engage. If a flank is collapsing, secure the carrier first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Deck count",
-          "href": "/fleet-building"
+          "label": "Carriers",
+          "href": "/ships/carriers/"
         },
         {
-          "label": "Escort screen",
-          "href": "/fleet-building"
-        },
-        {
-          "label": "Bombers",
-          "href": "/fleet-building"
+          "label": "Battle Positioning",
+          "href": "/combat/battle-positioning/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded fleets using 0.98a wing costs and fighter behavior. The Condor bay count is also documented for 0.98.5a. Check the refit screen if your version differs.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Fighter",
+          "url": "https://starsector.wiki.gg/wiki/Fighter"
+        },
+        {
+          "label": "Starsector Wiki — Condor",
+          "url": "https://starsector.wiki.gg/wiki/Condor"
+        },
+        {
+          "label": "Starsector Wiki — Broadsword",
+          "url": "https://starsector.wiki.gg/wiki/Broadsword"
+        },
+        {
+          "label": "Starsector Wiki — Dagger",
+          "url": "https://starsector.wiki.gg/wiki/Dagger"
+        }
       ]
     },
     {
@@ -5659,74 +5652,59 @@
       "category": "guides",
       "id": "ai-manipulation",
       "title": "AI Manipulation",
-      "summary": "The combat AI is predictable enough to support plans and dangerous enough to punish lazy ones.",
+      "summary": "If an AI captain keeps diving into danger, identify when the turn starts. An early rush, a close approach to fire and a pursuit into reinforcements have different causes.",
       "stats": [
-        "Range control",
-        "Officer personality",
-        "Orders",
-        "Threat zones",
-        "Retreat logic"
+        "Check the approach",
+        "Compare officer personalities",
+        "Test one weapon group"
       ],
       "tags": [
-        "Range control",
-        "Officer personality",
-        "Orders",
-        "Threat zones",
-        "Retreat logic",
-        "guides",
-        "AI Manipulation"
+        "Check the approach",
+        "Compare officer personalities",
+        "Test one weapon group",
+        "A frigate rushes ahead of its support",
+        "The captain closes after the main guns open up",
+        "Missiles leave too early"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The combat AI is predictable enough to support plans and dangerous enough to punish lazy ones.</p>"
+          "h": "A frigate rushes ahead of its support",
+          "body": "<p>Watch the opening before changing any weapons. If the frigate reaches a dangerous enemy while your heavy ships are still approaching, try an Avoid order on that enemy. Give the slower ships time to establish the line, then reconsider the restriction.</p><p>Compare where the frigate first takes fire with its position in the earlier deployment. A safer opening followed by the same close-range problem later suggests that the first order solved only the timing issue.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Range control",
-            "Officer personality",
-            "Orders",
-            "Threat zones",
-            "Retreat logic"
-          ]
+          "h": "The captain closes after the main guns open up",
+          "body": "<p>Check the shortest weapon ranges on the refit screen. The documented steady preference considers the shortest non-point-defense weapon. An aggressive personality can also try to bring short-range point defense into play. A ship with long guns and one very short defensive mount is a good candidate for comparison.</p><p>Try the same fit with a steady captain before rebuilding it. If the ship now holds a useful distance, keep that pairing. If it still pushes in, check for a short offensive mount you overlooked. An enemy escort arriving during one trial also changes the threat assessment.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Missiles leave too early",
+          "body": "<p>A separate problem is a Sabot fired so far away that its target has time to dodge. The combat guide suggests linking the missile with a shorter-range non-beam energy weapon. Compare launch distance on the same approach with each grouping.</p><p>Keep the change only if the ship still launches when you need it. If the closer weapon seldom comes into play, separating the groups again may be worth the longer missile flight. Avoid changing the captain in the same comparison.</p>"
         }
       ],
       "related": [
         {
-          "label": "Range control",
-          "href": "/guides"
+          "label": "Officer Training",
+          "href": "/skills/officer-training/"
         },
         {
-          "label": "Officer personality",
-          "href": "/guides"
-        },
-        {
-          "label": "Orders",
-          "href": "/guides"
+          "label": "Battle Positioning",
+          "href": "/combat/battle-positioning/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Fleet orders and AI-controlled combat ships in unmodded 0.98a. Treat these behaviors as tendencies. Later patches and modded AI can change the outcome.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Officer",
+          "url": "https://starsector.wiki.gg/wiki/Officer"
+        },
+        {
+          "label": "Starsector Wiki — Combat guide",
+          "url": "https://starsector.wiki.gg/wiki/Combat_guide"
+        }
       ]
     },
     {

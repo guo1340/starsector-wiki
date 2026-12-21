@@ -799,15 +799,14 @@
       "title": "Carrier Fleets",
       "slug": "/fleet-building/carrier-fleets/",
       "category": "fleet-building",
-      "summary": "Carrier fleets work when fighters have a screen, not when decks are left alone to solve everything.",
+      "summary": "Before adding another carrier, watch one attack from launch to recovery. An exposed flight deck, a depleted wing and an expensive loadout call for different changes.",
       "tags": [
-        "Deck count",
-        "Escort screen",
-        "Bombers",
-        "Interceptors",
-        "Leadership skills",
-        "fleet-building",
-        "Carrier Fleets"
+        "Two bays per Condor",
+        "Check wing cost separately",
+        "Regroup before the next attack",
+        "Count the ships holding the line",
+        "Price a change one deck at a time",
+        "Tell a lost wing from a slow turnaround"
       ]
     },
     {
@@ -1143,15 +1142,14 @@
       "title": "AI Manipulation",
       "slug": "/guides/ai-manipulation/",
       "category": "guides",
-      "summary": "The combat AI is predictable enough to support plans and dangerous enough to punish lazy ones.",
+      "summary": "If an AI captain keeps diving into danger, identify when the turn starts. An early rush, a close approach to fire and a pursuit into reinforcements have different causes.",
       "tags": [
-        "Range control",
-        "Officer personality",
-        "Orders",
-        "Threat zones",
-        "Retreat logic",
-        "guides",
-        "AI Manipulation"
+        "Check the approach",
+        "Compare officer personalities",
+        "Test one weapon group",
+        "A frigate rushes ahead of its support",
+        "The captain closes after the main guns open up",
+        "Missiles leave too early"
       ]
     },
     {
