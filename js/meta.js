@@ -50,7 +50,7 @@
       ogType = 'article';
     } else if (info.kind === 'info') {
       title = info.page.title + ' | ' + S.titleSuffix;
-      description = clip(info.page.body);
+      description = clip(info.page.summary || info.page.body);
     } else if (info.kind === 'unknown') {
       title = 'Signal Lost | ' + S.titleSuffix;
     }

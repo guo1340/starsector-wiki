@@ -179,7 +179,9 @@
     },
     "contact": {
       "title": "Contact",
-      "body": "<p>Use this page to report corrections, suggest guide topics, request removals or ask about the Starsector Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Official support</h3><p>For official support, purchases, bug reports or account issues, contact Fractal Softworks through official channels.</p>"
+      "summary": "Send a Starsector Wiki correction or privacy request to GameWikiHub. Include the guide URL and game build for a correction. Leave out private details.",
+      "lastUpdated": "2026-12-21",
+      "body": "<p>Email <a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a> to correct a Starsector guide, suggest a topic or request a removal.</p><h3>Report a guide error</h3><p>Put the guide title in the subject. Paste the page URL and the line in question, then explain what happened in your game. Include the full build number, any relevant mods and a link to the patch note or mod release if you have one.</p><p><strong>Example subject</strong> &mdash; Mod compatibility guide, RC8 save loading. In the message, tell us which build last opened the save and whether a fresh campaign works.</p><h3>Privacy requests</h3><p>Use the same email address with the subject “Privacy request”. Identify the page or earlier message involved. Leave out passwords, game keys, payment information and full save files.</p><p>Messages go to the site operator’s private QQ Mail inbox. Read <a href=\"https://gamewikihub.com/privacy-policy\">how GameWikiHub handles email</a> or see the <a href=\"/privacy-policy/\">Starsector Wiki privacy policy</a>.</p><h3>Game support</h3><p>This inbox handles the independent wiki. For help with a game purchase, start with <a href=\"https://fractalsoftworks.com/\">Fractal Softworks</a>.</p>"
     }
   }
 });

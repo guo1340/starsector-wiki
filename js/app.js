@@ -130,6 +130,9 @@
   }
   function renderRightNav() {
     const colonyTip = {
+      '/contact': 'A useful correction includes the guide URL, the full game build and the specific line to check.',
+      '/patch-notes/patch-notes': 'Include the RC number when comparing two reports of the same bug.',
+      '/patch-notes/mod-compatibility': 'Keep a backup outside your test installation. Try a copy of the campaign first.',
       '/combat/flux-management': "Leave yourself room to disengage before starting a vent.",
       '/factions/pirates': "Check Intel for the base location before looking for a bar tip.",
       '/factions/remnants': "Set a return budget before approaching a warning beacon.",
@@ -199,7 +202,7 @@
   function renderInfo(slug) {
     const p = D.infoPages[slug];
     if (!p) return render404(slug);
-    main.innerHTML = `${adSlot('banner')}<section class="intel-page"><header class="intel-header"><div><div class="breadcrumb">Home / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="article-grid"><div class="intel-section">${p.body}</div><aside class="toc-panel"><span class="panel-label">SITE FILE</span><a href="/about/">About</a><a href="/privacy-policy/">Privacy Policy</a><a href="/contact/">Contact</a></aside></div>${sourceNotes(null)}</section>`;
+    main.innerHTML = `${adSlot('banner')}<section class="intel-page"><header class="intel-header"><div><div class="breadcrumb">Home / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="article-grid"><div class="intel-section">${p.body}</div><aside class="toc-panel"><span class="panel-label">SITE FILE</span><a href="/about/">About</a><a href="/privacy-policy/">Privacy Policy</a><a href="/contact/">Contact</a></aside></div>${slug === 'contact' ? '' : sourceNotes(null)}</section>`;
   }
   function render404(slug) {
     main.innerHTML = `<section class="intel-page"><header class="intel-header"><div><h1>Signal Lost</h1><p>No database record found for <code>${esc(slug)}</code>.</p><p><a href="/">Return to sector command</a></p></div></header></section>`;

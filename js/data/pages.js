@@ -6205,16 +6205,16 @@
       ],
       "sections": [
         {
-          "h": "December 8, 2026 · RC10 hotfix",
-          "body": "<p>Alexander Mosolov announced 0.98.5a-RC10 as a round of fixes. Write down the whole build string when comparing a bug with another player. Two screenshots that both say 0.98.5a can come from different hotfixes.</p><p><strong>For an existing run</strong>, copy the campaign saves before updating. Keep a record of the mod versions and enabled libraries. Change the game build first, then try the copied save with the same mod setup if the authors support it. That gives you one change to investigate.</p>"
+          "h": "December 8, 2026 · What RC10 changed",
+          "body": "<p>Alexander Mosolov described <a href=\"https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o\">0.98.5a-RC10</a> as a collection of fixes. If you came back for the Sindrian Diktat story, skip to the November release below. If you are comparing two reports of a bug, check the letters and number after the dash.</p><p><strong>Example.</strong> A player on 0.98.5a-RC10 can load a campaign that failed on RC8. Both players might call their version “0.98.5a”. Ask which build wrote the save and which tried to open it before comparing mod lists.</p>"
         },
         {
-          "h": "November 23, 2026 · A loading problem in RC8",
-          "body": "<p>The developer reported a fix for some saves from an earlier hotfix that would fail to open in RC8. A failure on that build alone is a poor reason to discard a campaign. Try the copy on a later compatible build before removing mods or starting again.</p><p>If the problem persists, record the build that last wrote the save and the build that failed to load it. Check whether the same installation can start a separate new game. Include both results when asking for help so someone can distinguish a startup failure from a save-specific failure.</p>"
+          "h": "November 23, 2026 · Which saves failed in RC8?",
+          "body": "<p>The <a href=\"https://bsky.app/profile/amosolov.bsky.social/post/3n2ytandozc26\">developer’s save fix</a> concerned some saves written by an earlier hotfix that would fail to load in RC8. The announcement prints “0.95a-RC9” in its opening line. That version differs from the November release and December hotfix announcements, so check the exact version in your installation.</p><ul><li><strong>Earlier save fails only in RC8.</strong> Keep the original untouched. Test a copy on a later build supported by your mods, keeping the mod versions the same where possible.</li><li><strong>The game fails before you choose a save.</strong> That falls outside the reported symptom. Start with the <a href=\"/patch-notes/mod-compatibility/\">launch and dependency checks</a>.</li></ul>"
         },
         {
-          "h": "November 11, 2026 · The 0.98.5a release",
-          "body": "<p>This is the release to look for if you came back for the Sindrian Diktat storyline or Survival mode. Those additions arrived before the December hotfix. An older 0.98a guide may describe a different stage of the faction story.</p><p>To avoid story spoilers, use the release announcement to check the version and leave detailed campaign walkthroughs for later. For a modded run, confirm support for 0.98.5a before upgrading the only installation that can still open your campaign.</p>"
+          "h": "November 11, 2026 · Diktat story and Survival mode",
+          "body": "<p>The <a href=\"https://bsky.app/profile/amosolov.bsky.social/post/3n22l5odtbc2x\">0.98.5a release announcement</a> introduced the decision about the fate of the Sindrian Diktat and the new Survival mode. That dates both features to November. You can confirm the version without reading a walkthrough or learning the outcome of the story.</p>"
         }
       ],
       "related": [
@@ -6227,7 +6227,7 @@
           "href": "/patch-notes/mod-compatibility/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-21",
       "releaseSources": [
         {
           "label": "Alexander Mosolov · RC10 announcement",
@@ -6266,16 +6266,20 @@
       ],
       "sections": [
         {
-          "h": "Record the last working setup",
-          "body": "<p>Keep a separate copy of your saves and record the exact game build, mod versions and library versions that wrote them. If you can still open a campaign, note a distinctive modded ship in your fleet and a modded market you can check after the update.</p>"
+          "h": "Keep one working setup",
+          "body": "<p>Before changing anything, copy your saves to a separate location and keep the installation that last opened them. Record the full build string, enabled mods and library versions. Check each mod author’s release notes for the target build, required libraries and any instruction to start a new campaign.</p><p>If a mod requires a new game, keep your ongoing run on the old setup. If support is unclear, pause the upgrade. A clean launch alone cannot tell you whether the mod can read your old campaign.</p>"
         },
         {
-          "h": "Test a new campaign first",
-          "body": "<p>Launch a temporary campaign with the proposed mod setup. If that fails before creation, check the required libraries and the version supported by each mod. If it works, try opening the copied save. Inspect the ship and market you noted before committing to the upgrade.</p>"
+          "h": "Find the first step that fails",
+          "body": "<ol><li><strong>Launch with the proposed mod list.</strong> If the game stops here, record the first error. For a named dependency, compare the installed version with the one the mod author requires. Repeat the launch after changing just that dependency when supported.</li><li><strong>Start a temporary campaign.</strong> If it fails, leave your old save alone. You have a failure you can reproduce without it. Compare your enabled mods and libraries against the working setup.</li><li><strong>Open a copy of the old campaign.</strong> If this alone fails, check the RC8 case below. If it opens, inspect a familiar modded ship or market. Save to a fresh slot and reload it. Keep your backup even if this short test passes.</li></ol>"
         },
         {
-          "h": "When only the old save fails",
-          "body": "<p>On November 23, 2026 the developer described an RC8 issue affecting saves from an earlier hotfix. Check the exact build before blaming a mod. The December 8 announcement identifies RC10 as a later hotfix. Confirm that each required mod supports the target build and test on a copy. If it still fails, report both build strings and whether the temporary campaign worked.</p>"
+          "h": "Does the RC8 save fix apply?",
+          "body": "<p>On November 23, 2026, <a href=\"https://bsky.app/profile/amosolov.bsky.social/post/3n2ytandozc26\">Mosolov reported a fix</a> for certain saves from an earlier hotfix that would fail to load in RC8. If that matches your test, try a fresh copy on a supported later build. <a href=\"https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o\">0.98.5a-RC10</a> is one later release. Check the <a href=\"/patch-notes/patch-notes/\">version discrepancy in the announcement</a> before choosing a download.</p>"
+        },
+        {
+          "h": "Example report for a mod author",
+          "body": "<p>“My temporary campaign starts, but a copy of my existing campaign fails while loading. I changed only the game build. The same save still opens on the original installation.”</p><p>Replace the example with your actual results. Add the two build strings, mod and library versions, the first error and the last successful step. If you had to update several mods together, list the whole group so nobody mistakes the result for a test of just one mod.</p>"
         }
       ],
       "related": [
@@ -6288,7 +6292,7 @@
           "href": "/mods/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-21",
       "releaseSources": [
         {
           "label": "Alexander Mosolov · RC10 announcement",
