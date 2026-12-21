@@ -656,370 +656,376 @@ window.WikiData = {
       "category": "ships",
       "id": "destroyers",
       "title": "Destroyers",
-      "summary": "Destroyers are the first true line ships, but they punish overextension.",
+      "summary": "For 20 deployment points, take two Hammerheads to split a pair of threats, or pair an Enforcer with a Sunder to screen a large energy weapon. The two groups need different positioning.",
       "stats": [
-        "Hammerhead",
-        "Sunder",
-        "Enforcer",
-        "Escort duty",
-        "Flux pressure"
+        "Hammerhead costs 10 DP",
+        "Sunder costs 11 DP",
+        "Enforcer costs 9 DP"
       ],
       "tags": [
-        "Hammerhead",
-        "Sunder",
-        "Enforcer",
-        "Escort duty",
-        "Flux pressure",
-        "ships",
-        "Destroyers"
+        "Hammerhead costs 10 DP",
+        "Sunder costs 11 DP",
+        "Enforcer costs 9 DP",
+        "Hammerhead for a moving flank",
+        "Sunder for a protected shot",
+        "Enforcer for the screen",
+        "Why the mixed pair can separate"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Destroyers are the first true line ships, but they punish overextension.</p>"
+          "h": "Hammerhead for a moving flank",
+          "body": "<p>Point the two medium ballistic mounts at one target. The four small hybrid turrets have to cover the sides and rear, so turn back before a second opponent gets behind you. I would save Accelerated Ammo Feeder for a clear firing window. Its brief rise in ballistic fire rate and reduced firing cost are wasted during a turn away.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Hammerhead",
-            "Sunder",
-            "Enforcer",
-            "Escort duty",
-            "Flux pressure"
-          ]
+          "h": "Sunder for a protected shot",
+          "body": "<p>The Sunder has a large energy mount and two forward medium energy hardpoints on a hull with only 250 armor. Keep another ship between its exposed side and fast attackers. Use High Energy Focus during a sustained firing opportunity to take advantage of its temporary energy damage bonus.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Enforcer for the screen",
+          "body": "<p>An Enforcer brings 900 armor, five medium ballistic turrets and four small missile hardpoints. Three turrets converge toward the front. With just 200 base flux dissipation, check how much of the battery you can keep firing while taking return fire. Use its side coverage to guard a slower ship.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Why the mixed pair can separate",
+          "body": "<p>The Sunder’s listed top speed is 90 and the Enforcer’s is 60. If you let the faster ship chase a retreating target, the screen can end up behind it. Break off the chase at the edge of the Enforcer’s coverage or choose two Hammerheads, each rated at 90, for a more mobile pair.</p>"
         }
       ],
       "related": [
         {
-          "label": "Hammerhead",
-          "href": "/ships"
+          "label": "Ballistic Weapons",
+          "href": "/weapons/ballistic-weapons/"
         },
         {
-          "label": "Sunder",
-          "href": "/ships"
-        },
-        {
-          "label": "Enforcer",
-          "href": "/ships"
+          "label": "Point Defense Weapons",
+          "href": "/weapons/pd-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard 0.98.5a hulls. The system pages describe 0.98a effects. Comparisons exclude variants, modifications and officers.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Hammerhead",
+          "url": "https://starsector.wiki.gg/wiki/Hammerhead"
+        },
+        {
+          "label": "Starsector Wiki — Sunder",
+          "url": "https://starsector.wiki.gg/wiki/Sunder"
+        },
+        {
+          "label": "Starsector Wiki — Enforcer",
+          "url": "https://starsector.wiki.gg/wiki/Enforcer"
+        },
+        {
+          "label": "Starsector Wiki — Accelerated Ammo Feeder",
+          "url": "https://starsector.wiki.gg/wiki/Accelerated_Ammo_Feeder"
+        },
+        {
+          "label": "Starsector Wiki — High Energy Focus",
+          "url": "https://starsector.wiki.gg/wiki/High_Energy_Focus"
+        }
       ]
     },
     {
       "category": "ships",
       "id": "cruisers",
       "title": "Cruisers",
-      "summary": "Cruisers decide many midgame fights by combining staying power with specialized roles.",
+      "summary": "For a 50-point deployment, an Eagle and Aurora can split into a holding force and a flanker. Two Dominators spend the same points on a slow, armored gun line. Choose according to how far the fight will spread.",
       "stats": [
-        "Eagle",
-        "Dominator",
-        "Aurora",
-        "Mora",
-        "Line anchor"
+        "Eagle and Mora cost 20 DP",
+        "Dominator costs 25 DP",
+        "Aurora costs 30 DP"
       ],
       "tags": [
-        "Eagle",
-        "Dominator",
-        "Aurora",
-        "Mora",
-        "Line anchor",
-        "ships",
-        "Cruisers"
+        "Eagle and Mora cost 20 DP",
+        "Dominator costs 25 DP",
+        "Aurora costs 30 DP",
+        "Give the center a steady firing angle",
+        "Decide whether to commit a Dominator",
+        "Send an Aurora around the edge",
+        "What if the missing role is air support?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Cruisers decide many midgame fights by combining staying power with specialized roles.</p>"
+          "h": "Give the center a steady firing angle",
+          "body": "<p>The Eagle carries three forward medium ballistic hardpoints and three medium energy mounts. Pick a range where your main guns can work together. Use Maneuvering Jets to correct the angle when a target slides sideways. I would assign the Eagle to the center when another ship needs room to flank.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Eagle",
-            "Dominator",
-            "Aurora",
-            "Mora",
-            "Line anchor"
-          ]
+          "h": "Decide whether to commit a Dominator",
+          "body": "<p>Two large ballistic mounts, three medium missile mounts and 1,500 armor favor a deliberate approach. The Dominator has only 500 base flux dissipation and a top speed of 30. Test a sustained volley before filling every mount with a demanding gun. A Burn Drive approach can leave you committed to the wrong side of the battle.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Send an Aurora around the edge",
+          "body": "<p>With base top speed 80 and Plasma Jets, the Aurora can reach an exposed side while the Eagle holds attention. Look for a route back toward the Eagle before accelerating. At 800 armor the Aurora has far less margin for an unshielded exchange than a Dominator.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "What if the missing role is air support?",
+          "body": "<p>A Mora takes the same 20 DP as an Eagle and brings three fighter bays. Replacing the Eagle in that 50 DP pair buys wing coverage but removes the three forward ballistic hardpoints. Make that swap only if another part of the fleet can hold the center.</p>"
         }
       ],
       "related": [
         {
-          "label": "Eagle",
-          "href": "/ships"
+          "label": "Destroyers",
+          "href": "/ships/destroyers/"
         },
         {
-          "label": "Dominator",
-          "href": "/ships"
-        },
-        {
-          "label": "Aurora",
-          "href": "/ships"
+          "label": "Ballistic Weapons",
+          "href": "/weapons/ballistic-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Base ship cards for 0.98.5a. Standard hulls without officer, skill or hullmod adjustments. Tactical examples assume the stated deployment budget.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Eagle",
+          "url": "https://starsector.wiki.gg/wiki/Eagle"
+        },
+        {
+          "label": "Starsector Wiki — Dominator",
+          "url": "https://starsector.wiki.gg/wiki/Dominator"
+        },
+        {
+          "label": "Starsector Wiki — Aurora",
+          "url": "https://starsector.wiki.gg/wiki/Aurora"
+        },
+        {
+          "label": "Starsector Wiki — Mora",
+          "url": "https://starsector.wiki.gg/wiki/Mora"
+        }
       ]
     },
     {
       "category": "ships",
       "id": "capital-ships",
       "title": "Capital Ships",
-      "summary": "Capital ships are fleet centerpieces, not automatic victories.",
+      "summary": "With 60 deployment points available, a Paragon spends the entire allowance. An Onslaught leaves room for a 20-point cruiser. Choose the firing angle and the support you need before choosing the largest hull.",
       "stats": [
-        "Onslaught",
-        "Paragon",
-        "Conquest",
-        "Astral",
-        "Deployment cost"
+        "Onslaught and Conquest cost 40 DP",
+        "Astral costs 50 DP",
+        "Paragon costs 60 DP"
       ],
       "tags": [
-        "Onslaught",
-        "Paragon",
-        "Conquest",
-        "Astral",
-        "Deployment cost",
-        "ships",
-        "Capital Ships"
+        "Onslaught and Conquest cost 40 DP",
+        "Astral costs 50 DP",
+        "Paragon costs 60 DP",
+        "Hold a narrow approach",
+        "Fight across a wider front",
+        "Buy a shield anchor or a bomber platform",
+        "Compare campaign costs too"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Capital ships are fleet centerpieces, not automatic victories.</p>"
+          "h": "Hold a narrow approach",
+          "body": "<p>The Onslaught concentrates two built-in Thermal Pulse Cannons forward. Aim the bow down the approach and leave a cruiser where it can intercept a flanker. The large side turrets cannot both solve a target straight ahead. Turn slightly to bring a side gun into play only when your rear is covered. Check your heading before using Burn Drive to disengage.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Onslaught",
-            "Paragon",
-            "Conquest",
-            "Astral",
-            "Deployment cost"
-          ]
+          "h": "Fight across a wider front",
+          "body": "<p>At the same 40 DP, the Conquest trades that bow-first plan for a broadside. Use Maneuvering Jets to present the armed side. Its shield covers a 90-degree arc, so avoid drifting between two groups that can fire from opposite directions. Its listed top speed is 55 against the Onslaught’s 25.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Buy a shield anchor or a bomber platform",
+          "body": "<p>The Paragon brings a 360-degree shield and four large energy mounts. Fortress Shield can absorb a dangerous exchange at the cost of hard flux. Spend all 60 DP here only if the rest of your force already covers the flanks. For a strike group, the Astral instead brings six bays for 50 DP and leaves 10 for another hull.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Compare campaign costs too",
+          "body": "<p>Onslaught and Conquest both list 40 supplies per month. Over a hypothetical 10 light-years at base fuel rates, the Onslaught uses 150 fuel and the Conquest 100. If you repeatedly run short on the return leg, that difference may matter more than the equal deployment cost.</p>"
         }
       ],
       "related": [
         {
-          "label": "Onslaught",
-          "href": "/ships"
+          "label": "Cruisers",
+          "href": "/ships/cruisers/"
         },
         {
-          "label": "Paragon",
-          "href": "/ships"
-        },
-        {
-          "label": "Conquest",
-          "href": "/ships"
+          "label": "Carriers",
+          "href": "/ships/carriers/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Base ship cards for 0.98.5a. Standard hulls without officer, skill or hullmod adjustments. Tactical examples assume the stated deployment budget.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Onslaught",
+          "url": "https://starsector.wiki.gg/wiki/Onslaught"
+        },
+        {
+          "label": "Starsector Wiki — Conquest",
+          "url": "https://starsector.wiki.gg/wiki/Conquest"
+        },
+        {
+          "label": "Starsector Wiki — Paragon",
+          "url": "https://starsector.wiki.gg/wiki/Paragon"
+        },
+        {
+          "label": "Starsector Wiki — Astral",
+          "url": "https://starsector.wiki.gg/wiki/Astral"
+        },
+        {
+          "label": "Starsector Wiki — Eagle",
+          "url": "https://starsector.wiki.gg/wiki/Eagle"
+        }
       ]
     },
     {
       "category": "ships",
       "id": "phase-ships",
       "title": "Phase Ships",
-      "summary": "Phase ships trade normal durability for timing, burst and positional abuse.",
+      "summary": "Pick the spot where you will return to normal space before you cloak. You need enough room to emerge, fire and survive the cooldown. High hard flux can cost you the speed you expected to escape with.",
       "stats": [
-        "Afflictor",
-        "Harbinger",
-        "Doom",
-        "Phase cloak",
-        "Peak time"
+        "Three-second base recloak delay",
+        "Hard flux builds in phase",
+        "Check peak time"
       ],
       "tags": [
-        "Afflictor",
-        "Harbinger",
-        "Doom",
-        "Phase cloak",
-        "Peak time",
-        "ships",
-        "Phase Ships"
+        "Three-second base recloak delay",
+        "Hard flux builds in phase",
+        "Check peak time",
+        "Plan around the exit",
+        "Why the second pass feels slower",
+        "Pick the opening your fleet can exploit",
+        "Watch the second clock"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Phase ships trade normal durability for timing, burst and positional abuse.</p>"
+          "h": "Plan around the exit",
+          "body": "<p>In phase you can pass through another ship, but cannot emerge inside it. Your weapons cannot fire while phased. Aim for open space beside a distracted target. If you need to cross another hull to reach safety afterward, allow for three seconds in normal space before the standard cloak is available again.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Afflictor",
-            "Harbinger",
-            "Doom",
-            "Phase cloak",
-            "Peak time"
-          ]
+          "h": "Why the second pass feels slower",
+          "body": "<p>Cloaking generates hard flux and prevents its dissipation. At zero hard flux, accelerated time can give you three times normal effective movement. Without Adaptive Phase Coils, reaching half your flux capacity in hard flux cuts the movement factor in phase to one third. That cancels the speed advantage. Leave room to emerge voluntarily before full flux forces you out.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Pick the opening your fleet can exploit",
+          "body": "<p>The 12 DP Afflictor amplifies damage against a target but pays heavily in flux. Use it when allies are ready to fire. The 18 DP Harbinger can briefly disable a ship with Quantum Disruptor. Against another phase ship, that system can even force it back into normal space. For 35 DP the Doom adds Mine Strike and forward missile mounts. I would choose it to threaten a retreat route.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Watch the second clock",
+          "body": "<p>Listed peak performance times are 180 seconds for the Afflictor, 300 for the Harbinger and 420 for the Doom. Accelerated time also speeds up readiness degradation. Treat the figures as a comparison. Actual battle time depends on when enemies are present and how much time you spend phased. If the target keeps denying you a safe exit, return to support instead of circling in phase.</p>"
         }
       ],
       "related": [
         {
-          "label": "Afflictor",
-          "href": "/ships"
+          "label": "Phase Fleets",
+          "href": "/fleet-building/phase-fleets/"
         },
         {
-          "label": "Harbinger",
-          "href": "/ships"
-        },
-        {
-          "label": "Doom",
-          "href": "/ships"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "0.98.5a standard phase hulls and cloak. The combat readiness overview covers 0.98a. No Adaptive Phase Coils or officer bonuses.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Phase Cloak",
+          "url": "https://starsector.wiki.gg/wiki/Phase_Cloak"
+        },
+        {
+          "label": "Starsector Wiki — Afflictor",
+          "url": "https://starsector.wiki.gg/wiki/Afflictor"
+        },
+        {
+          "label": "Starsector Wiki — Harbinger",
+          "url": "https://starsector.wiki.gg/wiki/Harbinger"
+        },
+        {
+          "label": "Starsector Wiki — Doom",
+          "url": "https://starsector.wiki.gg/wiki/Doom"
+        },
+        {
+          "label": "Starsector Wiki — Combat guide",
+          "url": "https://starsector.wiki.gg/wiki/Combat_guide"
+        }
       ]
     },
     {
       "category": "ships",
       "id": "carriers",
       "title": "Carriers",
-      "summary": "Carriers project pressure through fighters, replacement rate and battle tempo.",
+      "summary": "Start with the wing’s job. Two Condors give four bays for 20 deployment points. A single Heron or Mora gives three at the same price, with different ways to survive and support a strike.",
       "stats": [
-        "Condor",
-        "Mora",
-        "Heron",
-        "Astral",
-        "Fighter doctrine"
+        "Condor has two bays",
+        "Heron and Mora have three each",
+        "Astral has six"
       ],
       "tags": [
-        "Condor",
-        "Mora",
-        "Heron",
-        "Astral",
-        "Fighter doctrine",
-        "ships",
-        "Carriers"
+        "Condor has two bays",
+        "Heron and Mora have three each",
+        "Astral has six",
+        "Choose where the carrier will fight",
+        "Plan the bomber’s return trip",
+        "Read a weak second strike",
+        "A six-bay decision"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Carriers project pressure through fighters, replacement rate and battle tempo.</p>"
+          "h": "Choose where the carrier will fight",
+          "body": "<p>Two Condors let you split the wings across two positions, but each hull has only 500 armor. For a mobile group I would take the Heron. Its base top speed is 80 and Targeting Feed boosts fighter damage. The Mora has a speed of 45, but 1,250 armor and Damper Field make it my choice when the line may collapse back onto the carrier.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Condor",
-            "Mora",
-            "Heron",
-            "Astral",
-            "Fighter doctrine"
-          ]
+          "h": "Plan the bomber’s return trip",
+          "body": "<p>Fit a wing using a fighter LPC in a bay. Bombers need to return after spending their payload, and a slow formation can take losses on approach. Send protection with them. If the squadron gets through but is spending too much time away from the target between attacks, consider the Astral’s Recall Device for quicker rearming.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Read a weak second strike",
+          "body": "<p>Watch the replacement rate alongside the wing count. Lost craft take longer to replace as the rate falls. If the first pass costs most of a wing, regroup before sending the survivors back. Check whether enemy point defense or the length of the approach is causing the losses.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "A six-bay decision",
+          "body": "<p>Two Herons cost 40 DP and can operate on separate flanks. One Astral costs 50 DP, groups all six bays together and brings two large missile mounts. Choose the pair for separated objectives, or the Astral for coordinated bomber cycles with missile support.</p>"
         }
       ],
       "related": [
         {
-          "label": "Condor",
-          "href": "/ships"
+          "label": "Capital Ships",
+          "href": "/ships/capital-ships/"
         },
         {
-          "label": "Mora",
-          "href": "/ships"
-        },
-        {
-          "label": "Heron",
-          "href": "/ships"
+          "label": "Point Defense Weapons",
+          "href": "/weapons/pd-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "0.98.5a standard carrier cards. The fighter overview covers 0.98a. Replacement advice uses observed wing losses as the decision point and assumes no exact drain rate.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Condor",
+          "url": "https://starsector.wiki.gg/wiki/Condor"
+        },
+        {
+          "label": "Starsector Wiki — Heron",
+          "url": "https://starsector.wiki.gg/wiki/Heron"
+        },
+        {
+          "label": "Starsector Wiki — Mora",
+          "url": "https://starsector.wiki.gg/wiki/Mora"
+        },
+        {
+          "label": "Starsector Wiki — Astral",
+          "url": "https://starsector.wiki.gg/wiki/Astral"
+        },
+        {
+          "label": "Starsector Wiki — Fighters",
+          "url": "https://starsector.wiki.gg/wiki/Fighters"
+        }
       ]
     },
     {
@@ -1178,444 +1184,524 @@ window.WikiData = {
       "category": "weapons",
       "id": "ballistic-weapons",
       "title": "Ballistic Weapons",
-      "summary": "Ballistics excel at pressure, armor cracking and efficient sustained fire.",
+      "summary": "Choose a firing distance before filling the medium ballistic slots. A Heavy Mauler reaches 1,000 units but a Heavy Needler reaches only 700. In the gap, your armor gun may spend its volleys hitting shields.",
       "stats": [
-        "Kinetic",
-        "High explosive",
-        "Ammo",
-        "Range",
-        "Flux efficiency"
+        "Kinetic for shields",
+        "High explosive for armor",
+        "Compare sustained flux"
       ],
       "tags": [
-        "Kinetic",
-        "High explosive",
-        "Ammo",
-        "Range",
-        "Flux efficiency",
-        "weapons",
-        "Ballistic Weapons"
+        "Kinetic for shields",
+        "High explosive for armor",
+        "Compare sustained flux",
+        "Read the damage type before the fire rate",
+        "Build around a shared engagement range",
+        "Check whether the ship can afford both guns",
+        "When a close-range swap backfires"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Ballistics excel at pressure, armor cracking and efficient sustained fire.</p>"
+          "h": "Read the damage type before the fire rate",
+          "body": "<p>A ballistic mount can hold weapons with very different jobs. A hypothetical 100 points of kinetic damage counts as 200 against shields and 50 against armor. High explosive reverses those values. Armor can reduce the hit further, and shield efficiency changes the resulting flux. These figures compare the damage types before those steps.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Kinetic",
-            "High explosive",
-            "Ammo",
-            "Range",
-            "Flux efficiency"
-          ]
+          "h": "Build around a shared engagement range",
+          "body": "<p>At 750 units, a medium Heavy Autocannon reaches the target with its 800 range while a Heavy Needler falls short. The autocannon costs 10 ordnance points, five fewer than the Needler, but has very poor listed accuracy. If the target is small, watch where the shots actually land before accepting that saving.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Check whether the ship can afford both guns",
+          "body": "<p>One Heavy Needler and one Heavy Mauler cost 27 ordnance points. Their listed average flux costs add to 320 per second when both keep firing. A ship dissipating 300 would gain 20 flux per second on those weapons alone. Leave additional room for shields, and expect bursts to move the gauge faster than the average.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When a close-range swap backfires",
+          "body": "<p>An Assault Chaingun cuts the armor weapon’s reach to 450 and raises its listed flux demand to 400 per second. At 600 units that gun contributes nothing. I would use it on a ship that can close and stay close. If you want a limited-ammunition finishing volley instead, check for a separate missile mount and save its shots for an opening.</p>"
         }
       ],
       "related": [
         {
-          "label": "Kinetic",
-          "href": "/weapons"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         },
         {
-          "label": "High explosive",
-          "href": "/weapons"
-        },
-        {
-          "label": "Ammo",
-          "href": "/weapons"
+          "label": "Best Weapons in Starsector",
+          "href": "/weapons/best-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodified 0.98a weapon cards and flux rules, with damage multipliers checked against 0.98.5a. Examples exclude range bonuses and incoming fire.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Weapons",
+          "url": "https://starsector.wiki.gg/wiki/Weapons"
+        },
+        {
+          "label": "Starsector Wiki — Damage Types",
+          "url": "https://starsector.wiki.gg/wiki/Damage_Types"
+        },
+        {
+          "label": "Starsector Wiki — Heavy Needler",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Needler"
+        },
+        {
+          "label": "Starsector Wiki — Heavy Autocannon",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Autocannon"
+        },
+        {
+          "label": "Starsector Wiki — Heavy Mauler",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Mauler"
+        },
+        {
+          "label": "Starsector Wiki — Assault Chaingun",
+          "url": "https://starsector.wiki.gg/wiki/Assault_Chaingun"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        }
       ]
     },
     {
       "category": "weapons",
       "id": "energy-weapons",
       "title": "Energy Weapons",
-      "summary": "Energy weapons offer flexible damage packages at the cost of flux pressure.",
+      "summary": "The energy slot tells you what fits. The damage type and delivery method tell you what to shoot. For repeat pressure, try a Pulse Laser. For a brief opening, bank Autopulse charges. For fire support, check the beam’s damage type.",
       "stats": [
-        "Pulse lasers",
-        "Beams",
-        "High tech",
-        "Flux load",
-        "Shield pressure"
+        "Pulse Laser at 600 range",
+        "Autopulse Laser at 700",
+        "Beam options at 1,000"
       ],
       "tags": [
-        "Pulse lasers",
-        "Beams",
-        "High tech",
-        "Flux load",
-        "Shield pressure",
-        "weapons",
-        "Energy Weapons"
+        "Pulse Laser at 600 range",
+        "Autopulse Laser at 700",
+        "Beam options at 1,000",
+        "Projectile pressure on a raised shield",
+        "Can the ship run two Pulse Lasers?",
+        "A charged weapon has two budgets",
+        "When a beam fits better"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Energy weapons offer flexible damage packages at the cost of flux pressure.</p>"
+          "h": "Projectile pressure on a raised shield",
+          "body": "<p>A medium Pulse Laser fires energy bolts for 100 base damage at 80 flux per shot. Standard energy damage has equal multipliers against shields and armor, before their separate defenses apply. Ordinary in-range projectile hits add hard flux to a raised shield, while standard beams add soft flux the target can dissipate with its shield up.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Pulse lasers",
-            "Beams",
-            "High tech",
-            "Flux load",
-            "Shield pressure"
-          ]
+          "h": "Can the ship run two Pulse Lasers?",
+          "body": "<p>One lists 240 flux per second. Two draw 480. On a hypothetical ship dissipating 500 per second, that leaves 20 for sustained shield upkeep and other weapons. If upkeep alone is 60, the ship gains 40 flux per second before incoming hits. Shorten the firing window or remove a gun if you cannot make room to recover.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "A charged weapon has two budgets",
+          "body": "<p>The large Autopulse Laser stores 30 charges. Ten shots cost 1,250 firing flux for 1,500 base damage if all ten shots connect. Its listed sustained flux cost is only 250 per second, but its burst rate is 1,250 per second. Check the space left on the flux bar before committing to a full burst.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When a beam fits better",
+          "body": "<p>At 900 units the two projectile choices above fall short on base range. A medium Graviton Beam and a large High Intensity Laser each reach 1,000. The former supports shield pressure with kinetic damage. The latter deals high-explosive damage to exposed armor. Both use energy mounts despite their different effects.</p>"
         }
       ],
       "related": [
         {
-          "label": "Pulse lasers",
-          "href": "/weapons"
+          "label": "Beam Weapons",
+          "href": "/weapons/beam-weapons/"
         },
         {
-          "label": "Beams",
-          "href": "/weapons"
-        },
-        {
-          "label": "High tech",
-          "href": "/weapons"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard 0.98a weapons and shield mechanics, with 0.98.5a damage-type checks. Hypothetical flux examples omit enemy fire, officer bonuses and equipment modifiers.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Weapons",
+          "url": "https://starsector.wiki.gg/wiki/Weapons"
+        },
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Starsector Wiki — Damage Types",
+          "url": "https://starsector.wiki.gg/wiki/Damage_Types"
+        },
+        {
+          "label": "Starsector Wiki — Pulse Laser",
+          "url": "https://starsector.wiki.gg/wiki/Pulse_Laser"
+        },
+        {
+          "label": "Starsector Wiki — Autopulse Laser",
+          "url": "https://starsector.wiki.gg/wiki/Autopulse_Laser"
+        },
+        {
+          "label": "Starsector Wiki — Graviton Beam",
+          "url": "https://starsector.wiki.gg/wiki/Graviton_Beam"
+        },
+        {
+          "label": "Starsector Wiki — High Intensity Laser",
+          "url": "https://starsector.wiki.gg/wiki/High_Intensity_Laser"
+        }
       ]
     },
     {
       "category": "weapons",
       "id": "missile-weapons",
       "title": "Missile Weapons",
-      "summary": "Missiles create burst windows that must be timed, protected and followed up.",
+      "summary": "Use a Sabot to pressure a raised shield, a guided Harpoon to punish an opening and a Reaper when you can predict the target’s path. Save enough ammunition to act on the opening you create.",
       "stats": [
-        "Harpoons",
-        "Sabots",
-        "Torpedoes",
-        "Ammo limits",
-        "Finisher role"
+        "Sabot SRM for shields",
+        "Harpoon MRM for exposed targets",
+        "Reaper is unguided"
       ],
       "tags": [
-        "Harpoons",
-        "Sabots",
-        "Torpedoes",
-        "Ammo limits",
-        "Finisher role",
-        "weapons",
-        "Missile Weapons"
+        "Sabot SRM for shields",
+        "Harpoon MRM for exposed targets",
+        "Reaper is unguided",
+        "Read the target before launching",
+        "Give the finisher time to arrive",
+        "When to risk the torpedo",
+        "Count firing opportunities, not just rounds"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Missiles create burst windows that must be timed, protected and followed up.</p>"
+          "h": "Read the target before launching",
+          "body": "<p>The small Sabot SRM carries three missiles and has a listed range of 1,200. The guided first stage releases five kinetic penetrators. If all five hit the shield, their combined 1,000 base damage counts as 2,000 shield damage before shield efficiency. A target that lowers its shield changes that calculation. Do not assume every launch produces an overload.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Harpoons",
-            "Sabots",
-            "Torpedoes",
-            "Ammo limits",
-            "Finisher role"
-          ]
+          "h": "Give the finisher time to arrive",
+          "body": "<p>The small Harpoon MRM carries three guided missiles and reaches 2,500. Its 750 high-explosive damage per missile is more useful against exposed armor than a raised shield. Against a ship already close to overload, launch when your guns or allies can keep it under pressure through the missile’s flight. Check for point defense along the approach.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When to risk the torpedo",
+          "body": "<p>The small Reaper-class Torpedo gives one unguided shot at a listed range of 1,200. Its 4,000 base damage makes a clean hit attractive. If the target is turning freely, wait. I would fire across a short, predictable line when the enemy is committed to a turn or has little room to dodge.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Count firing opportunities, not just rounds",
+          "body": "<p>The medium Sabot SRM Pod and Harpoon MRM Pod each hold 12 rounds. The Sabot pod fires pairs, giving six full salvos. The Harpoon pod fires four at a time, giving only three. If you launch once from each pod at every target, the Harpoons run out while six Sabots remain.</p>"
         }
       ],
       "related": [
         {
-          "label": "Harpoons",
-          "href": "/weapons"
+          "label": "Missile Saturation",
+          "href": "/combat/missile-saturation/"
         },
         {
-          "label": "Sabots",
-          "href": "/weapons"
-        },
-        {
-          "label": "Torpedoes",
-          "href": "/weapons"
+          "label": "Point Defense Weapons",
+          "href": "/weapons/pd-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "0.98a standard launchers and pods. Damage multipliers checked against 0.98.5a. No ammo bonuses, interception or misses in the numerical example.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Missile",
+          "url": "https://starsector.wiki.gg/wiki/Missile"
+        },
+        {
+          "label": "Starsector Wiki — Weapons",
+          "url": "https://starsector.wiki.gg/wiki/Weapons"
+        },
+        {
+          "label": "Starsector Wiki — Sabot SRM",
+          "url": "https://starsector.wiki.gg/wiki/Sabot_SRM"
+        },
+        {
+          "label": "Starsector Wiki — Harpoon MRM",
+          "url": "https://starsector.wiki.gg/wiki/Harpoon_MRM"
+        },
+        {
+          "label": "Starsector Wiki — Reaper-class Torpedo",
+          "url": "https://starsector.wiki.gg/wiki/Reaper-class_Torpedo"
+        },
+        {
+          "label": "Starsector Wiki — Sabot SRM Pod",
+          "url": "https://starsector.wiki.gg/wiki/Sabot_SRM_Pod"
+        },
+        {
+          "label": "Starsector Wiki — Harpoon MRM Pod",
+          "url": "https://starsector.wiki.gg/wiki/Harpoon_MRM_Pod"
+        },
+        {
+          "label": "Starsector Wiki — Damage Types",
+          "url": "https://starsector.wiki.gg/wiki/Damage_Types"
+        },
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        }
       ]
     },
     {
       "category": "weapons",
       "id": "pd-weapons",
       "title": "Point Defense Weapons",
-      "summary": "Point defense decides whether missiles and fighters become damage or background noise.",
+      "summary": "Watch where the first missile gets through. If no turret can turn toward that side, improve the arc. If the guns track the salvo but cannot clear it, overlap their fire or move an escort closer.",
       "stats": [
-        "PD lasers",
-        "Flak",
-        "Vulcans",
-        "Coverage arcs",
-        "Escort ships"
+        "PD Laser for tracking",
+        "Flak Cannon for groups",
+        "Vulcan Cannon for close defense"
       ],
       "tags": [
-        "PD lasers",
-        "Flak",
-        "Vulcans",
-        "Coverage arcs",
-        "Escort ships",
-        "weapons",
-        "Point Defense Weapons"
+        "PD Laser for tracking",
+        "Flak Cannon for groups",
+        "Vulcan Cannon for close defense",
+        "Start with the uncovered side",
+        "Match the gun to the available mount",
+        "Try the 400-unit check",
+        "Put the escort on the approach"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Point defense decides whether missiles and fighters become damage or background noise.</p>"
+          "h": "Start with the uncovered side",
+          "body": "<p>Check the mounting arc before comparing damage. Turrets cover wider angles than fixed hardpoints. For an enemy bomber approaching from behind, look for an aft-facing turret. A second forward mount may leave the same gap even if its weapon has more range.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "PD lasers",
-            "Flak",
-            "Vulcans",
-            "Coverage arcs",
-            "Escort ships"
-          ]
+          "h": "Match the gun to the available mount",
+          "body": "<p>A small energy PD Laser tracks missiles and fighters out to 500. A medium ballistic Flak Cannon reaches the same distance and uses proximity-fused shells to scatter fragments. Give flak a clear view of the direction from which groups approach. With only a small ballistic slot, a Vulcan Cannon offers rapid fire at 250 range. Prolonged bursts hurt its accuracy.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Try the 400-unit check",
+          "body": "<p>Imagine a missile 400 units from each gun, directly inside its arc. The laser and flak can already engage. The Vulcan needs the missile to close another 150 units. If a target goes from outside the Vulcan’s range to impact before you see useful fire, consider earlier coverage instead of another short gun.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Put the escort on the approach",
+          "body": "<p>An Enforcer has medium ballistic side turrets with coverage toward the bow and stern. Try one with flak on the threatened side of a carrier. In the simulator, repeat an attack from the same direction and watch whether the escort fires before the missiles reach the carrier. Range is measured from the defending weapon in this example.</p>"
         }
       ],
       "related": [
         {
-          "label": "PD lasers",
-          "href": "/weapons"
+          "label": "Missile Weapons",
+          "href": "/weapons/missile-weapons/"
         },
         {
-          "label": "Flak",
-          "href": "/weapons"
-        },
-        {
-          "label": "Vulcans",
-          "href": "/weapons"
+          "label": "Destroyers",
+          "href": "/ships/destroyers/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "0.98a weapon cards and refit reference, 0.98.5a Enforcer. Geometric example ignores projectile travel, targeting delay, modifiers and obstruction. It does not predict interceptions.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Weapons",
+          "url": "https://starsector.wiki.gg/wiki/Weapons"
+        },
+        {
+          "label": "Starsector Wiki — PD Laser",
+          "url": "https://starsector.wiki.gg/wiki/PD_Laser"
+        },
+        {
+          "label": "Starsector Wiki — Flak Cannon",
+          "url": "https://starsector.wiki.gg/wiki/Flak_Cannon"
+        },
+        {
+          "label": "Starsector Wiki — Vulcan Cannon",
+          "url": "https://starsector.wiki.gg/wiki/Vulcan_Cannon"
+        },
+        {
+          "label": "Starsector Wiki — Enforcer",
+          "url": "https://starsector.wiki.gg/wiki/Enforcer"
+        },
+        {
+          "label": "Starsector Wiki — Refit Screen",
+          "url": "https://starsector.wiki.gg/wiki/Refit_Screen"
+        }
       ]
     },
     {
       "category": "weapons",
       "id": "beam-weapons",
       "title": "Beam Weapons",
-      "summary": "Beams create constant pressure, control and finishing power against overloaded targets.",
+      "summary": "If beams keep touching an enemy shield but the flux bar barely moves, check what else is hitting it. Ordinary beams generate soft flux, which the defender can dissipate with the shield still up.",
       "stats": [
-        "Tactical lasers",
-        "HIL",
-        "Range",
-        "Soft flux",
-        "Target pressure"
+        "Tactical Laser for reach",
+        "Graviton Beam for shield support",
+        "High Intensity Laser for armor"
       ],
       "tags": [
-        "Tactical lasers",
-        "HIL",
-        "Range",
-        "Soft flux",
-        "Target pressure",
-        "weapons",
-        "Beam Weapons"
+        "Tactical Laser for reach",
+        "Graviton Beam for shield support",
+        "High Intensity Laser for armor",
+        "Why a steady hit may achieve little",
+        "Pick the beam for the opening",
+        "A support battery at 1,000 range",
+        "Should you fit High Scatter Amplifier?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Beams create constant pressure, control and finishing power against overloaded targets.</p>"
+          "h": "Why a steady hit may achieve little",
+          "body": "<p>Beams apply damage along the line of fire without projectile travel. An ordinary beam can keep making contact while the target sheds soft flux. Pair it with in-range projectile fire to add hard flux. If the defender keeps recovering, check whether your projectiles are actually in range when the beam starts.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Tactical lasers",
-            "HIL",
-            "Range",
-            "Soft flux",
-            "Target pressure"
-          ]
+          "h": "Pick the beam for the opening",
+          "body": "<p>The small Tactical Laser offers 1,000 range at 60 flux per second. For a medium mount, the Graviton Beam at the same range helps other weapons pressure the shield. On a large mount, the High Intensity Laser deals high-explosive damage. Keep it on an exposed armor face when an overload drops the shield.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "A support battery at 1,000 range",
+          "body": "<p>A Graviton Beam and a High Intensity Laser together draw 75 plus 400 flux per second. With 500 dissipation, that leaves only 25 per second for other sustained costs. One Tactical Laser adds 60 and pushes the battery 35 above the limit before shield upkeep.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Should you fit High Scatter Amplifier?",
+          "body": "<p>The hullmod makes beams inflict hard flux but halves the portion of base range above 200. A 1,000-range beam falls to 600 before other modifiers. If your plan depends on supporting an ally from 800 away, keep the ordinary beam or change your position first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tactical lasers",
-          "href": "/weapons"
+          "label": "Energy Weapons",
+          "href": "/weapons/energy-weapons/"
         },
         {
-          "label": "HIL",
-          "href": "/weapons"
-        },
-        {
-          "label": "Range",
-          "href": "/weapons"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodified 0.98a beam mechanics and cards except where the amplifier is specified. Tactical Laser and damage-type data use 0.98.5a. No ship-specific range bonuses.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Weapons",
+          "url": "https://starsector.wiki.gg/wiki/Weapons"
+        },
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Starsector Wiki — Tactical Laser",
+          "url": "https://starsector.wiki.gg/wiki/Tactical_Laser"
+        },
+        {
+          "label": "Starsector Wiki — Graviton Beam",
+          "url": "https://starsector.wiki.gg/wiki/Graviton_Beam"
+        },
+        {
+          "label": "Starsector Wiki — High Intensity Laser",
+          "url": "https://starsector.wiki.gg/wiki/High_Intensity_Laser"
+        },
+        {
+          "label": "Starsector Wiki — Damage Types",
+          "url": "https://starsector.wiki.gg/wiki/Damage_Types"
+        },
+        {
+          "label": "Starsector Wiki — High Scatter Amplifier",
+          "url": "https://starsector.wiki.gg/wiki/High_Scatter_Amplifier"
+        }
       ]
     },
     {
       "category": "weapons",
       "id": "best-weapons",
       "title": "Best Weapons in Starsector",
-      "summary": "Weapon tiering depends on mount size, range, flux, target armor and fleet doctrine.",
+      "summary": "My first choices are the Heavy Needler for breaking shields and the Heavy Mauler for hitting exposed armor. If you fight beyond 700 range, change the shield weapon or bring a closer ally.",
       "stats": [
-        "Needlers",
-        "Heavy maulers",
-        "Sabots",
-        "Autopulse",
-        "HIL"
+        "Medium ballistic pair costs 27 OP",
+        "Small Sabot for burst",
+        "Large energy choice depends on range"
       ],
       "tags": [
-        "Needlers",
-        "Heavy maulers",
-        "Sabots",
-        "Autopulse",
-        "HIL",
-        "weapons",
-        "Best Weapons in Starsector"
+        "Medium ballistic pair costs 27 OP",
+        "Small Sabot for burst",
+        "Large energy choice depends on range",
+        "Best medium ballistic pair for a close pass",
+        "Best small missile for a short shield opening",
+        "Best large energy choice depends on the target",
+        "Break a tie with a repeatable test"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Weapon tiering depends on mount size, range, flux, target armor and fleet doctrine.</p>"
+          "h": "Best medium ballistic pair for a close pass",
+          "body": "<p>At 650 range the Heavy Needler and Heavy Mauler can both fire. The Needler puts kinetic damage into shields. Follow with the Mauler’s high-explosive burst when the shield drops. The pair needs two medium ballistic slots and 27 ordnance points. At 900 range only the Mauler reaches, leaving the enemy free to catch its shots on a shield.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Needlers",
-            "Heavy maulers",
-            "Sabots",
-            "Autopulse",
-            "HIL"
-          ]
+          "h": "Best small missile for a short shield opening",
+          "body": "<p>If you have room for one small missile rack and your main guns already break armor, I would spend 4 points on a Sabot SRM. It gives three launches. Use one when your guns are ready to follow up. Against an opponent that keeps its shield down, a guided Harpoon MRM offers high-explosive damage for the same points.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Best large energy choice depends on the target",
+          "body": "<p>At 20 points each, the Autopulse Laser and High Intensity Laser compete for the same mount. Pick the Autopulse for a charged burst inside 700. At 850, pick the High Intensity Laser if allies can open a shield. Its 1,000 range reaches that far, but its high-explosive beam is poor at forcing the shield down alone.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Break a tie with a repeatable test",
+          "body": "<p>In the refit simulator, face the same target twice. Change one weapon and keep the rest of the loadout fixed. Count how many openings end before your second weapon fires. If both tests fail because the target stays outside the shorter gun’s reach, fix the range mismatch before spending more points.</p>"
         }
       ],
       "related": [
         {
-          "label": "Needlers",
-          "href": "/weapons"
+          "label": "Ballistic Weapons",
+          "href": "/weapons/ballistic-weapons/"
         },
         {
-          "label": "Heavy maulers",
-          "href": "/weapons"
-        },
-        {
-          "label": "Sabots",
-          "href": "/weapons"
+          "label": "Beam Weapons",
+          "href": "/weapons/beam-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Recommendations use standard 0.98a mount and weapon cards, with 0.98.5a damage-type multipliers. No range extensions or extra missiles. Suggested tests are not recorded results.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Heavy Needler",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Needler"
+        },
+        {
+          "label": "Starsector Wiki — Heavy Mauler",
+          "url": "https://starsector.wiki.gg/wiki/Heavy_Mauler"
+        },
+        {
+          "label": "Starsector Wiki — Sabot SRM",
+          "url": "https://starsector.wiki.gg/wiki/Sabot_SRM"
+        },
+        {
+          "label": "Starsector Wiki — Harpoon MRM",
+          "url": "https://starsector.wiki.gg/wiki/Harpoon_MRM"
+        },
+        {
+          "label": "Starsector Wiki — Autopulse Laser",
+          "url": "https://starsector.wiki.gg/wiki/Autopulse_Laser"
+        },
+        {
+          "label": "Starsector Wiki — High Intensity Laser",
+          "url": "https://starsector.wiki.gg/wiki/High_Intensity_Laser"
+        },
+        {
+          "label": "Starsector Wiki — Damage Types",
+          "url": "https://starsector.wiki.gg/wiki/Damage_Types"
+        },
+        {
+          "label": "Starsector Wiki — Refit Screen",
+          "url": "https://starsector.wiki.gg/wiki/Refit_Screen"
+        }
       ]
     },
     {
@@ -1815,592 +1901,533 @@ window.WikiData = {
       "category": "hullmods",
       "id": "best-hullmods",
       "title": "Best Hullmods",
-      "summary": "Hullmods define what a ship is allowed to be good at.",
+      "summary": "Choose the hullmod that fixes the first failure in combat. Range helps a cruiser that cannot open fire. Shield efficiency helps one that retreats as soon as the exchange starts.",
       "stats": [
-        "Integrated Targeting Unit",
-        "Hardened Shields",
-        "Expanded Missile Racks",
-        "Resistant Flux Conduits",
-        "S-mods"
+        "Check hull size before comparing costs.",
+        "Missile capacity and firing speed are different limits.",
+        "Venting bonuses apply during active venting."
       ],
       "tags": [
-        "Integrated Targeting Unit",
-        "Hardened Shields",
-        "Expanded Missile Racks",
-        "Resistant Flux Conduits",
-        "S-mods",
-        "hullmods",
-        "Best Hullmods"
+        "Check hull size before comparing costs.",
+        "Missile capacity and firing speed are different limits.",
+        "Venting bonuses apply during active venting.",
+        "When the main guns arrive too late",
+        "When the shield fills the flux bar",
+        "When weapons stop working",
+        "Make a fair comparison"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Hullmods define what a ship is allowed to be good at.</p>"
+          "h": "When the main guns arrive too late",
+          "body": "<p>Integrated Targeting Unit extends ballistic and energy range by 10%, 20%, 40% or 60% from frigate through capital. A cruiser gun with 800 base range reaches 1,120 with the 40% bonus alone. Do not count on the same increase for missiles. Dedicated Targeting Core cannot be combined with it.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Integrated Targeting Unit",
-            "Hardened Shields",
-            "Expanded Missile Racks",
-            "Resistant Flux Conduits",
-            "S-mods"
-          ]
+          "h": "When the shield fills the flux bar",
+          "body": "<p>Hardened Shields reduces damage taken by shields by 20%. Try it when incoming hits drive the problem. If flux rises even while firing without taking hits with shields down, compare weapon costs with dissipation before spending points on shield protection.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When weapons stop working",
+          "body": "<p>If EMP hits are disabling components, Resistant Flux Conduits halves EMP damage and improves dissipation while venting by 25%. That venting bonus does not pay for sustained gunfire. For a missile ship that simply runs dry, Expanded Missile Racks doubles ammunition. Check the build-in penalty carefully if you rely on rapid follow-up shots.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Make a fair comparison",
+          "body": "<p>On a cruiser, Hardened Shields and Integrated Targeting Unit each cost 15 OP. Keep the guns, officer and opponent fixed and swap only that slot. Compare where the first shot lands and whether you can stay in range long enough to fire a second cycle.</p>"
         }
       ],
       "related": [
         {
-          "label": "Integrated Targeting Unit",
-          "href": "/hullmods"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         },
         {
-          "label": "Hardened Shields",
-          "href": "/hullmods"
-        },
-        {
-          "label": "Expanded Missile Racks",
-          "href": "/hullmods"
+          "label": "S-Mod Planning",
+          "href": "/hullmods/s-mod-planning/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a. Ordinary hullmods and standard guns, no additional range modifiers.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Hullmods",
+          "url": "https://starsector.wiki.gg/wiki/Hullmods"
+        },
+        {
+          "label": "Starsector Wiki — Integrated Targeting Unit",
+          "url": "https://starsector.wiki.gg/wiki/Integrated_Targeting_Unit"
+        },
+        {
+          "label": "Starsector Wiki — Hardened Shields",
+          "url": "https://starsector.wiki.gg/wiki/Hardened_Shields"
+        },
+        {
+          "label": "Starsector Wiki — Resistant Flux Conduits",
+          "url": "https://starsector.wiki.gg/wiki/Resistant_Flux_Conduits"
+        },
+        {
+          "label": "Starsector Wiki — Expanded Missile Racks",
+          "url": "https://starsector.wiki.gg/wiki/Expanded_Missile_Racks"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Starsector Wiki — EMP",
+          "url": "https://starsector.wiki.gg/wiki/EMP"
+        }
       ]
     },
     {
       "category": "hullmods",
       "id": "logistics-hullmods",
       "title": "Logistics Hullmods",
-      "summary": "Logistics hullmods reduce the quiet costs that end campaigns.",
+      "summary": "At the dock, identify the ship limiting the next trip. Fix the slowest hull for travel, the most expensive one for upkeep or a leading sensor contact for stealth.",
       "stats": [
-        "Efficiency Overhaul",
-        "Augmented Drive Field",
-        "Insulated Engine Assembly",
-        "Surveying Equipment",
-        "Expanded Cargo Holds"
+        "Two ordinary logistics hullmods per ship.",
+        "Install or remove them while docked.",
+        "Permanent logistics conversions do not occupy those two slots."
       ],
       "tags": [
-        "Efficiency Overhaul",
-        "Augmented Drive Field",
-        "Insulated Engine Assembly",
-        "Surveying Equipment",
-        "Expanded Cargo Holds",
-        "hullmods",
-        "Logistics Hullmods"
+        "Two ordinary logistics hullmods per ship.",
+        "Install or remove them while docked.",
+        "Permanent logistics conversions do not occupy those two slots.",
+        "Pick the ship that changes fleet speed",
+        "Trade carrying space against upkeep",
+        "Fit the route you actually fly"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Logistics hullmods reduce the quiet costs that end campaigns.</p>"
+          "h": "Pick the ship that changes fleet speed",
+          "body": "<p>Augmented Drive Field adds two maximum burn levels. Suppose two freighters both have burn 7 and the rest of the fleet has burn 9. Raising only one freighter to 9 still leaves a burn 7 ship. Raise both and the slowest ship now has burn 9, before fleetwide modifiers.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Efficiency Overhaul",
-            "Augmented Drive Field",
-            "Insulated Engine Assembly",
-            "Surveying Equipment",
-            "Expanded Cargo Holds"
-          ]
+          "h": "Trade carrying space against upkeep",
+          "body": "<p>Efficiency Overhaul cuts the ship’s maintenance supplies, fuel use and minimum crew by 20%. It also accelerates recovery, but faster readiness recovery still costs the same total supplies.</p><p>Expanded Cargo Holds adds the larger of a size-based increase or 30% of capacity. A cruiser-sized freighter with 500 base space gains 150 rather than the fixed 100. The normal mod raises civilian-grade maintenance by half. Consider a permanent conversion if you will keep hauling with this hull.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Fit the route you actually fly",
+          "body": "<p>For a survey trip, Surveying Equipment lowers machinery and supply requirements. Compare the displayed survey cost before buying another upgrade. For a smuggling route, inspect the five largest ship profiles on the sensor tooltip. Insulated Engine Assembly halves the fitted ship’s profile. Reducing an already quiet sixth ship cannot lower the current top five.</p>"
         }
       ],
       "related": [
         {
-          "label": "Efficiency Overhaul",
-          "href": "/hullmods"
+          "label": "Best Industry Skills",
+          "href": "/skills/best-industry-skills/"
         },
         {
-          "label": "Augmented Drive Field",
-          "href": "/hullmods"
-        },
-        {
-          "label": "Insulated Engine Assembly",
-          "href": "/hullmods"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a, unmodified hull values without fleetwide bonuses or stacking effects.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Hullmods",
+          "url": "https://starsector.wiki.gg/wiki/Hullmods"
+        },
+        {
+          "label": "Starsector Wiki — Augmented Drive Field",
+          "url": "https://starsector.wiki.gg/wiki/Augmented_Drive_Field"
+        },
+        {
+          "label": "Starsector Wiki — Sustained Burn",
+          "url": "https://starsector.wiki.gg/wiki/Sustained_Burn"
+        },
+        {
+          "label": "Starsector Wiki — Efficiency Overhaul",
+          "url": "https://starsector.wiki.gg/wiki/Efficiency_Overhaul"
+        },
+        {
+          "label": "Starsector Wiki — Expanded Cargo Holds",
+          "url": "https://starsector.wiki.gg/wiki/Expanded_Cargo_Holds"
+        },
+        {
+          "label": "Starsector Wiki — Surveying Equipment",
+          "url": "https://starsector.wiki.gg/wiki/Surveying_Equipment"
+        },
+        {
+          "label": "Starsector Wiki — Insulated Engine Assembly",
+          "url": "https://starsector.wiki.gg/wiki/Insulated_Engine_Assembly"
+        },
+        {
+          "label": "Starsector Wiki — Sensors",
+          "url": "https://starsector.wiki.gg/wiki/Sensors"
+        },
+        {
+          "label": "Starsector Wiki — Campaign guide",
+          "url": "https://starsector.wiki.gg/wiki/Campaign_guide"
+        }
       ]
     },
     {
       "category": "hullmods",
       "id": "s-mod-planning",
       "title": "S-Mod Planning",
-      "summary": "Story-point hullmods should solve permanent doctrine problems, not passing annoyances.",
+      "summary": "Budget the points you would spend after the conversion. A hullmod that frees 20 ordnance points can still make a missile cruiser worse if its permanent effect slows the salvo you built around.",
       "stats": [
-        "Story points",
-        "Ordnance points",
-        "Build identity",
-        "Officer synergy",
-        "Long-term value"
+        "A normal conversion costs one story point.",
+        "Most ships have two standard S-mod slots.",
+        "Read the permanent effect before confirming."
       ],
       "tags": [
-        "Story points",
-        "Ordnance points",
-        "Build identity",
-        "Officer synergy",
-        "Long-term value",
-        "hullmods",
-        "S-Mod Planning"
+        "A normal conversion costs one story point.",
+        "Most ships have two standard S-mod slots.",
+        "Read the permanent effect before confirming.",
+        "Separate three kinds of upgrade",
+        "Price a missile cruiser with its assigned captain",
+        "Compare a dedicated freighter"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Story-point hullmods should solve permanent doctrine problems, not passing annoyances.</p>"
+          "h": "Separate three kinds of upgrade",
+          "body": "<p>A removable hullmod usually spends ordnance points (OP). Building it in makes it permanent, returns that OP budget and may add a bonus or penalty. Best of the Best raises the usual limit from two permanent conversions to three. Enhancing an eligible factory-installed hullmod costs a story point but uses no conversion slot. That factory mod already cost zero OP.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Story points",
-            "Ordnance points",
-            "Build identity",
-            "Officer synergy",
-            "Long-term value"
-          ]
+          "h": "Price a missile cruiser with its assigned captain",
+          "body": "<p>Expanded Missile Racks costs a cruiser 20 OP. The ordinary mod doubles missile ammunition. The permanent version frees those 20 OP but cuts missile firing rate by 20%. Try the normal version with your actual officer first. Missile Specialization already increases the ammunition supply. If the ship ends a fight with missiles left but cannot fire the next volley soon enough, keep the racks removable or try spending those points elsewhere.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Compare a dedicated freighter",
+          "body": "<p>A civilian freighter that always carries Expanded Cargo Holds offers a different return. Building it in doubles the cargo gain and removes the ordinary maintenance penalty. A permanent logistics mod also frees an ordinary logistics slot. Name the second upgrade you would fit with the released capacity before committing a story point.</p>"
         }
       ],
       "related": [
         {
-          "label": "Story points",
-          "href": "/hullmods"
+          "label": "Best Hullmods",
+          "href": "/hullmods/best-hullmods/"
         },
         {
-          "label": "Ordnance points",
-          "href": "/hullmods"
-        },
-        {
-          "label": "Build identity",
-          "href": "/hullmods"
+          "label": "Min-Maxing Officers",
+          "href": "/guides/officer-min-maxing/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector 0.98a examples, normal refits. Check later versions for altered S-mod effects.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Hullmods",
+          "url": "https://starsector.wiki.gg/wiki/Hullmods"
+        },
+        {
+          "label": "Starsector Wiki — Expanded Missile Racks",
+          "url": "https://starsector.wiki.gg/wiki/Expanded_Missile_Racks"
+        },
+        {
+          "label": "Starsector Wiki — Expanded Cargo Holds",
+          "url": "https://starsector.wiki.gg/wiki/Expanded_Cargo_Holds"
+        },
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        }
       ]
     },
     {
       "category": "skills",
       "id": "best-combat-skills",
       "title": "Best Combat Skills",
-      "summary": "Combat skills turn one flagship from useful to battle-defining.",
+      "summary": "Start with the moment your flagship loses control of a fight. Choose Helmsmanship if you cannot leave a bad exchange, Impact Mitigation if you take hits on armor, or Combat Endurance if the battle simply outlasts you.",
       "stats": [
-        "Helmsmanship",
-        "Combat Endurance",
-        "Target Analysis",
-        "Systems Expertise",
-        "Impact Mitigation"
+        "Combat skills affect the ship you pilot.",
+        "Four first-tier picks open the second Combat tier.",
+        "Check a ship system’s actual properties before investing."
       ],
       "tags": [
-        "Helmsmanship",
-        "Combat Endurance",
-        "Target Analysis",
-        "Systems Expertise",
-        "Impact Mitigation",
-        "skills",
-        "Best Combat Skills"
+        "Combat skills affect the ship you pilot.",
+        "Four first-tier picks open the second Combat tier.",
+        "Check a ship system’s actual properties before investing.",
+        "Match protection to the damage report",
+        "Check which target you struggle to finish",
+        "Choose the next tier around one fight"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Combat skills turn one flagship from useful to battle-defining.</p>"
+          "h": "Match protection to the damage report",
+          "body": "<p>Helmsmanship improves top speed and maneuverability. Try it on a fast ship that needs to turn away before the enemy closes. For a slower armored brawler, Impact Mitigation reduces damage to armor, weapons and engines. If the shields take most hits, Field Modulation reduces shield damage instead.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Helmsmanship",
-            "Combat Endurance",
-            "Target Analysis",
-            "Systems Expertise",
-            "Impact Mitigation"
-          ]
+          "h": "Check which target you struggle to finish",
+          "body": "<p>Ordinary Target Analysis adds 15% damage against cruisers and 20% against capitals. Its elite effect extends the benefit to smaller targets. A ballistic gunship that already kills large targets but cannot bring its guns into reach may get more from Ballistic Mastery and its range increase.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Choose the next tier around one fight",
+          "body": "<p>Combat Endurance gives another minute of peak operation and slows readiness loss after that period. For short, decisive attacks, consider the second tier once four first-tier skills are in place. Systems Expertise gives an extra charge to a charged system and improves charge recovery only if charges regenerate. A missile-heavy flagship with empty launchers may benefit more from Missile Specialization.</p>"
         }
       ],
       "related": [
         {
-          "label": "Helmsmanship",
-          "href": "/skills"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         },
         {
-          "label": "Combat Endurance",
-          "href": "/skills"
-        },
-        {
-          "label": "Target Analysis",
-          "href": "/skills"
+          "label": "Best Hullmods",
+          "href": "/hullmods/best-hullmods/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a on PC. Check the in-game skill text on later builds.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        }
       ]
     },
     {
       "category": "skills",
       "id": "best-industry-skills",
       "title": "Best Industry Skills",
-      "summary": "Industry skills make exploration, recovery and colonies more forgiving.",
+      "summary": "Take Bulk Transport if you keep leaving cargo behind. Take Salvaging when the holds return empty. Field Repairs is the better opening choice when battles keep cutting trips short.",
       "stats": [
-        "Bulk Transport",
-        "Salvaging",
-        "Field Repairs",
-        "Colony skills",
-        "Logistics"
+        "Capacity and consumption solve different problems.",
+        "Extra salvage resources exclude rare blueprints.",
+        "Check monthly ship maintenance separately from repairs."
       ],
       "tags": [
-        "Bulk Transport",
-        "Salvaging",
-        "Field Repairs",
-        "Colony skills",
-        "Logistics",
-        "skills",
-        "Best Industry Skills"
+        "Capacity and consumption solve different problems.",
+        "Extra salvage resources exclude rare blueprints.",
+        "Check monthly ship maintenance separately from repairs.",
+        "Compare two exploration runs",
+        "Use the expense that ended the last trip",
+        "Put a price on a later skill"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Industry skills make exploration, recovery and colonies more forgiving.</p>"
+          "h": "Compare two exploration runs",
+          "body": "<p>With 1,200 base cargo space and no other modifiers, Bulk Transport adds 50%, bringing the total to 1,800. The full cargo bonus applies up to 2,000 base cargo capacity. Fuel and personnel have separate limits. Non-militarized civilian freighters can also benefit from the burn bonus.</p><p>If you already have spare space, Salvaging improves ordinary resources recovered from derelicts and adds post-battle salvage. Extra scrap is useful for staying out longer, but the derelict resource bonus does not improve rare blueprint drops.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Bulk Transport",
-            "Salvaging",
-            "Field Repairs",
-            "Colony skills",
-            "Logistics"
-          ]
+          "h": "Use the expense that ended the last trip",
+          "body": "<p>For a fighting fleet, Field Repairs speeds repairs outside battle and restores some hull and armor damage free afterward. Its full repair bonuses apply at up to 240 total deployment points. If travel alone drains the tanks, compare Containment Procedures instead.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Put a price on a later skill",
+          "body": "<p>Makeshift Equipment cuts monthly ship maintenance by half or 100 supplies, whichever saves less. A 120-supply bill falls to 60. A 300-supply bill falls to 200. It also reduces survey requirements.</p><p>If you spend most of your time developing colonies, compare Industrial Planning. Its commodity increase applies to industries on the governed colony, while the higher monthly custom production ceiling applies across your colonies.</p>"
         }
       ],
       "related": [
         {
-          "label": "Bulk Transport",
-          "href": "/skills"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         },
         {
-          "label": "Salvaging",
-          "href": "/skills"
-        },
-        {
-          "label": "Field Repairs",
-          "href": "/skills"
+          "label": "Logistics Hullmods",
+          "href": "/hullmods/logistics-hullmods/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a on PC. Check the in-game skill text on later builds.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        }
       ]
     },
     {
       "category": "skills",
       "id": "best-leadership-skills",
       "title": "Best Leadership Skills",
-      "summary": "Leadership skills make officers, coordinated fleets and carriers scale harder.",
+      "summary": "Count the ships with captains before buying Leadership skills. Small officer-led wings, carriers and a reserve of unofficered ships benefit from different parts of the tree.",
       "stats": [
-        "Officer Management",
-        "Coordinated Maneuvers",
-        "Carrier Group",
-        "Wolfpack Tactics",
-        "Support Doctrine"
+        "Three first-tier picks unlock the officer tier.",
+        "Training raises officer quality.",
+        "Management raises roster capacity."
       ],
       "tags": [
-        "Officer Management",
-        "Coordinated Maneuvers",
-        "Carrier Group",
-        "Wolfpack Tactics",
-        "Support Doctrine",
-        "skills",
-        "Best Leadership Skills"
+        "Three first-tier picks unlock the officer tier.",
+        "Training raises officer quality.",
+        "Management raises roster capacity.",
+        "Start with the ships you deploy",
+        "When fighter losses decide the battle",
+        "Decide where the next officer belongs"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Leadership skills make officers, coordinated fleets and carriers scale harder.</p>"
+          "h": "Start with the ships you deploy",
+          "body": "<p>Tactical Drills gives combat ships a broad weapon damage bonus. Coordinated Maneuvers rewards deploying officer-led ships, especially frigates. Two eligible frigates and a destroyer contribute 6 + 6 + 3 = <strong>15 percentage points</strong> of navigation rating. The speed benefit caps at 20% and excludes fighters.</p><p>For small ships assigned to attack larger ones, compare Wolfpack Tactics. Its frigate damage bonus applies against ships bigger than frigates. Its destroyer bonus applies against cruisers and capitals. Both need eligible captains.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Officer Management",
-            "Coordinated Maneuvers",
-            "Carrier Group",
-            "Wolfpack Tactics",
-            "Support Doctrine"
-          ]
+          "h": "When fighter losses decide the battle",
+          "body": "<p>Pick Carrier Group if damaged wings cannot replace fighters quickly enough. It speeds replacement and reduces damage to fighters. Fighter Uplink instead improves offensive performance and speed. Both skills scale with fighter bays, reaching their full listed effects with eight or fewer. Officers strengthen the effect on their own carriers.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Decide where the next officer belongs",
+          "body": "<p>After three first-tier choices, take Officer Training for additional level and elite capacity on regular captains. Take Officer Management if the roster limit leaves key ships unassigned. Check the current tooltip for the exact limit.</p><p>At the final tier, Support Doctrine helps hulls still without officers. A plain 30-point ship saves 6 deployment points, while a 60-point example reaches the 10-point savings cap. Best of the Best instead opens another permanent hullmod slot for ships worth long-term investment.</p>"
         }
       ],
       "related": [
         {
-          "label": "Officer Management",
-          "href": "/skills"
+          "label": "Officer Training",
+          "href": "/skills/officer-training/"
         },
         {
-          "label": "Coordinated Maneuvers",
-          "href": "/skills"
-        },
-        {
-          "label": "Carrier Group",
-          "href": "/skills"
+          "label": "Mid Game Fleets",
+          "href": "/fleet-building/mid-game-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a on PC. Check the in-game skill text on later builds.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        },
+        {
+          "label": "Starsector Wiki — Officer",
+          "url": "https://starsector.wiki.gg/wiki/Officer"
+        }
       ]
     },
     {
       "category": "skills",
       "id": "officer-training",
       "title": "Officer Training",
-      "summary": "Officers should be trained for roles, not random stat piles.",
+      "summary": "Pick the ship before you hire its captain. A cautious officer suited to a long-range battery can leave a close-range gunship circling outside its useful range.",
       "stats": [
-        "Aggressive",
-        "Steady",
-        "Cautious",
-        "Elite skills",
-        "Ship pairing"
+        "Hire at a market through the comms directory.",
+        "Assign from a ship’s portrait in Fleet.",
+        "Mentor before the officer reaches the level cap."
       ],
       "tags": [
-        "Aggressive",
-        "Steady",
-        "Cautious",
-        "Elite skills",
-        "Ship pairing",
-        "skills",
-        "Officer Training"
+        "Hire at a market through the comms directory.",
+        "Assign from a ship’s portrait in Fleet.",
+        "Mentor before the officer reaches the level cap.",
+        "Start with a job description",
+        "Decide who gets the mentoring point",
+        "Separate the captain’s choices from your own"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Officers should be trained for roles, not random stat piles.</p>"
+          "h": "Start with a job description",
+          "body": "<p>For a cruiser expected to hold a line, try a Steady officer and give the main guns similar reach. For a fast ship meant to close, try Aggressive. A Cautious captain prefers to stay outside the enemy’s reach, so check whether your own weapons can fire from there. These are tendencies. Watch where the ship actually opens fire.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Aggressive",
-            "Steady",
-            "Cautious",
-            "Elite skills",
-            "Ship pairing"
-          ]
+          "h": "Decide who gets the mentoring point",
+          "body": "<p>Officers earn experience according to their time in combat. Put a trainee on a ship you actually deploy. Spending one story point on mentoring doubles their experience gain, broadens future skill choices and allows an immediate one-step personality adjustment. A Steady recruit can shift to Aggressive in that step. Going all the way to Reckless takes more than one step.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Separate the captain’s choices from your own",
+          "body": "<p>At level-up, pick a skill for the ship the officer pilots. For example, Impact Mitigation protects armor, weapons and engines. Spend a story point on an elite upgrade only after checking the extra effect.</p><p>The player’s Leadership skill <strong>Officer Training</strong> raises the usual officer level ceiling from five to six and adds an elite slot. A fixed-skill mercenary cannot follow this training plan.</p>"
         }
       ],
       "related": [
         {
-          "label": "Aggressive",
-          "href": "/skills"
+          "label": "Min-Maxing Officers",
+          "href": "/guides/officer-min-maxing/"
         },
         {
-          "label": "Steady",
-          "href": "/skills"
-        },
-        {
-          "label": "Cautious",
-          "href": "/skills"
+          "label": "AI Officer Builds",
+          "href": "/skills/ai-officer-builds/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a on PC. Check the in-game skill text on later builds.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Officer",
+          "url": "https://starsector.wiki.gg/wiki/Officer"
+        },
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        }
       ]
     },
     {
       "category": "skills",
       "id": "ai-officer-builds",
       "title": "AI Officer Builds",
-      "summary": "AI officers need ships that match their personality and tolerance for danger.",
+      "summary": "First check who is flying. A human captain under AI control can change personality. An AI core on a standard Remnant combat ship stays Fearless, so build around its willingness to close.",
       "stats": [
-        "Personality",
-        "Flux stats",
-        "Range control",
-        "Missile timing",
-        "Survivability"
+        "Match effective ranges before adding guns.",
+        "Test a missile launcher against a vulnerable target.",
+        "Try a core’s skill set before permanent integration."
       ],
       "tags": [
-        "Personality",
-        "Flux stats",
-        "Range control",
-        "Missile timing",
-        "Survivability",
-        "skills",
-        "AI Officer Builds"
+        "Match effective ranges before adding guns.",
+        "Test a missile launcher against a vulnerable target.",
+        "Try a core’s skill set before permanent integration.",
+        "Steady line cruiser",
+        "Aggressive missile attacker",
+        "Fearless automated combat hull"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>AI officers need ships that match their personality and tolerance for danger.</p>"
+          "h": "Steady line cruiser",
+          "body": "<p>Pair similar-range ballistic weapons with Ballistic Mastery for range and damage. Add Ordnance Expertise for dissipation if firing the battery keeps filling the flux bar. Watch the opening exchange. If only the longest gun fires before the ship backs away, try a less expensive shot or shorten the gap between weapon ranges.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Personality",
-            "Flux stats",
-            "Range control",
-            "Missile timing",
-            "Survivability"
-          ]
+          "h": "Aggressive missile attacker",
+          "body": "<p>Use Helmsmanship for mobility and Missile Specialization for ammo. Check that the ship can also threaten shields with its other weapons. Compare a pass against an enemy with low flux to one against an overloaded target. Launch behavior varies by missile, so a delayed shot alone is a poor reason to change the captain.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Fearless automated combat hull",
+          "body": "<p>For a shielded Remnant warship, try Field Modulation and Ordnance Expertise first. The former eases pressure on the shield, the latter helps pay for the weapons. If the ship overloads while taking hits, compare hard flux with ordinary firing costs. Extra dissipation alone cannot normally clear hard flux behind a raised shield. Elite Field Modulation is an exception.</p><p>Core skills are elite and can be reassigned freely. A Gamma core offers three skills versus seven for an Alpha, but the corresponding multipliers on automated ship deployment cost for the skill budget rise from two to four. Check the fleet budget before upgrading. Full integration adds a skill but ties the core to the ship.</p>"
         }
       ],
       "related": [
         {
-          "label": "Personality",
-          "href": "/skills"
+          "label": "Officer Training",
+          "href": "/skills/officer-training/"
         },
         {
-          "label": "Flux stats",
-          "href": "/skills"
-        },
-        {
-          "label": "Range control",
-          "href": "/skills"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vanilla Starsector 0.98a combat ships. Core example assumes Automated Ships and an ordinary Remnant warship. AI tendencies are observations, not guaranteed scripts.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Officer",
+          "url": "https://starsector.wiki.gg/wiki/Officer"
+        },
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Starsector Wiki — AI Behavior",
+          "url": "https://starsector.wiki.gg/wiki/AI_Behavior"
+        }
       ]
     },
     {
@@ -3685,148 +3712,126 @@ window.WikiData = {
       "category": "exploration",
       "id": "warning-beacons",
       "title": "Warning Beacons",
-      "summary": "Warning beacons are not decoration. They are combat forecasts.",
+      "summary": "Count the pings before entering a system. They describe the scale of the Remnant presence, so a fleet prepared to survey a planet may still be poorly equipped to reach it.",
       "stats": [
-        "Low danger",
-        "Medium danger",
-        "High danger",
-        "Remnants",
-        "Risk"
+        "One ping for low danger",
+        "Two for medium",
+        "Three for high"
       ],
       "tags": [
-        "Low danger",
-        "Medium danger",
-        "High danger",
-        "Remnants",
-        "Risk",
-        "exploration",
-        "Warning Beacons"
+        "One ping for low danger",
+        "Two for medium",
+        "Three for high",
+        "One ping on a survey route",
+        "Two pings and a station question",
+        "Three pings before a long return trip"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Warning beacons are not decoration. They are combat forecasts.</p>"
+          "h": "One ping on a survey route",
+          "body": "<p>Low danger usually means a few small fleets of frigates. Check what you brought besides transports. A lone survey ship has little margin for error even at the lowest rating. Keep the jump point on the return route in view while you inspect nearby targets.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Low danger",
-            "Medium danger",
-            "High danger",
-            "Remnants",
-            "Risk"
-          ]
+          "h": "Two pings and a station question",
+          "body": "<p>Medium systems can have cruisers as well as frigates and destroyers. A damaged battlestation may be present. If the objective is a single survey, compare the approach to the nearest exit before chasing a patrol. A station can produce new fleets. Beating the group in sight may only open a temporary path.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Three pings before a long return trip",
+          "body": "<p>Expect a working battlestation and large fleets with capital support. Remnant fleets here can pursue you on sight. If your holds are already full of equipment you want to keep, mark the system and return after unloading. For a dedicated combat trip, reserve resources for several contacts instead of judging the system by the first patrol.</p>"
         }
       ],
       "related": [
         {
-          "label": "Low danger",
-          "href": "/exploration"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         },
         {
-          "label": "Medium danger",
-          "href": "/exploration"
+          "label": "Battle Positioning",
+          "href": "/combat/battle-positioning/"
         },
         {
-          "label": "High danger",
-          "href": "/exploration"
+          "label": "Hyperspace",
+          "href": "/maps-sector/hyperspace/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded 0.98a warning beacon reference. Includes Remnant system spoilers. Threat ratings describe the system, not the outcome of a fight.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Warning Beacon",
+          "url": "https://starsector.wiki.gg/wiki/Warning_Beacon"
+        }
       ]
     },
     {
       "category": "exploration",
       "id": "hyperspace-storms",
       "title": "Hyperspace Storms",
-      "summary": "Storms trade time for fuel, damage and emergency decisions.",
+      "summary": "If a dark cloud ahead starts to brighten, decide whether you can afford a hit before entering. A damaged fleet can lose more in repairs than it saves in travel time.",
       "stats": [
-        "Fuel cost",
-        "CR damage",
-        "Slipstreams",
-        "Navigation",
-        "Avoidance"
+        "Brightening precedes lightning",
+        "Strikes can displace the fleet",
+        "Watch combat readiness"
       ],
       "tags": [
-        "Fuel cost",
-        "CR damage",
-        "Slipstreams",
-        "Navigation",
-        "Avoidance",
-        "exploration",
-        "Hyperspace Storms"
+        "Brightening precedes lightning",
+        "Strikes can displace the fleet",
+        "Watch combat readiness",
+        "Read the cloud before plotting a detour",
+        "Choose a crossing for this cargo",
+        "Check the cost after the strike"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Storms trade time for fuel, damage and emergency decisions.</p>"
+          "h": "Read the cloud before plotting a detour",
+          "body": "<p>Dark deep hyperspace lowers your sensor profile and can slow a fleet. A cloud that brightens and then flashes with lightning has a different risk. Storm strikes can hit a random ship’s hull, armor and combat readiness, then throw the whole fleet off course. Larger fleets take heavier hits.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Fuel cost",
-            "CR damage",
-            "Slipstreams",
-            "Navigation",
-            "Avoidance"
-          ]
+          "h": "Choose a crossing for this cargo",
+          "body": "<p>If you are carrying survey equipment home with little repair stock, aim around the active patch. If a faster crossing is worth the risk, turn off Sustained Burn before maneuvering. The higher top speed comes with poorer acceleration.</p><p>For a deliberate ride, align the travel direction through the center of the storm. An off-center strike can send you sideways. Watch the new heading after each displacement. A ship that has lost too much readiness can leave Emergency Burn unavailable when you need to correct course.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Check the cost after the strike",
+          "body": "<p>Pause and compare readiness, supplies and the distance to the next market. If you still plan to fight at the destination, leave time to recover. Solar Shielding reduces the readiness impact of storms on a fitted ship. That protection is no reason to count on a straight crossing.</p>"
         }
       ],
       "related": [
         {
-          "label": "Fuel cost",
-          "href": "/exploration"
+          "label": "Hyperspace",
+          "href": "/maps-sector/hyperspace/"
         },
         {
-          "label": "CR damage",
-          "href": "/exploration"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         },
         {
-          "label": "Slipstreams",
-          "href": "/exploration"
+          "label": "Logistics Hullmods",
+          "href": "/hullmods/logistics-hullmods/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Hyperspace",
+          "url": "https://starsector.wiki.gg/wiki/Hyperspace"
+        },
+        {
+          "label": "Starsector Wiki — Solar Shielding",
+          "url": "https://starsector.wiki.gg/wiki/Solar_Shielding"
+        },
+        {
+          "label": "Starsector Wiki — Sustained Burn",
+          "url": "https://starsector.wiki.gg/wiki/Sustained_Burn"
+        }
       ]
     },
     {
@@ -3965,222 +3970,258 @@ window.WikiData = {
       "category": "fleet-building",
       "id": "mid-game-fleets",
       "title": "Mid Game Fleets",
-      "summary": "Midgame fleets need anchors, pursuit ships and logistics that keep pace.",
+      "summary": "Try an Eagle and two Hammerheads before adding a carrier. This group costs 40 deployment points. Add a Heron if the line can hold but retreating enemies keep getting away.",
       "stats": [
-        "Cruisers",
-        "Carriers",
-        "Officers",
-        "Logistics",
-        "Doctrine"
+        "Eagle for sustained pressure",
+        "Two Hammerheads to cover the sides",
+        "Heron for a three-wing strike option"
       ],
       "tags": [
-        "Cruisers",
-        "Carriers",
-        "Officers",
-        "Logistics",
-        "Doctrine",
-        "fleet-building",
-        "Mid Game Fleets"
+        "Eagle for sustained pressure",
+        "Two Hammerheads to cover the sides",
+        "Heron for a three-wing strike option",
+        "Give the cruiser the first officer",
+        "Choose between another Eagle and a Heron",
+        "Price the four combat hulls before departure"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Midgame fleets need anchors, pursuit ships and logistics that keep pace.</p>"
+          "h": "Give the cruiser the first officer",
+          "body": "<p>Fit the Eagle’s medium ballistic and energy mounts so the main guns can work at similar ranges. Start with a Steady captain. The Eagle’s base combat speed is 60. A Hammerhead’s is 90, so keep one destroyer close enough to guard the flank while the other moves to intercept. If both rush ahead, try Medium Escort on the cruiser to request a destroyer or up to two frigates.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Cruisers",
-            "Carriers",
-            "Officers",
-            "Logistics",
-            "Doctrine"
-          ]
+          "h": "Choose between another Eagle and a Heron",
+          "body": "<p>Either addition costs 20 deployment points (DP). If the first cruiser is surrounded before its support arrives, try a second cruiser to widen the line. If enemies back away with high flux, try the Heron instead. Its three fighter bays and Targeting Feed give you a way to send a strike without dragging both destroyers forward.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Price the four combat hulls before departure",
+          "body": "<p>The carrier version totals <strong>60 DP, 60 supplies per month and 10 fuel per light-year</strong> at base values. The slowest hulls have burn 8. A 20-light-year hyperspace round trip costs 200 fuel for those four alone.</p><p>Add the fuel use of freighters and tankers and check the route display. Keep supplies for repairs and readiness recovery on top of the monthly figure. If you cannot afford the return trip after a fight, leave the fourth combat hull behind.</p>"
         }
       ],
       "related": [
         {
           "label": "Cruisers",
-          "href": "/fleet-building"
+          "href": "/ships/cruisers/"
         },
         {
           "label": "Carriers",
-          "href": "/fleet-building"
-        },
-        {
-          "label": "Officers",
-          "href": "/fleet-building"
+          "href": "/ships/carriers/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Stock unmodded hulls listed in Starsector 0.98.5a. Campaign examples use the 0.98a rules. Check current refit and fleet modifiers.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Eagle",
+          "url": "https://starsector.wiki.gg/wiki/Eagle"
+        },
+        {
+          "label": "Starsector Wiki — Hammerhead",
+          "url": "https://starsector.wiki.gg/wiki/Hammerhead"
+        },
+        {
+          "label": "Starsector Wiki — Heron",
+          "url": "https://starsector.wiki.gg/wiki/Heron"
+        },
+        {
+          "label": "Starsector Wiki — Officer",
+          "url": "https://starsector.wiki.gg/wiki/Officer"
+        },
+        {
+          "label": "Starsector Wiki — Combat Screen",
+          "url": "https://starsector.wiki.gg/wiki/Combat_Screen"
+        },
+        {
+          "label": "Starsector Wiki — Campaign guide",
+          "url": "https://starsector.wiki.gg/wiki/Campaign_guide"
+        },
+        {
+          "label": "Starsector Wiki — Campaign Screen",
+          "url": "https://starsector.wiki.gg/wiki/Campaign_Screen"
+        }
       ]
     },
     {
       "category": "fleet-building",
       "id": "endgame-fleets",
       "title": "Endgame Fleets",
-      "summary": "Endgame fleets are built around doctrine, officer quality and DP-efficient anchors.",
+      "summary": "Plan an opening group that works at the low end of your deployment allowance. Keep a second option for the next engagement, especially in a high-danger Remnant system.",
       "stats": [
-        "Capitals",
-        "Elite officers",
-        "Support ships",
-        "Automated threats",
-        "Colony defense"
+        "Build around one capital’s weakness.",
+        "Check the actual deployment limit before adding reinforcements.",
+        "Leave enough fuel and readiness to return for a colony crisis."
       ],
       "tags": [
-        "Capitals",
-        "Elite officers",
-        "Support ships",
-        "Automated threats",
-        "Colony defense",
-        "fleet-building",
-        "Endgame Fleets"
+        "Build around one capital’s weakness.",
+        "Check the actual deployment limit before adding reinforcements.",
+        "Leave enough fuel and readiness to return for a colony crisis.",
+        "Build a 160-point opening",
+        "Decide who gets an elite captain",
+        "Budget for the encounter after this one",
+        "Know when to turn home"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Endgame fleets are built around doctrine, officer quality and DP-efficient anchors.</p>"
+          "h": "Build a 160-point opening",
+          "body": "<p>At a standard 400-point battle size, a 40% share gives 160 deployment points (DP). One example is a Paragon at 60, an Onslaught at 40, two Eagles at 20 each and two Hammerheads at 10 each. If you want a three-bay Heron instead, trade one Eagle for it at the same cost.</p><p>The Paragon can absorb pressure with Fortress Shield but cannot start a new volley while it is active. The Onslaught needs cover at the rear. Keep an escort available when the line turns.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Capitals",
-            "Elite officers",
-            "Support ships",
-            "Automated threats",
-            "Colony defense"
-          ]
+          "h": "Decide who gets an elite captain",
+          "body": "<p>Compare officer quality on the ships you intend to deploy. On a shield-heavy anchor, elite Field Modulation permits some hard flux dissipation behind ordinary raised shields. On a capital struggling to turn, elite Impact Mitigation improves maneuverability. Officer quality and numbers also affect the initial DP split. In battles offering neutral objectives, capture them to open reinforcement space. Station fights lack those objectives.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Budget for the encounter after this one",
+          "body": "<p>A high-danger Remnant beacon signals large automated fleets with capital support. Before committing a second time, inspect readiness on the hulls that fought first. Deployment itself uses readiness, and restoring it consumes supplies. A fresh replacement may be more useful than a damaged capital.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Know when to turn home",
+          "body": "<p>Check Colony Crises in Intel before taking a distant fight. A major attack can involve several fleets. Identify the main force and check the return route while your strongest ships are still available. If you expect to fight at the station, plan a defense that can deploy without capturing objectives.</p>"
         }
       ],
       "related": [
         {
-          "label": "Capitals",
-          "href": "/fleet-building"
+          "label": "Capital Ships",
+          "href": "/ships/capital-ships/"
         },
         {
-          "label": "Elite officers",
-          "href": "/fleet-building"
-        },
-        {
-          "label": "Support ships",
-          "href": "/fleet-building"
+          "label": "Warning Beacons",
+          "href": "/exploration/warning-beacons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Stock 0.98.5a hull costs with standard 0.98a deployment and skill rules, no DP reductions. Example for ordinary field battles.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Combat Screen",
+          "url": "https://starsector.wiki.gg/wiki/Combat_Screen"
+        },
+        {
+          "label": "Starsector Wiki — Paragon",
+          "url": "https://starsector.wiki.gg/wiki/Paragon"
+        },
+        {
+          "label": "Starsector Wiki — Onslaught",
+          "url": "https://starsector.wiki.gg/wiki/Onslaught"
+        },
+        {
+          "label": "Starsector Wiki — Eagle",
+          "url": "https://starsector.wiki.gg/wiki/Eagle"
+        },
+        {
+          "label": "Starsector Wiki — Hammerhead",
+          "url": "https://starsector.wiki.gg/wiki/Hammerhead"
+        },
+        {
+          "label": "Starsector Wiki — Heron",
+          "url": "https://starsector.wiki.gg/wiki/Heron"
+        },
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        },
+        {
+          "label": "Starsector Wiki — Remnants",
+          "url": "https://starsector.wiki.gg/wiki/Remnants"
+        },
+        {
+          "label": "Starsector Wiki — Combat Readiness",
+          "url": "https://starsector.wiki.gg/wiki/Combat_Readiness"
+        },
+        {
+          "label": "Starsector Wiki — Colony Crises",
+          "url": "https://starsector.wiki.gg/wiki/Colony_Crises"
+        },
+        {
+          "label": "Starsector Wiki — Campaign Screen",
+          "url": "https://starsector.wiki.gg/wiki/Campaign_Screen"
+        }
       ]
     },
     {
       "category": "fleet-building",
       "id": "exploration-fleets",
       "title": "Exploration Fleets",
-      "summary": "Exploration fleets need sensor control, range and cargo more than raw DP.",
+      "summary": "Build an exploration fleet around the first thing that would force you home. Empty fuel tanks, full cargo holds and expensive surveys each call for a different change.",
       "stats": [
-        "Fuel tankers",
-        "Freighters",
-        "Salvage rigs",
-        "Survey gear",
-        "Burn speed"
+        "Dram for fuel",
+        "Buffalo for cargo",
+        "Survey budget separate from travel"
       ],
       "tags": [
-        "Fuel tankers",
-        "Freighters",
-        "Salvage rigs",
-        "Survey gear",
-        "Burn speed",
-        "fleet-building",
-        "Exploration Fleets"
+        "Dram for fuel",
+        "Buffalo for cargo",
+        "Survey budget separate from travel",
+        "Run a range check before hiring another escort",
+        "Compare survey kits",
+        "Keep a return load"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Exploration fleets need sensor control, range and cargo more than raw DP.</p>"
+          "h": "Run a range check before hiring another escort",
+          "body": "<p>Read fleet fuel use and press F1 over the fuel display to see the cost of each ship. A Dram or Phaeton adds tanker capacity. A Buffalo or Colossus gives cargo space. If fuel is the problem, filling a freighter with equipment for the next expedition will not extend this one.</p><p>For a short scouting trip I would start with a tanker, a freighter and enough combat ships to protect them. Recheck consumption after the last ship joins. A fleet bound for a high-danger beacon needs a different combat plan from one charting quiet systems.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Fuel tankers",
-            "Freighters",
-            "Salvage rigs",
-            "Survey gear",
-            "Burn speed"
-          ]
+          "h": "Compare survey kits",
+          "body": "<p>A full survey consumes supplies and requires enough crew and machinery on hand. Makeshift Equipment halves those requirements. Surveying Equipment on ships reduces machinery and supply costs after that skill, with a floor of five for each.</p><p>Suppose a normal survey starts at 100 crew, 40 machinery and 60 supplies. With the skill alone the figures become 50, 20 and 30. With another 10 points of reduction from the hullmod the figures are 50, 10 and 20. The hullmod does not fill a crew shortage.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Keep a return load",
+          "body": "<p>Before committing to one last survey, remove its quoted supplies from your current stock on paper. Then compare the remainder with the maintenance and repair allowance for the trip back. Leave space for valuable finds and avoid counting fuel you hope to salvage as part of the return reserve.</p>"
         }
       ],
       "related": [
         {
-          "label": "Fuel tankers",
-          "href": "/fleet-building"
+          "label": "Hyperspace",
+          "href": "/maps-sector/hyperspace/"
         },
         {
-          "label": "Freighters",
-          "href": "/fleet-building"
+          "label": "Resource Worlds",
+          "href": "/maps-sector/resource-worlds/"
         },
         {
-          "label": "Salvage rigs",
-          "href": "/fleet-building"
+          "label": "Warning Beacons",
+          "href": "/exploration/warning-beacons/"
+        },
+        {
+          "label": "Logistics Hullmods",
+          "href": "/hullmods/logistics-hullmods/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Normal campaign. Survey rules follow the 0.98.5a reference. Hullmod and ship examples use 0.98a documentation.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Exploration",
+          "url": "https://starsector.wiki.gg/wiki/Exploration"
+        },
+        {
+          "label": "Starsector Wiki — Hyperspace",
+          "url": "https://starsector.wiki.gg/wiki/Hyperspace"
+        },
+        {
+          "label": "Starsector Wiki — Surveying",
+          "url": "https://starsector.wiki.gg/wiki/Surveying"
+        },
+        {
+          "label": "Starsector Wiki — Surveying Equipment",
+          "url": "https://starsector.wiki.gg/wiki/Surveying_Equipment"
+        },
+        {
+          "label": "Starsector Wiki — Warning Beacon",
+          "url": "https://starsector.wiki.gg/wiki/Warning_Beacon"
+        }
       ]
     },
     {
@@ -4261,74 +4302,63 @@ window.WikiData = {
       "category": "fleet-building",
       "id": "phase-fleets",
       "title": "Phase Fleets",
-      "summary": "Phase fleets demand timing, officer support and good target selection.",
+      "summary": "Plan the exit before sending a phase ship through the opposing line. Use the rest of the fleet to keep an enemy facing forward while the phase ship finds an open firing angle.",
       "stats": [
-        "Phase ships",
-        "Peak time",
-        "Burst damage",
-        "Harassment",
-        "Skill support"
+        "Cloaked ships cannot fire",
+        "Hard flux slows the approach",
+        "Clear space before emerging"
       ],
       "tags": [
-        "Phase ships",
-        "Peak time",
-        "Burst damage",
-        "Harassment",
-        "Skill support",
-        "fleet-building",
-        "Phase Fleets"
+        "Cloaked ships cannot fire",
+        "Hard flux slows the approach",
+        "Clear space before emerging",
+        "Give the phase ship a short approach",
+        "Use a brief firing window",
+        "Rotate attackers when the exit gets slow"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Phase fleets demand timing, officer support and good target selection.</p>"
+          "h": "Give the phase ship a short approach",
+          "body": "<p>Start with one ship that can hold an enemy’s attention and one phase ship off to the side. Wait until the opponent is committed before moving in. Phase cloak lets you cross through a ship in normal space, but you need an empty position to return to normal space. Aim beyond the target’s outline.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Phase ships",
-            "Peak time",
-            "Burst damage",
-            "Harassment",
-            "Skill support"
-          ]
+          "h": "Use a brief firing window",
+          "body": "<p>You cannot fire while phased. Emerge where the target has few weapons pointing at you, deliver a burst and move away before the enemy can turn. Accelerated time while cloaked helps long weapon cooldowns pass. It also makes prolonged phase use costly in combat readiness.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Rotate attackers when the exit gets slow",
+          "body": "<p>Cloaking generates hard flux and the speed advantage falls as hard flux rises. A return trip through the same gap may take longer than the approach. If your attacker is already struggling to clear the target, send the next ship from a different angle instead of ordering both into the gap.</p><p>Let the first ship recover in normal space behind your line. If the opposing formation leaves no safe place to emerge, keep the flanker outside and let the main group draw a ship out first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Phase ships",
-          "href": "/fleet-building"
+          "label": "Phase Ships",
+          "href": "/ships/phase-ships/"
         },
         {
-          "label": "Peak time",
-          "href": "/fleet-building"
+          "label": "Battle Positioning",
+          "href": "/combat/battle-positioning/"
         },
         {
-          "label": "Burst damage",
-          "href": "/fleet-building"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded campaign. Phase mechanics follow the 0.98.5a reference. Fleet roles are a suggested exercise based on the 0.98a combat guide.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Phase Cloak",
+          "url": "https://starsector.wiki.gg/wiki/Phase_Cloak"
+        },
+        {
+          "label": "Starsector Wiki — Combat guide",
+          "url": "https://starsector.wiki.gg/wiki/Combat_guide"
+        }
       ]
     },
     {
@@ -4535,74 +4565,71 @@ window.WikiData = {
       "category": "combat",
       "id": "missile-saturation",
       "title": "Missile Saturation",
-      "summary": "Missiles win when PD is overloaded or pointed elsewhere.",
+      "summary": "Missile saturation depends on how many threats reach a ship together. Watch the last stretch of the approach before adding another launcher.",
       "stats": [
-        "Sabots",
-        "Harpoons",
-        "Torpedoes",
-        "PD tax",
-        "Strike timing"
+        "Sabot pressures shields",
+        "Harpoon finishes exposed targets",
+        "Count interceptions separately"
       ],
       "tags": [
-        "Sabots",
-        "Harpoons",
-        "Torpedoes",
-        "PD tax",
-        "Strike timing",
-        "combat",
-        "Missile Saturation"
+        "Sabot pressures shields",
+        "Harpoon finishes exposed targets",
+        "Count interceptions separately",
+        "Identify where the attack failed",
+        "Arrange the order of arrival",
+        "Decide how much to commit"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Missiles win when PD is overloaded or pointed elsewhere.</p>"
+          "h": "Identify where the attack failed",
+          "body": "<p>Watch one volley against a ship with its shield up. Missiles that vanish en route may be taking fire from point defense. Missiles that reach the shield but leave armor untouched have a different problem. High explosive damage is reduced against shields, so firing another isolated Harpoon may simply waste ammunition.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Sabots",
-            "Harpoons",
-            "Torpedoes",
-            "PD tax",
-            "Strike timing"
-          ]
+          "h": "Arrange the order of arrival",
+          "body": "<p>A Sabot releases kinetic submunitions as it approaches. Use that pressure to raise the target’s flux, then try to land several Harpoons as the shield drops or overloads. Judge the timing by the impacts. Launching every weapon together from different ranges can spread the arrivals out.</p><p>If the first missiles are being shot down before the second group is close, shorten the gap between launches or change the approach. A guided missile with limited turning ability still benefits from a launcher facing toward the target.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Decide how much to commit",
+          "body": "<p>Two unmodified small Harpoon MRM racks hold three rounds each. Firing one from each rack commits two of six and leaves four. If those two drew defensive fire while a teammate forced an overload, the remaining rounds now have a better target. If all you saw was an intact shield, wait for a better opening.</p>"
         }
       ],
       "related": [
         {
-          "label": "Sabots",
-          "href": "/combat"
+          "label": "Missile Weapons",
+          "href": "/weapons/missile-weapons/"
         },
         {
-          "label": "Harpoons",
-          "href": "/combat"
+          "label": "Point Defense Weapons",
+          "href": "/weapons/pd-weapons/"
         },
         {
-          "label": "Torpedoes",
-          "href": "/combat"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Missile",
+          "url": "https://starsector.wiki.gg/wiki/Missile"
+        },
+        {
+          "label": "Starsector Wiki — Sabot SRM",
+          "url": "https://starsector.wiki.gg/wiki/Sabot_SRM"
+        },
+        {
+          "label": "Starsector Wiki — Harpoon MRM",
+          "url": "https://starsector.wiki.gg/wiki/Harpoon_MRM"
+        },
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        }
       ]
     },
     {
@@ -4686,888 +4713,846 @@ window.WikiData = {
       "category": "combat",
       "id": "battle-positioning",
       "title": "Battle Positioning",
-      "summary": "Positioning decides which fleet fights together and which dies in pieces.",
+      "summary": "Pick the place where your slowest fighting ship can hold and still withdraw. Send faster ships to contest space from there, with a clear route back to support.",
       "stats": [
-        "Capture points",
-        "Nav buoys",
-        "Flanks",
-        "Retreats",
-        "Command points"
+        "Defend a position",
+        "Contest one flank first",
+        "Keep a withdrawal lane"
       ],
       "tags": [
-        "Capture points",
-        "Nav buoys",
-        "Flanks",
-        "Retreats",
-        "Command points",
-        "combat",
-        "Battle Positioning"
+        "Defend a position",
+        "Contest one flank first",
+        "Keep a withdrawal lane",
+        "Read the opening geometry",
+        "Issue a group of orders",
+        "React to a ship backing off"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Positioning decides which fleet fights together and which dies in pieces.</p>"
+          "h": "Read the opening geometry",
+          "body": "<p>On a map with two widely separated objectives, compare the distance from each to your main group. An objective can improve fleet performance and increase the deployment points available to its owner. Trying to capture both can leave fast ships fighting beyond support.</p><p>Use a durable ship as the center. A Venture is one early example. Put the slow ship where you want the engagement to settle, then send a fast frigate toward the nearer objective. Leave the far one alone until you see which way the opposing fleet turns.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Capture points",
-            "Nav buoys",
-            "Flanks",
-            "Retreats",
-            "Command points"
-          ]
+          "h": "Issue a group of orders",
+          "body": "<p>Pause and open a command channel. It costs a command point, and you can issue several orders while it stays open. Give the main group a location to defend and send the scout toward the objective. If the opponent commits to that flank, bring the scout back toward the main guns before assigning a pursuit.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "React to a ship backing off",
+          "body": "<p>Look for a rising flux bar on the ship holding the center. Give it room to back away and use a second ship to cover the gap. A ship actively venting can still move but cannot keep firing to protect itself. If the enemy starts to wrap around both sides, shorten the line before chasing a damaged target.</p>"
         }
       ],
       "related": [
         {
-          "label": "Capture points",
-          "href": "/combat"
+          "label": "Fleet Doctrine Theory",
+          "href": "/guides/fleet-doctrine-theory/"
         },
         {
-          "label": "Nav buoys",
-          "href": "/combat"
+          "label": "Mid Game Fleets",
+          "href": "/fleet-building/mid-game-fleets/"
         },
         {
-          "label": "Flanks",
-          "href": "/combat"
+          "label": "Flux Warfare",
+          "href": "/guides/flux-warfare/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Combat guide",
+          "url": "https://starsector.wiki.gg/wiki/Combat_guide"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        }
       ]
     },
     {
       "category": "economy",
       "id": "trading-guide",
       "title": "Trading Guide",
-      "summary": "Trading is information arbitrage plus cargo discipline.",
+      "summary": "Compare the total cost of buying your planned shipment with its expected sale proceeds after tariffs. A buyer quoting twice the purchase price can still leave you short.",
       "stats": [
-        "Shortages",
-        "Surpluses",
-        "Legal markets",
-        "Tariffs",
-        "Cargo space"
+        "F1 price comparison",
+        "Batch prices",
+        "Open market tariffs",
+        "Travel costs"
       ],
       "tags": [
-        "Shortages",
-        "Surpluses",
-        "Legal markets",
-        "Tariffs",
-        "Cargo space",
-        "economy",
-        "Trading Guide"
+        "F1 price comparison",
+        "Batch prices",
+        "Open market tariffs",
+        "Travel costs",
+        "Find a buyer before committing cargo space",
+        "Calculate both sides of the deal",
+        "When fifty units are not enough",
+        "Check the last units in the hold"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Trading is information arbitrage plus cargo discipline.</p>"
+          "h": "Find a buyer before committing cargo space",
+          "body": "<p>In range of a comm relay, hover over a commodity in the trade screen and press F1 to compare high and low prices. Look for a market with demand for that commodity. Then check what the fleet will spend on fuel and supplies to get there. A short detour on your existing route can beat a dedicated voyage.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Shortages",
-            "Surpluses",
-            "Legal markets",
-            "Tariffs",
-            "Cargo space"
-          ]
+          "h": "Calculate both sides of the deal",
+          "body": "<p>Suppose both open markets charge 30%. The seller quotes an average 100 credits per unit before tax, so you pay 130. The buyer quotes 200 before tax, so you receive 140. You keep 10 per unit before travel. If the interface already shows a final total, use that amount directly. Applying a tariff twice would understate the margin.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When fifty units are not enough",
+          "body": "<p>At those averages, fifty units cost 6,500 credits and bring in 7,000. A dedicated trip consuming 650 credits of fuel and supplies loses 150. If the same shipment fits a route you already intend to fly, recalculate with only the extra cost of the detour.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Check the last units in the hold",
+          "body": "<p>Buying a larger lot can raise your price per unit. Selling beyond local demand can push the price down. Compare the full order with a smaller one before purchase and check the buyer again on arrival. An earlier shipment can already have filled part of the shortage.</p>"
         }
       ],
       "related": [
         {
-          "label": "Shortages",
-          "href": "/economy"
+          "label": "Smuggling Guide",
+          "href": "/economy/smuggling-guide/"
         },
         {
-          "label": "Surpluses",
-          "href": "/economy"
-        },
-        {
-          "label": "Legal markets",
-          "href": "/economy"
+          "label": "Commissions",
+          "href": "/economy/commissions/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector 0.98a. The community wiki has not verified these mechanics for 0.98.5a. Examples use hypothetical average prices before tariffs.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Trade",
+          "url": "https://starsector.wiki.gg/wiki/Trade"
+        },
+        {
+          "label": "Starsector Wiki — Market",
+          "url": "https://starsector.wiki.gg/wiki/Market"
+        }
       ]
     },
     {
       "category": "economy",
       "id": "smuggling-guide",
       "title": "Smuggling Guide",
-      "summary": "Smuggling pays for stealth, speed and knowing when to turn the transponder off.",
+      "summary": "Before docking, decide whether the tariff savings justify a patrol scan. Check who owns the destination, who runs nearby patrols and what your cargo contains.",
       "stats": [
-        "Black markets",
-        "Sensor profile",
-        "Patrols",
-        "Contraband",
-        "Reputation"
+        "Market suspicion",
+        "Patrol origin",
+        "Go Dark",
+        "Cargo inspections"
       ],
       "tags": [
-        "Black markets",
-        "Sensor profile",
-        "Patrols",
-        "Contraband",
-        "Reputation",
-        "economy",
-        "Smuggling Guide"
+        "Market suspicion",
+        "Patrol origin",
+        "Go Dark",
+        "Cargo inspections",
+        "Put a value on the risk",
+        "Choose a docking approach",
+        "Read the patrol before going dark",
+        "If a scan could cost the cargo"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Smuggling pays for stealth, speed and knowing when to turn the transponder off.</p>"
+          "h": "Put a value on the risk",
+          "body": "<p>At a station with both markets, suppose a legal shipment would sell for 200 credits before tariffs on either one. The normal open market takes 60, leaving 140. The black market charges no tariff, so the most this example saves is 60 credits. Compare the actual totals in your game. Different prices can erase that advantage.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Black markets",
-            "Sensor profile",
-            "Patrols",
-            "Contraband",
-            "Reputation"
-          ]
+          "h": "Choose a docking approach",
+          "body": "<p>A black market trade with the transponder on can raise suspicion. Hover over the black market button to check it. Legitimate purchases or sales can reduce suspicion. At an ordinary enforced port, docking with the transponder off avoids that trade suspicion but can shut you out of the open and military markets. Patrols searching for or following you can prevent that approach.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Read the patrol before going dark",
+          "body": "<p>A Free Port’s own patrols tolerate a silent transponder. A different port in the same system can send patrols that enforce it. Go Dark reduces detection range at the cost of speed. If a patrol has already seen you running silent, switching the transponder back on does not cancel the scan demand.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "If a scan could cost the cargo",
+          "body": "<p>Shielded cargo holds can improve your chances of passing a scan. An inspection can still find and confiscate illegal goods. If your real problem is unwanted contraband, check whether an accessible military market will buy it. For a small potential saving and a valuable commission, keep the legal shipment on the open market.</p>"
         }
       ],
       "related": [
         {
-          "label": "Black markets",
-          "href": "/economy"
+          "label": "Trading Guide",
+          "href": "/economy/trading-guide/"
         },
         {
-          "label": "Sensor profile",
-          "href": "/economy"
-        },
-        {
-          "label": "Patrols",
-          "href": "/economy"
+          "label": "Commissions",
+          "href": "/economy/commissions/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector 0.98a. The community wiki has not verified these mechanics for 0.98.5a. In-game fleet and trade mechanics only.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Trade",
+          "url": "https://starsector.wiki.gg/wiki/Trade"
+        },
+        {
+          "label": "Starsector Wiki — Market",
+          "url": "https://starsector.wiki.gg/wiki/Market"
+        },
+        {
+          "label": "Starsector Wiki — Transponder",
+          "url": "https://starsector.wiki.gg/wiki/Transponder"
+        },
+        {
+          "label": "Starsector Wiki — Go Dark",
+          "url": "https://starsector.wiki.gg/wiki/Go_Dark"
+        }
       ]
     },
     {
       "category": "economy",
       "id": "bounty-guide",
       "title": "Bounty Guide",
-      "summary": "Bounties are profitable when threat estimates are honest.",
+      "summary": "Read the objective in Intel before choosing a fight. A system bounty rewards qualifying hulls in its area, a personal bounty names a flagship, and a base bounty calls for the station.",
       "stats": [
-        "Fleet rating",
-        "Officers",
-        "Recovery cost",
-        "Deployment points",
-        "Escape route"
+        "System boundaries",
+        "Flagship identification",
+        "Base objectives",
+        "Trip margin"
       ],
       "tags": [
-        "Fleet rating",
-        "Officers",
-        "Recovery cost",
-        "Deployment points",
-        "Escape route",
-        "economy",
-        "Bounty Guide"
+        "System boundaries",
+        "Flagship identification",
+        "Base objectives",
+        "Trip margin",
+        "Pick a contract that fits the fleet",
+        "Price the local fight",
+        "Track a named captain",
+        "Decide whether to attack the base"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Bounties are profitable when threat estimates are honest.</p>"
+          "h": "Pick a contract that fits the fleet",
+          "body": "<p>Open the Bounties category in Intel. For a system contract, check the issuer, eligible enemies, location and time remaining. Local hyperspace can count along with the system itself. If your fleet is already nearby, compare that opportunity with the fuel and supplies needed to pursue a remote captain.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Fleet rating",
-            "Officers",
-            "Recovery cost",
-            "Deployment points",
-            "Escape route"
-          ]
+          "h": "Price the local fight",
+          "body": "<p>Suppose a posting pays 1,200 credits per frigate. Two eligible frigates, one destroyer and one cruiser count as seven frigate equivalents. That yields 8,400 credits. If the detour and repairs cost 4,800, the margin is 3,600 before loot. A second qualifying issuer or commission may also pay, but leave it out of the budget until you confirm eligibility.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Track a named captain",
+          "body": "<p>Match the constellation, system type and orbit clues to the map. Compare the listed flagship and major escorts before engaging. The fleet can leave its orbit to chase other ships, so check nearby space if the first pass is empty. Destroying escorts alone does not meet the flagship objective.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Decide whether to attack the base",
+          "body": "<p>Pirate and Luddic Path base bounties identify installations. Check where the base is and whether you can afford the return journey after the fight. If the only affordable targets are nearby patrols, select a system contract that covers them. A station contract still needs its base destroyed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Fleet rating",
-          "href": "/economy"
+          "label": "Commissions",
+          "href": "/economy/commissions/"
         },
         {
-          "label": "Officers",
-          "href": "/economy"
-        },
-        {
-          "label": "Recovery cost",
-          "href": "/economy"
+          "label": "Hyperspace",
+          "href": "/maps-sector/hyperspace/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector 0.98a. The community wiki has not verified these mechanics for 0.98.5a. The sample contract rate and trip costs are hypothetical.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Bounty",
+          "url": "https://starsector.wiki.gg/wiki/Bounty"
+        },
+        {
+          "label": "Starsector Wiki — Commission",
+          "url": "https://starsector.wiki.gg/wiki/Commission"
+        },
+        {
+          "label": "Starsector Wiki — Trade",
+          "url": "https://starsector.wiki.gg/wiki/Trade"
+        }
       ]
     },
     {
       "category": "economy",
       "id": "commissions",
       "title": "Commissions",
-      "summary": "Commissions trade steady income for faction entanglement.",
+      "summary": "Take a commission when the sponsor’s enemies match the fleets you already fight. Before signing, check which trade destinations a new war could close.",
       "stats": [
-        "Monthly pay",
-        "Relations",
-        "Enemies",
-        "Military markets",
-        "Strategic cost"
+        "Military stock",
+        "Standing bounties",
+        "Wartime relations",
+        "Resignation"
       ],
       "tags": [
-        "Monthly pay",
-        "Relations",
-        "Enemies",
-        "Military markets",
-        "Strategic cost",
-        "economy",
-        "Commissions"
+        "Military stock",
+        "Standing bounties",
+        "Wartime relations",
+        "Resignation",
+        "Choose a sponsor by your next trip",
+        "Do you need a commission for that ship?",
+        "Estimate the combat income",
+        "Plan the exit"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Commissions trade steady income for faction entanglement.</p>"
+          "h": "Choose a sponsor by your next trip",
+          "body": "<p>The Hegemony, Tri-Tachyon, Luddic Church, Persean League and Sindrian Diktat offer commissions. Check current hostilities and any deliveries you have agreed to make. If the intended buyer is fighting your prospective sponsor, finish the delivery first. A commission makes the sponsor’s wartime enemies hostile to you.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Monthly pay",
-            "Relations",
-            "Enemies",
-            "Military markets",
-            "Strategic cost"
-          ]
+          "h": "Do you need a commission for that ship?",
+          "body": "<p>A military submarket at a Military Base or High Command normally requires Favorable relations or better. For factions that offer commissions, equipment requiring Welcoming or better also needs a commission. Read the restriction on the actual item. A signature alone cannot make up for weak standing.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Estimate the combat income",
+          "body": "<p>The commission adds a monthly stipend and a standing reward for eligible enemy ships. At 500 credits per frigate equivalent, destroying an eligible frigate, destroyer and cruiser yields 500 + 1,000 + 1,500 = 3,000 credits. An applicable system bounty can pay separately. Compare those earnings with what the fight costs to replace.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Plan the exit",
+          "body": "<p>A sponsor can cancel if relations fall to Suspicious or worse. If you resign voluntarily, the usual loss with the sponsor is 20 reputation. Resigning in person through a colony’s comm directory cuts that loss to 10. Review other factions again before accepting another contract. Some standings may recover only partially.</p>"
         }
       ],
       "related": [
         {
-          "label": "Monthly pay",
-          "href": "/economy"
+          "label": "Bounty Guide",
+          "href": "/economy/bounty-guide/"
         },
         {
-          "label": "Relations",
-          "href": "/economy"
-        },
-        {
-          "label": "Enemies",
-          "href": "/economy"
+          "label": "Trading Guide",
+          "href": "/economy/trading-guide/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector 0.98a. The community wiki has not verified these mechanics for 0.98.5a.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Commission",
+          "url": "https://starsector.wiki.gg/wiki/Commission"
+        },
+        {
+          "label": "Starsector Wiki — Market",
+          "url": "https://starsector.wiki.gg/wiki/Market"
+        },
+        {
+          "label": "Starsector Wiki — Trade",
+          "url": "https://starsector.wiki.gg/wiki/Trade"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "nexerelin",
       "title": "Nexerelin",
-      "summary": "Nexerelin turns Starsector into a more dynamic faction war sandbox.",
+      "summary": "Decide who should handle diplomacy before accepting a commission. In Nexerelin a sponsor handles alliance business while you serve, which changes what you can negotiate yourself.",
       "stats": [
-        "Faction invasions",
-        "Diplomacy",
-        "Agents",
-        "Start options",
-        "Compatibility"
+        "Faction wars",
+        "Alliance eligibility",
+        "Commission limits",
+        "Invasion settings"
       ],
       "tags": [
-        "Faction invasions",
-        "Diplomacy",
-        "Agents",
-        "Start options",
-        "Compatibility",
-        "mods",
-        "Nexerelin"
+        "Faction wars",
+        "Alliance eligibility",
+        "Commission limits",
+        "Invasion settings",
+        "Start with the campaign settings",
+        "Postpone the first land grab",
+        "Choose a sponsor or an alliance",
+        "Why won’t this alliance admit you?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Nexerelin turns Starsector into a more dynamic faction war sandbox.</p>"
+          "h": "Start with the campaign settings",
+          "body": "<p>Nexerelin adds faction diplomacy, wars and planetary conquest. Check LazyLib and MagicLib against the tagged release. For a first run, review whether invasions, diplomacy and alliances are enabled. If you have LunaLib, many settings are available through its in-game menu.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Faction invasions",
-            "Diplomacy",
-            "Agents",
-            "Start options",
-            "Compatibility"
-          ]
+          "h": "Postpone the first land grab",
+          "body": "<p>If you want time to explore before factions start invading, inspect <strong>invasionsOnlyAfterPlayerColony</strong>. Enabling it ties invasions to setup of your own faction, commonly when you establish a colony. Check the separate settings for NPC colony expeditions as well. Delaying an invasion and delaying a colony expedition are different choices.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Choose a sponsor or an alliance",
+          "body": "<p>For a personal alliance, stay independent of commissions. Dock at a market and look under special options. To form a new alliance, both parties need at least Friendly relations and at least one shared alignment with a combined score of one or more. If you hold a commission, your sponsor manages alliance decisions.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Why won’t this alliance admit you?",
+          "body": "<p>Suppose the leader likes you but another member is hostile. Joining requires no hostile member, at least a Welcoming average across the members and a nonnegative score in the alliance’s alignment. Repair the hostile relationship first. Once admitted, watch for votes on whether to follow another member into war or peace.</p>"
         }
       ],
       "related": [
         {
-          "label": "Faction invasions",
-          "href": "/mods"
+          "label": "Commissions",
+          "href": "/economy/commissions/"
         },
         {
-          "label": "Diplomacy",
-          "href": "/mods"
-        },
-        {
-          "label": "Agents",
-          "href": "/mods"
+          "label": "Industrial Evolution",
+          "href": "/mods/industrial-evolution/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Nexerelin v0.12.3d. The manifest targets Starsector 0.98.5a-RC10. Alliance examples assume the author’s alignment rules are enabled.",
+      "references": [
+        {
+          "label": "Nexerelin — Package manifest",
+          "url": "https://raw.githubusercontent.com/Histidine91/Nexerelin/v0.12.3d/mod_info.json"
+        },
+        {
+          "label": "Nexerelin — README.md",
+          "url": "https://raw.githubusercontent.com/Histidine91/Nexerelin/v0.12.3d/README.md"
+        },
+        {
+          "label": "Nexerelin — Configuration defaults",
+          "url": "https://raw.githubusercontent.com/Histidine91/Nexerelin/v0.12.3d/exerelin_config.json"
+        },
+        {
+          "label": "Nexerelin — FAQ",
+          "url": "https://github.com/Histidine91/Nexerelin/wiki/FAQ"
+        },
+        {
+          "label": "Nexerelin — Alliances",
+          "url": "https://github.com/Histidine91/Nexerelin/wiki/Alliances"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "industrial-evolution",
       "title": "Industrial Evolution",
-      "summary": "Industrial Evolution expands colony infrastructure, artifacts and campaign texture.",
+      "summary": "For recurring colony output, compare the Variable Assembler with its Manufactory upgrade. Use a Commodity Forge only if you can afford to lose the production chip.",
       "stats": [
-        "Colony structures",
-        "Artifacts",
-        "Industry options",
-        "Compatibility",
-        "Balance"
+        "Save compatibility",
+        "Variable production",
+        "Local storage",
+        "Relays"
       ],
       "tags": [
-        "Colony structures",
-        "Artifacts",
-        "Industry options",
-        "Compatibility",
-        "Balance",
-        "mods",
-        "Industrial Evolution"
+        "Save compatibility",
+        "Variable production",
+        "Local storage",
+        "Relays",
+        "Check the save before the buildings",
+        "Where did the output go?",
+        "When a short production run is worth it",
+        "When the bottleneck is local defense"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Industrial Evolution expands colony infrastructure, artifacts and campaign texture.</p>"
+          "h": "Check the save before the buildings",
+          "body": "<p>The 5.1.d release supports saves from 5.1 and excludes saves from 4.1. Keep a separate copy of your existing campaign. Check LazyLib, MagicLib, LunaLib, GraphicsLib and PatchLib in your installation. If Orbital Artillery is missing from an older build menu, the author lists a fix in 5.1.d.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Colony structures",
-            "Artifacts",
-            "Industry options",
-            "Compatibility",
-            "Balance"
-          ]
+          "h": "Where did the output go?",
+          "body": "<p>The Variable Assembler makes a commodity determined by its installed chip. Inspect local storage at the end of the month. For greater recurring production, compare the upgrade to Variable Manufactory. The building list classifies the assembler as a structure and the manufactory as an industry. Check available industry space before planning the upgrade.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "When a short production run is worth it",
+          "body": "<p>A Commodity Forge produces a large batch whose size depends on the chip and colony. Within days the installed VPC becomes locked in place and after three production cycles the chip is destroyed. If the only copy makes a commodity you need indefinitely, reserve it for the assembler. Consider the forge for an expendable duplicate when immediate output matters more.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When the bottleneck is local defense",
+          "body": "<p>Check which colonies in the same star system have Military Relays. Their fleet size benefit depends on the largest fleet size among the linked planets. If the colony lacks a Patrol HQ, a relay can also fill that role. Review the strongest planet in the system before choosing the next site.</p>"
         }
       ],
       "related": [
         {
-          "label": "Colony structures",
-          "href": "/mods"
+          "label": "Colony Guide",
+          "href": "/guides/colony-guide/"
         },
         {
-          "label": "Artifacts",
-          "href": "/mods"
-        },
-        {
-          "label": "Industry options",
-          "href": "/mods"
+          "label": "Resource Worlds",
+          "href": "/maps-sector/resource-worlds/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Industrial Evolution 5.1.d for the 0.98.5a line. Use the release notes for save compatibility. The tagged source manifest still carries an older mod version.",
+      "references": [
+        {
+          "label": "Industrial Evolution — Release 5.1.d",
+          "url": "https://github.com/SirHartley/Industrial.Evolution/releases/tag/5.1.d"
+        },
+        {
+          "label": "Industrial Evolution — Changelog",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/5.1.d/Changelog"
+        },
+        {
+          "label": "Industrial Evolution — Package manifest",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/5.1.d/mod_info.json"
+        },
+        {
+          "label": "Industrial Evolution — Industry data",
+          "url": "https://raw.githubusercontent.com/SirHartley/Industrial.Evolution/5.1.d/data/campaign/industries.csv"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "ship-weapon-pack",
       "title": "Ship/Weapon Pack",
-      "summary": "Ship/Weapon Pack adds a large set of hulls and weapons for expanded fleet building.",
+      "summary": "Choose Standard mode if your goal is to recover International Bounty Board ships. Survival trades that guarantee for more credits. Older loadouts also need a fresh ordnance check.",
       "stats": [
-        "Ships",
-        "Weapons",
-        "Balance",
-        "Compatibility",
-        "Fleet variety"
+        "IBB rewards",
+        "Skipped bounties",
+        "Hull variants",
+        "Missile timing"
       ],
       "tags": [
-        "Ships",
-        "Weapons",
-        "Balance",
-        "Compatibility",
-        "Fleet variety",
-        "mods",
-        "Ship/Weapon Pack"
+        "IBB rewards",
+        "Skipped bounties",
+        "Hull variants",
+        "Missile timing",
+        "Choose a bounty reward",
+        "Before you spend a point to skip",
+        "Check the suffix on a refit",
+        "Retest your missile timing"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Ship/Weapon Pack adds a large set of hulls and weapons for expanded fleet building.</p>"
+          "h": "Choose a bounty reward",
+          "body": "<p>Look for International Bounty Board encounters in bars. Standard gives guaranteed IBB ship recovery and a bonus Story Point on each clear. Survival pays more credits, leaves recovery uncertain and awards bonus points at milestones. Over the first three clears that means three bonus points in Standard and two in Survival, on the first and third clears.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Ships",
-            "Weapons",
-            "Balance",
-            "Compatibility",
-            "Fleet variety"
-          ]
+          "h": "Before you spend a point to skip",
+          "body": "<p>Skipping an IBB target with a Story Point keeps it out of rotation until you defeat all the unskipped bounties. When it returns you will not get another paid skip prompt for that target. Save the skip for a fight where a different fleet would materially improve your chances.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Check the suffix on a refit",
+          "body": "<p>The Champion (LG) gained 20 ordnance points, rising from 150 to 170. The Vulture (LG) now has 125, while the Vulture and Vulture (P) have 135. The LG and pirate Vulture variants also went from 17 to 19 deployment points. If you usually bring one of each, reserve four more deployment points for the pair.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Retest your missile timing",
+          "body": "<p>The Ion Torpedo and Trebuchet now share a listed speed of 200, with their maximum ranges unchanged in this update. Both lost handling. Test the old launch distance against a maneuvering target before relying on the same firing window. A target can still be in range when an old timing cue has become unreliable.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ships",
-          "href": "/mods"
+          "label": "Bounty Guide",
+          "href": "/economy/bounty-guide/"
         },
         {
-          "label": "Weapons",
-          "href": "/mods"
-        },
-        {
-          "label": "Balance",
-          "href": "/mods"
+          "label": "Missile Weapons",
+          "href": "/weapons/missile-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ship/Weapon Pack 1.17.0 for Starsector 0.98.5a. Comparisons use the author’s November 29, 2026 changes.",
+      "references": [
+        {
+          "label": "Ship/Weapon Pack — Version file",
+          "url": "https://bitbucket.org/DarkRevenant/ship-weapon-pack/downloads/swp.version"
+        },
+        {
+          "label": "Ship/Weapon Pack — Change log",
+          "url": "https://bitbucket.org/DarkRevenant/ship-weapon-pack/downloads/change_log.txt"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "unknown-skies",
       "title": "Unknown Skies",
-      "summary": "Unknown Skies expands planetary variety and exploration flavor.",
+      "summary": "Choose your star variants and Artificial world lighting before generating a sector. If you also use Nexerelin, decide how much of the Sakura system to reserve.",
       "stats": [
-        "Planet types",
-        "Visual variety",
-        "Exploration",
-        "Compatibility",
-        "Colonies"
+        "Star variants",
+        "Artificial lighting",
+        "Sakura colonization"
       ],
       "tags": [
-        "Planet types",
-        "Visual variety",
-        "Exploration",
-        "Compatibility",
-        "Colonies",
-        "mods",
-        "Unknown Skies"
+        "Star variants",
+        "Artificial lighting",
+        "Sakura colonization",
+        "Select a star set",
+        "Pick the lights before launch",
+        "Leave neighboring planets available"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Unknown Skies expands planetary variety and exploration flavor.</p>"
+          "h": "Select a star set",
+          "body": "<p>Check that you have LunaLib and MagicLib. In LunaSettings, find <strong>Star Variants</strong>. Vanilla keeps normal star generation to vanilla stars. Classic includes Tartiflette’s earlier variants. Expanded includes the newer 3.0 stars. Manually generated stars can bypass this choice, so a hand-placed system is a poor test of the setting.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Planet types",
-            "Visual variety",
-            "Exploration",
-            "Compatibility",
-            "Colonies"
-          ]
+          "h": "Pick the lights before launch",
+          "body": "<p>Enable custom Artificial lights and choose a visible color. The mod author advises against very dark colors. For example, try a pale blue in a test sector if black lights are hard to distinguish. Set the color before creating the campaign. Existing sectors do not take a new color from this setting.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Leave neighboring planets available",
+          "body": "<p>In the Nexerelin settings for Sakura colonization, <strong>None</strong> leaves colonization unrestricted by this option. <strong>Planet</strong> stops other factions from settling Sakura but leaves other worlds in its system available. <strong>System</strong> extends the protection across the system. Choose Planet if you want a future home on Sakura while allowing other factions to settle nearby.</p>"
         }
       ],
       "related": [
         {
-          "label": "Planet types",
-          "href": "/mods"
+          "label": "Nexerelin",
+          "href": "/mods/nexerelin/"
         },
         {
-          "label": "Visual variety",
-          "href": "/mods"
-        },
-        {
-          "label": "Exploration",
-          "href": "/mods"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unknown Skies 3.0.3. The manifest targets Starsector 0.98a-RC8. The Sakura controls apply to Nexerelin integration.",
+      "references": [
+        {
+          "label": "Unknown Skies — Package manifest",
+          "url": "https://raw.githubusercontent.com/JamesTripleQ/Unknown-Skies/v3.0.3/mod_info.json"
+        },
+        {
+          "label": "Unknown Skies — Configuration options",
+          "url": "https://raw.githubusercontent.com/JamesTripleQ/Unknown-Skies/v3.0.3/data/config/LunaSettings.csv"
+        },
+        {
+          "label": "Unknown Skies — Release v3.0.3",
+          "url": "https://github.com/JamesTripleQ/Unknown-Skies/releases/tag/v3.0.3"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "tahlan-shipworks",
       "title": "Tahlan Shipworks",
-      "summary": "Tahlan Shipworks adds distinctive hulls and faction-flavored threats.",
+      "summary": "Choose whether your sector should contain Kassadar and the Legio Infernalis before starting. Tahlan Shipworks locks those two campaign choices when the sector is created.",
       "stats": [
-        "Ships",
-        "Factions",
-        "Weapons",
-        "Balance",
-        "Compatibility"
+        "Lethia and Kassadar",
+        "Legio Infernalis",
+        "Daemon controls",
+        "Refit changes"
       ],
       "tags": [
-        "Ships",
-        "Factions",
-        "Weapons",
-        "Balance",
-        "Compatibility",
-        "mods",
-        "Tahlan Shipworks"
+        "Lethia and Kassadar",
+        "Legio Infernalis",
+        "Daemon controls",
+        "Refit changes",
+        "Set up the campaign you want",
+        "Keep Kassadar without the pirate faction",
+        "Tune the Legio after launch",
+        "Recheck an older loadout"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Tahlan Shipworks adds distinctive hulls and faction-flavored threats.</p>"
+          "h": "Set up the campaign you want",
+          "body": "<p>The 1.4 release lists LazyLib and MagicLib as dependencies. Open Tahlan’s settings before creating a sector. If you use LunaLib, its menu values take precedence over the settings file. Enable Lethia for the system containing Kassadar. The Legio Infernalis switch separately adds an elite pirate faction.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Ships",
-            "Factions",
-            "Weapons",
-            "Balance",
-            "Compatibility"
-          ]
+          "h": "Keep Kassadar without the pirate faction",
+          "body": "<p>For a campaign focused on looking for ships, try Lethia on and Legio off. For a pirate challenge, keep Legio enabled and then decide whether to include its Daemon droneships. If an existing sector lacks Lethia or Legio, changing either generation switch and reloading cannot add it.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Tune the Legio after launch",
+          "body": "<p>Changes to the Daemon toggles can apply on a save reload, with a possible delay. Fast mode brings Daemons into play sooner. Hard mode increases their share of Legio fleets and improves core quality. Adaptive mode can scale their performance with your fleet. Change one option at a time so you can tell which part of the encounter changed.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Recheck an older loadout",
+          "body": "<p>Version 1.4 adds the Raven and changes several fitting assumptions. A Skysplitter has 270 ordnance points, down from 300. A build that spent the full old budget needs to shed 30 points. The Imperator gains 200 flux dissipation, from 1,000 to 1,200. Recheck sustained fire before copying your old allocation.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ships",
-          "href": "/mods"
+          "label": "Nexerelin",
+          "href": "/mods/nexerelin/"
         },
         {
-          "label": "Factions",
-          "href": "/mods"
-        },
-        {
-          "label": "Weapons",
-          "href": "/mods"
+          "label": "Ship/Weapon Pack",
+          "href": "/mods/ship-weapon-pack/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Tahlan Shipworks 1.4 for Starsector 0.98a. Examples use the author’s tagged settings and change notes.",
+      "references": [
+        {
+          "label": "Tahlan Shipworks — Package manifest",
+          "url": "https://raw.githubusercontent.com/niatahl/tahlan-shipworks/1.4/mod_info.json"
+        },
+        {
+          "label": "Tahlan Shipworks — Sector generation settings",
+          "url": "https://raw.githubusercontent.com/niatahl/tahlan-shipworks/1.4/tahlan_settings.json"
+        },
+        {
+          "label": "Tahlan Shipworks — Change log",
+          "url": "https://raw.githubusercontent.com/niatahl/tahlan-shipworks/1.4/changelog.txt"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "starship-legends",
       "title": "Starship Legends",
-      "summary": "Starship Legends gives ships histories, reputations and personality.",
+      "summary": "Check a ship’s traits and its relationship with the assigned captain before moving officers. A ship’s reputation record keeps the traits and captain-specific loyalty separately.",
       "stats": [
-        "Ship traits",
-        "Reputation",
-        "Campaign flavor",
-        "Fleet attachment",
-        "Compatibility"
+        "Ship fame",
+        "Captain loyalty",
+        "Disabled ships",
+        "Famous derelicts"
       ],
       "tags": [
-        "Ship traits",
-        "Reputation",
-        "Campaign flavor",
-        "Fleet attachment",
-        "Compatibility",
-        "mods",
-        "Starship Legends"
+        "Ship fame",
+        "Captain loyalty",
+        "Disabled ships",
+        "Famous derelicts",
+        "Read the ship before moving its captain",
+        "Why loyalty can lag behind fame",
+        "Choose fights the ship can finish",
+        "Is the famous wreck worth a diversion?"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Starship Legends gives ships histories, reputations and personality.</p>"
+          "h": "Read the ship before moving its captain",
+          "body": "<p>Start with a ship that already has traits. Record those traits and its current captain, then compare the displayed effects with a different officer assigned. The mod evaluates eligible officers’ loyalty when applying trait adjustments. Moving a veteran from one ship to another can therefore change the result even when the hulls match.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Ship traits",
-            "Reputation",
-            "Campaign flavor",
-            "Fleet attachment",
-            "Compatibility"
-          ]
+          "h": "Why loyalty can lag behind fame",
+          "body": "<p>Fame experience feeds the ship’s trait progression. Officer loyalty has separate requirements, including an existing trait and a qualifying captain. A default commander or an unintegrated AI core does not qualify for that officer progression. Check these conditions before interpreting a quiet battle as a broken setting.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Choose fights the ship can finish",
+          "body": "<p>Participation can add a flat amount of loyalty experience. The setting is called <strong>Flat Loyalty XP Per Battle</strong>. A ship being disabled can cost loyalty. For a fragile favorite, try a manageable engagement under its regular officer and compare the result before sending it into another difficult fight.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Is the famous wreck worth a diversion?",
+          "body": "<p>Read the reported ship name, traits and location. Check for a rival recovery fleet and its estimated timing before adding a detour. If another fleet has likely recovered the ship, the report can point to a possible interception on its return trip. The v2.7.2 release also fixes a problem with famous derelicts losing D-mods and S-mods before recovery.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ship traits",
-          "href": "/mods"
+          "label": "Officer Training",
+          "href": "/skills/officer-training/"
         },
         {
-          "label": "Reputation",
-          "href": "/mods"
-        },
-        {
-          "label": "Campaign flavor",
-          "href": "/mods"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Starship Legends v2.7.2 on the 0.98.5a release line. Loyalty advice assumes the officer loyalty setting is enabled and a regular officer commands the ship.",
+      "references": [
+        {
+          "label": "Starship Legends — Release v2.7.0",
+          "url": "https://github.com/NateNBJ/StarshipLegends/releases/tag/v2.7.0"
+        },
+        {
+          "label": "Starship Legends — Release v2.7.2",
+          "url": "https://github.com/NateNBJ/StarshipLegends/releases/tag/v2.7.2"
+        },
+        {
+          "label": "Starship Legends — RepRecord.java",
+          "url": "https://raw.githubusercontent.com/NateNBJ/StarshipLegends/v2.7.2/src/starship_legends/RepRecord.java"
+        },
+        {
+          "label": "Starship Legends — Reputation.java",
+          "url": "https://raw.githubusercontent.com/NateNBJ/StarshipLegends/v2.7.2/src/starship_legends/hullmods/Reputation.java"
+        },
+        {
+          "label": "Starship Legends — FamousDerelictIntel.java",
+          "url": "https://raw.githubusercontent.com/NateNBJ/StarshipLegends/v2.7.2/src/starship_legends/events/FamousDerelictIntel.java"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "iron-shell",
       "title": "Iron Shell",
-      "summary": "Iron Shell adds Hegemony-adjacent military flavor and content.",
+      "summary": "Try Iron Shell for its Hegemony commerce faction and XIV fighter variants. Pick the fighter wing by the problem you need it to solve, especially on an existing carrier design.",
       "stats": [
-        "Faction content",
-        "Ships",
-        "Missions",
-        "Hegemony theme",
-        "Compatibility"
+        "Release compatibility",
+        "Naraka system",
+        "XIV support fighters",
+        "Shield pressure"
       ],
       "tags": [
-        "Faction content",
-        "Ships",
-        "Missions",
-        "Hegemony theme",
-        "Compatibility",
-        "mods",
-        "Iron Shell"
+        "Release compatibility",
+        "Naraka system",
+        "XIV support fighters",
+        "Shield pressure",
+        "Match the package before starting",
+        "Find the faction’s commercial center",
+        "Choose between two shield attackers",
+        "When the carrier needs protection"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Iron Shell adds Hegemony-adjacent military flavor and content.</p>"
+          "h": "Match the package before starting",
+          "body": "<p>The author labels release 1.1813aj for Starsector 0.97a. The source manifest still names an older game build, so verify the downloaded package against your launcher before loading a campaign. Check LazyLib, MagicLib, Nexerelin and GraphicsLib, the four dependencies listed in that manifest. Test in a separate campaign if your mod list has changed.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Faction content",
-            "Ships",
-            "Missions",
-            "Hegemony theme",
-            "Compatibility"
-          ]
+          "h": "Find the faction’s commercial center",
+          "body": "<p>Iron Shell’s background links its military division to Hegemony customs and taxation. In a sector with Naraka, look for Lekhani Station. Its description identifies a treasury and naval yard. Use that as a starting point for the faction’s story and check the actual owners and stock before planning purchases.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Choose between two shield attackers",
+          "body": "<p>The XIV Gladius trades its infrared pulse laser for a railgun and carries upgraded armor. Consider it when you want an interceptor group to help against shields. The XIV Warthog carries a compact Arbalest in place of mortars. Pick it for longer-range shield pressure and reconsider any plan that relied on close assault.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "When the carrier needs protection",
+          "body": "<p>If hostile fighters reach your supporting ships while their escorts chase targets, try the XIV Xyphos wing. Its compact Devastator serves point defense and anti-fighter work. Compare how often enemy fighters get through in similar engagements before changing the rest of the air group.</p>"
         }
       ],
       "related": [
         {
-          "label": "Faction content",
-          "href": "/mods"
+          "label": "Carriers",
+          "href": "/ships/carriers/"
         },
         {
-          "label": "Ships",
-          "href": "/mods"
-        },
-        {
-          "label": "Missions",
-          "href": "/mods"
+          "label": "Nexerelin",
+          "href": "/mods/nexerelin/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Iron Shell release 1.1813aj, marked for Starsector 0.97a by its author. The tagged source manifest retains older version fields. No newer build is assumed compatible.",
+      "references": [
+        {
+          "label": "Iron Shell — Release 1.1813aj",
+          "url": "https://github.com/TechpriestEnginseer/solid-winner4/releases/tag/1.1813aj"
+        },
+        {
+          "label": "Iron Shell — Package manifest",
+          "url": "https://raw.githubusercontent.com/TechpriestEnginseer/solid-winner4/1.1813aj/mod_info.json"
+        },
+        {
+          "label": "Iron Shell — In-game descriptions",
+          "url": "https://raw.githubusercontent.com/TechpriestEnginseer/solid-winner4/1.1813aj/data/strings/descriptions.csv"
+        },
+        {
+          "label": "Iron Shell — Ship statistics",
+          "url": "https://raw.githubusercontent.com/TechpriestEnginseer/solid-winner4/1.1813aj/data/hulls/ship_data.csv"
+        }
       ]
     },
     {
@@ -5634,222 +5619,215 @@ window.WikiData = {
       "category": "guides",
       "id": "colony-guide",
       "title": "Colony Guide",
-      "summary": "Colonies become profitable when world choice, industries and defense mature together.",
+      "summary": "Before committing the settlers, check the world, price the first industry and make sure the fleet can still get home. Keep your survey supplies separate from the stock you need to found the colony.",
       "stats": [
-        "World selection",
-        "Industries",
-        "Stability",
-        "Defenses",
-        "AI cores"
+        "Full survey required",
+        "Explore any ruins first",
+        "Size 3 at founding"
       ],
       "tags": [
-        "World selection",
-        "Industries",
-        "Stability",
-        "Defenses",
-        "AI cores",
-        "guides",
-        "Colony Guide"
+        "Full survey required",
+        "Explore any ruins first",
+        "Size 3 at founding",
+        "Clear the founding requirements",
+        "Set aside the settlement cargo",
+        "Check the first construction queue",
+        "If the monthly result disappoints"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Colonies become profitable when world choice, industries and defense mature together.</p>"
+          "h": "Clear the founding requirements",
+          "body": "<p>Choose a planet without an existing faction market. Complete the survey and explore any ruins. A preliminary survey gives costs and hazard information but leaves the actual deposits unknown. Pick a potential industry only after the full results are in.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "World selection",
-            "Industries",
-            "Stability",
-            "Defenses",
-            "AI cores"
-          ]
+          "h": "Set aside the settlement cargo",
+          "body": "<p>In normal mode reserve 1,000 crew, 100 heavy machinery and 200 supplies for founding. In Survival the crew figure stays at 1,000, but machinery rises to 200 and supplies to 500. Budget for fleet operation on top of those numbers.</p><p>For example, a normal-mode expedition that requires 350 crew aboard after settlement should have at least 1,350 before founding. Check the return fuel and supply forecast before accepting. A ship below its crew needs can make the return a bigger problem than the outbound trip.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Check the first construction queue",
+          "body": "<p>A new colony starts at size 3 with Population & Infrastructure. A free spaceport is already queued. Leave it in place to avoid the accessibility penalty of having no port. Match the first paid project to the resources you found. On a low-hazard world with farmland, compare farming against the upkeep of heavier industry.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "If the monthly result disappoints",
+          "body": "<p>Inspect stability and access separately. Stability below 5 costs 20% of income per missing point. At 3 that is a 40% penalty. Low accessibility can restrict trade even at healthy stability. High hazard multiplies upkeep, so a good production figure alone cannot establish profitability.</p><p>If abandoning a small colony, retrieve stored items and equipment installed in industries first. The documented abandonment option is limited to size 4 or smaller.</p>"
         }
       ],
       "related": [
         {
-          "label": "World selection",
-          "href": "/guides"
+          "label": "Resource Worlds",
+          "href": "/maps-sector/resource-worlds/"
         },
         {
-          "label": "Industries",
-          "href": "/guides"
+          "label": "Cryosleepers",
+          "href": "/maps-sector/cryosleepers/"
         },
         {
-          "label": "Stability",
-          "href": "/guides"
+          "label": "Core Worlds",
+          "href": "/maps-sector/core-worlds/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded 0.98.5a settlement and survey references. Farmland detail from 0.98a. Check the selected mode before loading cargo.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Colony",
+          "url": "https://starsector.wiki.gg/wiki/Colony"
+        },
+        {
+          "label": "Starsector Wiki — Surveying",
+          "url": "https://starsector.wiki.gg/wiki/Surveying"
+        },
+        {
+          "label": "Starsector Wiki — Farming",
+          "url": "https://starsector.wiki.gg/wiki/Farming"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "flux-warfare",
       "title": "Flux Warfare",
-      "summary": "Flux warfare is the art of making the enemy spend badly before you commit.",
+      "summary": "The high bar is only half the story. Read the marker between hard and soft flux before deciding whether to keep firing, lower shields or vent.",
       "stats": [
-        "Pressure",
-        "Venting windows",
-        "Kinetic damage",
-        "Overload",
-        "Follow-up"
+        "Hard flux sits left of the marker",
+        "Upkeep adds soft flux",
+        "Overload blocks the triggering hit"
       ],
       "tags": [
-        "Pressure",
-        "Venting windows",
-        "Kinetic damage",
-        "Overload",
-        "Follow-up",
-        "guides",
-        "Flux Warfare"
+        "Hard flux sits left of the marker",
+        "Upkeep adds soft flux",
+        "Overload blocks the triggering hit",
+        "Read the opponent’s recovery",
+        "Price the next exchange",
+        "Choose the recovery window"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Flux warfare is the art of making the enemy spend badly before you commit.</p>"
+          "h": "Read the opponent’s recovery",
+          "body": "<p>Soft flux drains even with shields up. Hard flux normally needs the shield down and only starts clearing once soft flux is accounted for. Most projectile hits against shields add hard flux. Ordinary beam hits generally add soft flux, so a beam alone can struggle to make lasting progress against strong dissipation. Flux Shunt and elite Field Modulation allow some hard flux recovery through a raised shield.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Pressure",
-            "Venting windows",
-            "Kinetic damage",
-            "Overload",
-            "Follow-up"
-          ]
+          "h": "Price the next exchange",
+          "body": "<p>Suppose your ship dissipates 500 flux per second and pays 100 in shield upkeep. A weapon group producing 450 per second leaves a deficit of 50 per second before incoming hits. Ten seconds of uninterrupted fire adds 500 soft flux at that rate, assuming enough capacity.</p><p>If a 200-damage kinetic projectile hits a shield rated at 0.8 flux per damage, the shield takes double the base damage and adds 320 flux. Leaving room for only 200 would expose you to overload. The triggering hit is still blocked. The next one is the danger.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Choose the recovery window",
+          "body": "<p>Stop a high-cost weapon group first if the bar is mostly soft flux. If the marker is already far to the right, disengage enough to lower shields. Active venting doubles normal dissipation and continues until the bar clears. You can move during the vent, but you cannot fight. Back behind cover before starting.</p>"
         }
       ],
       "related": [
         {
-          "label": "Pressure",
-          "href": "/guides"
+          "label": "Battle Positioning",
+          "href": "/combat/battle-positioning/"
         },
         {
-          "label": "Venting windows",
-          "href": "/guides"
+          "label": "Missile Saturation",
+          "href": "/combat/missile-saturation/"
         },
         {
-          "label": "Kinetic damage",
-          "href": "/guides"
+          "label": "Ballistic Weapons",
+          "href": "/weapons/ballistic-weapons/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        },
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "fleet-doctrine-theory",
       "title": "Fleet Doctrine Theory",
-      "summary": "Doctrine is how ships, officers, weapons and logistics agree with each other.",
+      "summary": "Choose how the fleet will force an opening, then choose who can exploit it. A slow formation needs opponents to come into its guns. A fast formation needs somewhere safe to withdraw after the strike.",
       "stats": [
-        "Low tech",
-        "Midline",
-        "High tech",
-        "Carrier",
-        "Phase"
+        "Compare combat speed separately from campaign burn.",
+        "Give each ship a target and an exit.",
+        "Treat carriers and phase ships as different answers to a stalled line."
       ],
       "tags": [
-        "Low tech",
-        "Midline",
-        "High tech",
-        "Carrier",
-        "Phase",
-        "guides",
-        "Fleet Doctrine Theory"
+        "Compare combat speed separately from campaign burn.",
+        "Give each ship a target and an exit.",
+        "Treat carriers and phase ships as different answers to a stalled line.",
+        "Low tech and midline approaches",
+        "When high tech changes the plan",
+        "Choose a carrier or a phase finisher",
+        "Diagnose a failed formation"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Doctrine is how ships, officers, weapons and logistics agree with each other.</p>"
+          "h": "Low tech and midline approaches",
+          "body": "<p>A low-tech Dominator puts two large ballistic hardpoints behind heavy armor. Its base top speed is only 30. Give it a lane to cover and another ship to watch the flank. A Burn Drive charge that leaves the escorts behind defeats the point of that formation.</p><p>A midline Eagle trades those large mounts for medium ballistics and energy weapons. Use Maneuvering Jets to adjust the angle of the line. When the Dominator and Eagle fight together, let the slower hull set the advance so the Eagle can respond on either side.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Low tech",
-            "Midline",
-            "High tech",
-            "Carrier",
-            "Phase"
-          ]
+          "h": "When high tech changes the plan",
+          "body": "<p>An Aurora can use Plasma Jets to attack or pull away. Try holding it just outside the main exchange until an enemy turns to face the line. Approach from the exposed side and break away while the ship can still defend itself. If the Aurora has to absorb the opening fire every time, you have assigned the flanker the anchor’s job.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Choose a carrier or a phase finisher",
+          "body": "<p>A Heron can send bombers toward a high-flux target while staying behind the line. A phase ship must get into position and decloak before firing. Its cloak avoids weapon hits but builds hard flux. Plan the exit as carefully as the approach.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Diagnose a failed formation",
+          "body": "<p>If the fleet disperses, try an escort assignment on the hull enemies keep surrounding. If the formation stays together but never lands a finishing hit, change the strike component first. Keep the rest of the line the same for the next comparison.</p>"
         }
       ],
       "related": [
         {
-          "label": "Low tech",
-          "href": "/guides"
+          "label": "Battle Positioning",
+          "href": "/combat/battle-positioning/"
         },
         {
-          "label": "Midline",
-          "href": "/guides"
-        },
-        {
-          "label": "High tech",
-          "href": "/guides"
+          "label": "Phase Fleets",
+          "href": "/fleet-building/phase-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded 0.98.5a hull examples and ordinary phase cloaks. Suggested formations for player fleets, not NPC doctrine slider settings.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Dominator",
+          "url": "https://starsector.wiki.gg/wiki/Dominator"
+        },
+        {
+          "label": "Starsector Wiki — Eagle",
+          "url": "https://starsector.wiki.gg/wiki/Eagle"
+        },
+        {
+          "label": "Starsector Wiki — Aurora",
+          "url": "https://starsector.wiki.gg/wiki/Aurora"
+        },
+        {
+          "label": "Starsector Wiki — Heron",
+          "url": "https://starsector.wiki.gg/wiki/Heron"
+        },
+        {
+          "label": "Starsector Wiki — Phase Ship",
+          "url": "https://starsector.wiki.gg/wiki/Phase_Ship"
+        },
+        {
+          "label": "Starsector Wiki — Combat Screen",
+          "url": "https://starsector.wiki.gg/wiki/Combat_Screen"
+        }
       ]
     },
     {
@@ -5930,518 +5908,479 @@ window.WikiData = {
       "category": "guides",
       "id": "officer-min-maxing",
       "title": "Min-Maxing Officers",
-      "summary": "Min-maxed officers make specific hulls behave like doctrine pieces instead of stat blocks.",
+      "summary": "Before paying for an elite skill, ask which stat is still limiting this exact fit. An officer can already grant the part of the skill you wanted without the elite upgrade.",
       "stats": [
-        "Elite skills",
-        "Personality",
-        "Ship role",
-        "Skill trees",
-        "Assignment"
+        "Count weapon ordnance points separately.",
+        "A standard officer normally has one elite slot.",
+        "Retraining at maximum level can reallocate elite choices."
       ],
       "tags": [
-        "Elite skills",
-        "Personality",
-        "Ship role",
-        "Skill trees",
-        "Assignment",
-        "guides",
-        "Min-Maxing Officers"
+        "Count weapon ordnance points separately.",
+        "A standard officer normally has one elite slot.",
+        "Retraining at maximum level can reallocate elite choices.",
+        "Calculate the value on two hulls",
+        "Choose which bonus to promote",
+        "Avoid paying to fix an assignment"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Min-maxed officers make specific hulls behave like doctrine pieces instead of stat blocks.</p>"
+          "h": "Calculate the value on two hulls",
+          "body": "<p>Consider Ordnance Expertise on ships spending 40 and 80 ordnance points on weapons. At 1.5 dissipation per weapon point they gain <strong>60 and 120 flux dissipation per second</strong>. The elite effect adds capacity at 20 per weapon point, giving 800 and 1,600 extra capacity respectively. Do not count hullmods in that budget.</p><p>If the larger ship keeps building flux just from firing, it already has the sustained benefit. More capacity buys time, while a lower-flux battery can change the sustained balance.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Elite skills",
-            "Personality",
-            "Ship role",
-            "Skill trees",
-            "Assignment"
-          ]
+          "h": "Choose which bonus to promote",
+          "body": "<p>On a missile ship, ordinary Missile Specialization already doubles base ammo capacity. Elite improves damage and firing rate, with faster ammunition regeneration only for weapons that actually replenish. On an armored cruiser that struggles to turn, elite Impact Mitigation improves maneuverability. Compare that with the base skill’s damage reductions before spending.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Avoid paying to fix an assignment",
+          "body": "<p>Try swapping two captains before retraining either. A long-range fit may suit a Cautious officer better than a ship that needs every gun in range. Normal officers have one elite slot. Officer Training and Cybernetic Augmentation each add one, for three together. At maximum level, retraining can redistribute elite choices. Do not plan around replacing the entire learned skill list.</p>"
         }
       ],
       "related": [
         {
-          "label": "Elite skills",
-          "href": "/guides"
+          "label": "Officer Training",
+          "href": "/skills/officer-training/"
         },
         {
-          "label": "Personality",
-          "href": "/guides"
-        },
-        {
-          "label": "Ship role",
-          "href": "/guides"
+          "label": "Best Combat Skills",
+          "href": "/skills/best-combat-skills/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector 0.98a. Standard trainable human officers, no exceptional sleeper officers, mercenaries or cores.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Skills",
+          "url": "https://starsector.wiki.gg/wiki/Skills"
+        },
+        {
+          "label": "Starsector Wiki — Officer",
+          "url": "https://starsector.wiki.gg/wiki/Officer"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "best-ship-tier-list",
       "title": "Best Ship Tier List",
-      "summary": "Ship tier lists only matter when they explain fleet role and support requirements.",
+      "summary": "For a mixed fleet with 60 deployment points to spend, my top pair is an Onslaught and an Eagle. Move the Paragon to the top if you already have escorts and need one ship to hold a single approach.",
       "stats": [
-        "DP value",
-        "Officer scaling",
-        "Availability",
-        "Autopilot",
-        "Endgame"
+        "Ranked for a mixed battle line",
+        "60 DP example",
+        "Standard hulls only"
       ],
       "tags": [
-        "DP value",
-        "Officer scaling",
-        "Availability",
-        "Autopilot",
-        "Endgame",
-        "guides",
-        "Best Ship Tier List"
+        "Ranked for a mixed battle line",
+        "60 DP example",
+        "Standard hulls only",
+        "S tier for the line • Eagle and Onslaught",
+        "A tier for concentrated defense • Paragon",
+        "A tier for mobile support • Heron and Hammerhead",
+        "B tier without protection • Sunder"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Ship tier lists only matter when they explain fleet role and support requirements.</p>"
+          "h": "S tier for the line • Eagle and Onslaught",
+          "body": "<p>The 20 DP Eagle is my first pick because three forward ballistic hardpoints and Maneuvering Jets let it correct its position while supporting a heavier hull. The 40 DP Onslaught gives the line two built-in Thermal Pulse Cannons. Use the Eagle to guard the vulnerable side while the Onslaught keeps its bow toward the threat.</p><p>Availability can change that plan. The Onslaught normally requires a commission to buy at Hegemony military markets. Look carefully at damage on any open-market example before counting it as your anchor.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "DP value",
-            "Officer scaling",
-            "Availability",
-            "Autopilot",
-            "Endgame"
-          ]
+          "h": "A tier for concentrated defense • Paragon",
+          "body": "<p>The Paragon’s all-around shield and four large energy mounts earn it first place for defending one approach. I rank it lower for scattered fights because it costs all 60 DP. If the enemy can bypass it, there is no second ship in this allowance to turn back.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "A tier for mobile support • Heron and Hammerhead",
+          "body": "<p>A 20 DP Heron supplies three bays and Targeting Feed. Two 10 DP Hammerheads can bring their forward ballistics to separate targets. With an Eagle, that is another 60 DP group. Choose it for a spread-out fight if you have wings worth fielding.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "B tier without protection • Sunder",
+          "body": "<p>The 11 DP Sunder earns a promotion when an existing screen protects its large energy mount. With only 250 armor I would not ask it to hold the flank alone. To test an AI assignment, use the refit simulator against the same opponent twice. Compare whether an aggressive officer closes too far with a shorter weapon. A range skill such as Gunnery Implants changes the comparison, so keep officer skills constant when comparing hulls.</p>"
         }
       ],
       "related": [
         {
-          "label": "DP value",
-          "href": "/guides"
+          "label": "Capital Ships",
+          "href": "/ships/capital-ships/"
         },
         {
-          "label": "Officer scaling",
-          "href": "/guides"
-        },
-        {
-          "label": "Availability",
-          "href": "/guides"
+          "label": "Cruisers",
+          "href": "/ships/cruisers/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Editorial ranking for standard 0.98.5a hulls. Officer, skill and refit references describe 0.98a. Simulator exercises are suggestions.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Eagle",
+          "url": "https://starsector.wiki.gg/wiki/Eagle"
+        },
+        {
+          "label": "Starsector Wiki — Onslaught",
+          "url": "https://starsector.wiki.gg/wiki/Onslaught"
+        },
+        {
+          "label": "Starsector Wiki — Paragon",
+          "url": "https://starsector.wiki.gg/wiki/Paragon"
+        },
+        {
+          "label": "Starsector Wiki — Heron",
+          "url": "https://starsector.wiki.gg/wiki/Heron"
+        },
+        {
+          "label": "Starsector Wiki — Hammerhead",
+          "url": "https://starsector.wiki.gg/wiki/Hammerhead"
+        },
+        {
+          "label": "Starsector Wiki — Sunder",
+          "url": "https://starsector.wiki.gg/wiki/Sunder"
+        },
+        {
+          "label": "Starsector Wiki — Officers",
+          "url": "https://starsector.wiki.gg/wiki/Officers"
+        },
+        {
+          "label": "Starsector Wiki — Gunnery Implants",
+          "url": "https://starsector.wiki.gg/wiki/Gunnery_Implants"
+        },
+        {
+          "label": "Starsector Wiki — Refit Screen",
+          "url": "https://starsector.wiki.gg/wiki/Refit_Screen"
+        }
       ]
     },
     {
       "category": "maps-sector",
       "id": "core-worlds",
       "title": "Core Worlds",
-      "summary": "The Core Worlds are markets, patrols, politics and opportunity compressed into known space.",
+      "summary": "Use the Core Worlds as a set of return points. Mark a place to store cargo, a market where you can resupply and the next story destination separately.",
       "stats": [
-        "Markets",
-        "Factions",
-        "Patrols",
-        "Trade",
-        "Missions"
+        "Corvus offers free storage",
+        "Galatia Academy has no market",
+        "Empty systems may be claimed"
       ],
       "tags": [
-        "Markets",
-        "Factions",
-        "Patrols",
-        "Trade",
-        "Missions",
-        "maps-sector",
-        "Core Worlds"
+        "Corvus offers free storage",
+        "Galatia Academy has no market",
+        "Empty systems may be claimed",
+        "Build a home circuit",
+        "Distinguish a depot from a destination",
+        "Before choosing a Core colony"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>The Core Worlds are markets, patrols, politics and opportunity compressed into known space.</p>"
+          "h": "Build a home circuit",
+          "body": "<p>The Core contains the starting markets and a fixed group of named systems. The fringe is generated around it. For an early expedition, choose a market where you can buy fuel, then unload spare equipment at an abandoned base. In Corvus, look for the Abandoned Terraforming Platform around Asharu.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Markets",
-            "Factions",
-            "Patrols",
-            "Trade",
-            "Missions"
-          ]
+          "h": "Distinguish a depot from a destination",
+          "body": "<p>The Abandoned Astropolis in Mayasura and the Abandoned Siphon Station in Yma also offer free storage. These bases have already been stripped. Use them to park cargo rather than expecting another salvage haul.</p><p>For Academy work, plan a separate supply stop before arriving at Galatia Academy. The Academy advances a major quest line but has no market. If you need both storage and a gate for a later run, check Corvus first.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Before choosing a Core colony",
+          "body": "<p>An uninhabited system can still have an owner. Penelope’s Star is claimed by the Luddic Church. Duzahk is claimed by the Hegemony. Check claims before moving settlement cargo, and compare a less convenient fringe site if you want to avoid that dispute.</p>"
         }
       ],
       "related": [
         {
-          "label": "Markets",
-          "href": "/maps-sector"
+          "label": "Gates",
+          "href": "/maps-sector/gates/"
         },
         {
-          "label": "Factions",
-          "href": "/maps-sector"
+          "label": "Trading Guide",
+          "href": "/economy/trading-guide/"
         },
         {
-          "label": "Patrols",
-          "href": "/maps-sector"
+          "label": "Colony Guide",
+          "href": "/guides/colony-guide/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Core Worlds",
+          "url": "https://starsector.wiki.gg/wiki/Core_Worlds"
+        },
+        {
+          "label": "Starsector Wiki — Abandoned Base",
+          "url": "https://starsector.wiki.gg/wiki/Abandoned_Base"
+        },
+        {
+          "label": "Starsector Wiki — Gates",
+          "url": "https://starsector.wiki.gg/wiki/Gates"
+        }
       ]
     },
     {
       "category": "maps-sector",
       "id": "hyperspace",
       "title": "Hyperspace",
-      "summary": "Hyperspace is travel, storms, sensor decisions and fuel math.",
+      "summary": "Pick the jump point closest to the part of the system you need, then check the cost of getting back. A short route on the sector map can still leave a long flight inside the system.",
       "stats": [
-        "Storms",
-        "Terrain",
-        "Slipstreams",
-        "Sensor profile",
-        "Range"
+        "Hover fuel and press F1",
+        "Check inner and fringe exits",
+        "Save a return reserve"
       ],
       "tags": [
-        "Storms",
-        "Terrain",
-        "Slipstreams",
-        "Sensor profile",
-        "Range",
-        "maps-sector",
-        "Hyperspace"
+        "Hover fuel and press F1",
+        "Check inner and fringe exits",
+        "Save a return reserve",
+        "Choose the right arrival",
+        "Work out a turnaround point",
+        "Recognize a shortcut that costs more",
+        "If the tanks run dry"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Hyperspace is travel, storms, sensor decisions and fuel math.</p>"
+          "h": "Choose the right arrival",
+          "body": "<p>Use a jump point to leave normal space. The outbound jump costs as much fuel as one light-year of travel. At the other end, open the system map before entering. An inner jump point can put you close to the star, even inside a giant star’s corona. Try a fringe arrival for a destination near the edge.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Storms",
-            "Terrain",
-            "Slipstreams",
-            "Sensor profile",
-            "Range"
-          ]
+          "h": "Work out a turnaround point",
+          "body": "<p>Hover over the fuel display and press F1 for the ship breakdown. Suppose the fleet uses 6 fuel per light-year and you plan to fly 12 light-years each way. The two straight legs cost 144 fuel. Add 12 for the two ordinary outbound jumps, one from each system. With 180 aboard, only 24 remain for course changes and other stops.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
+          "h": "Recognize a shortcut that costs more",
+          "body": "<p>A slipstream pushes the fleet along its course and cuts fuel use while inside. Steer through its bends, and leave when the exit would carry you away from the destination. For a short detour, compare the extra distance to the fuel saved before committing.</p>"
         },
         {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "If the tanks run dry",
+          "body": "<p>In hyperspace an empty fleet drifts toward a gravity well and drops into normal space. Look for salvage or consider a distress call if there is no market. Neither is a dependable fuel reserve.</p>"
         }
       ],
       "related": [
         {
-          "label": "Storms",
-          "href": "/maps-sector"
+          "label": "Hyperspace Storms",
+          "href": "/exploration/hyperspace-storms/"
         },
         {
-          "label": "Terrain",
-          "href": "/maps-sector"
+          "label": "Gates",
+          "href": "/maps-sector/gates/"
         },
         {
-          "label": "Slipstreams",
-          "href": "/maps-sector"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Hyperspace",
+          "url": "https://starsector.wiki.gg/wiki/Hyperspace"
+        }
       ]
     },
     {
       "category": "maps-sector",
       "id": "gates",
       "title": "Gates",
-      "summary": "Gates reshape campaign travel once the right story systems unlock.",
+      "summary": "A gate showing up in Intel means you found it. To travel through it, you need the campaign device and a scanned gate at both ends.",
       "stats": [
-        "Gate network",
-        "Story progress",
-        "Travel time",
-        "Strategic value",
-        "Exploration"
+        "Intel → Gates",
+        "Six mission scans",
+        "Manual gate travel"
       ],
       "tags": [
-        "Gate network",
-        "Story progress",
-        "Travel time",
-        "Strategic value",
-        "Exploration",
-        "maps-sector",
-        "Gates"
+        "Intel → Gates",
+        "Six mission scans",
+        "Manual gate travel",
+        "Before the Academy mission",
+        "Which scans count?",
+        "Plan the trip after the unlock"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Gates reshape campaign travel once the right story systems unlock.</p>"
+          "h": "Before the Academy mission",
+          "body": "<p>Entering a system with a gate adds it to Intel under Gates. Save those locations for later. On the fringe, look around the ring for derelicts and a possible debris field. Finding a gate early makes a useful salvage stop even while the ring is silent.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Gate network",
-            "Story progress",
-            "Travel time",
-            "Strategic value",
-            "Exploration"
-          ]
+          "h": "Which scans count?",
+          "body": "<p>Story spoilers follow. Once At The Gates has started, visit and scan six gates for the mission. Galatia has already been scanned at that stage and adds nothing to the count. Corvus, Askonia, Aztlan, Canaan, Magec and Thule are six possible Core systems. Check local conditions before treating any scan as a quick stop. Interference can interrupt the job.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Plan the trip after the unlock",
+          "body": "<p>With the Janus Device, use a scanned origin and select a scanned destination. Check the gate icon in Intel if one is missing. Fly to the ring yourself. Ordinary course plotting will not automatically route through the network.</p><p>The jump is instantaneous and costs half the fuel of the same straight-line trip through hyperspace. A 120-fuel crossing becomes 60 through the gates. Compare the time to reach the ring and then your destination, especially when both are far from the gates.</p>"
         }
       ],
       "related": [
         {
-          "label": "Gate network",
-          "href": "/maps-sector"
+          "label": "Core Worlds",
+          "href": "/maps-sector/core-worlds/"
         },
         {
-          "label": "Story progress",
-          "href": "/maps-sector"
-        },
-        {
-          "label": "Travel time",
-          "href": "/maps-sector"
+          "label": "Hyperspace",
+          "href": "/maps-sector/hyperspace/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded campaign, gate mechanics documented for 0.98a. Includes Galatia Academy plot spoilers.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Gates",
+          "url": "https://starsector.wiki.gg/wiki/Gates"
+        },
+        {
+          "label": "Starsector Wiki — At The Gates",
+          "url": "https://starsector.wiki.gg/wiki/At_The_Gates"
+        }
       ]
     },
     {
       "category": "maps-sector",
       "id": "resource-worlds",
       "title": "Resource Worlds",
-      "summary": "Resource worlds decide whether colonies grow into empires or expensive flags.",
+      "summary": "Use a free preliminary survey to screen for cost. Pay for the full survey when you need to know what a planet can produce. A low hazard rating alone cannot tell you whether there is farmland or ore.",
       "stats": [
-        "Ore",
-        "Rare ore",
-        "Volatiles",
-        "Farmland",
-        "Organics"
+        "Preliminary survey shows hazard",
+        "Full survey reveals deposits",
+        "One mine works multiple resources"
       ],
       "tags": [
-        "Ore",
-        "Rare ore",
-        "Volatiles",
-        "Farmland",
-        "Organics",
-        "maps-sector",
-        "Resource Worlds"
+        "Preliminary survey shows hazard",
+        "Full survey reveals deposits",
+        "One mine works multiple resources",
+        "Screen a system before spending supplies",
+        "Choose a world for a specific industry",
+        "Put upkeep beside the deposit list"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Resource worlds decide whether colonies grow into empires or expensive flags.</p>"
+          "h": "Screen a system before spending supplies",
+          "body": "<p>Approach an uninhabited planet or moon and select Perform a survey. The preliminary view shows hazard conditions and what the full survey would require. If you are low on supplies, compare several preliminary results first. Missing deposit details at this stage tell you nothing about how rich the ground is.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Ore",
-            "Rare ore",
-            "Volatiles",
-            "Farmland",
-            "Organics"
-          ]
+          "h": "Choose a world for a specific industry",
+          "body": "<p>For a food colony, check for farmland. On water worlds look at aquaculture instead and plan for its additional machinery demand. For mining, compare ore, transplutonic ore, volatiles and organics. A single mining industry can work all deposits present on that planet. A world with three listed resources may solve several supply problems at once.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Put upkeep beside the deposit list",
+          "body": "<p>Suppose the same structures have a combined base upkeep of 12,000 credits. At 125% hazard that becomes 15,000. At 200% it becomes 24,000. The more hazardous world needs to justify 9,000 extra credits in upkeep for each billing period.</p><p>Before choosing the richer site, check accessibility. If you cannot export enough of the extra production, a lower-cost world may be the better first investment.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ore",
-          "href": "/maps-sector"
+          "label": "Colony Guide",
+          "href": "/guides/colony-guide/"
         },
         {
-          "label": "Rare ore",
-          "href": "/maps-sector"
+          "label": "Cryosleepers",
+          "href": "/maps-sector/cryosleepers/"
         },
         {
-          "label": "Volatiles",
-          "href": "/maps-sector"
+          "label": "Exploration Fleets",
+          "href": "/fleet-building/exploration-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded campaign. Survey and colony rules follow the 0.98.5a references. Industry details use 0.98a documentation.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Surveying",
+          "url": "https://starsector.wiki.gg/wiki/Surveying"
+        },
+        {
+          "label": "Starsector Wiki — Mining",
+          "url": "https://starsector.wiki.gg/wiki/Mining"
+        },
+        {
+          "label": "Starsector Wiki — Farming",
+          "url": "https://starsector.wiki.gg/wiki/Farming"
+        },
+        {
+          "label": "Starsector Wiki — Colony",
+          "url": "https://starsector.wiki.gg/wiki/Colony"
+        }
       ]
     },
     {
       "category": "maps-sector",
       "id": "cryosleepers",
       "title": "Cryosleepers",
-      "summary": "Cryosleepers can transform nearby colony growth and strategic value.",
+      "summary": "Mark the cryosleeper’s system before choosing a colony. You can build toward the ship, but you cannot tow it toward a settlement you already own.",
       "stats": [
-        "Population growth",
-        "System planning",
-        "Exploration",
-        "Colony value",
-        "Defense"
+        "Guardian encounter",
+        "Explore the vessel after combat",
+        "Check the 10 light-year radius"
       ],
       "tags": [
-        "Population growth",
-        "System planning",
-        "Exploration",
-        "Colony value",
-        "Defense",
-        "maps-sector",
-        "Cryosleepers"
+        "Guardian encounter",
+        "Explore the vessel after combat",
+        "Check the 10 light-year radius",
+        "Save a return point",
+        "Finish both steps",
+        "Price the growth opportunity"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Cryosleepers can transform nearby colony growth and strategic value.</p>"
+          "h": "Save a return point",
+          "body": "<p>Interact with the Domain-era cryosleeper and look for its entry under Fleet Log in Intel. The vessel stays in place. If your surveying fleet is unprepared for a Guardian capital ship, record the location and come back with a combat fleet.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Population growth",
-            "System planning",
-            "Exploration",
-            "Colony value",
-            "Defense"
-          ]
+          "h": "Finish both steps",
+          "body": "<p>Defeating the Guardian is only the first step. Return to the derelict and explore it. Then check colonies within 10 light-years of its system for the Cryorevival Facility. If the building is missing, check both the distance and whether you actually visited the ship after the battle.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Price the growth opportunity",
+          "body": "<p>The facility increases population growth and costs 300,000 credits to build over 60 days. If two colonies qualify, each needs its own construction budget. Building both would commit 600,000 credits before upkeep. I would start with the colony that needs growth most and fund its basic services first.</p><p>For a new settlement, compare hazard and access before choosing the closest world. The growth opportunity does not remove the cost of running the colony.</p>"
         }
       ],
       "related": [
         {
-          "label": "Population growth",
-          "href": "/maps-sector"
+          "label": "Colony Guide",
+          "href": "/guides/colony-guide/"
         },
         {
-          "label": "System planning",
-          "href": "/maps-sector"
-        },
-        {
-          "label": "Exploration",
-          "href": "/maps-sector"
+          "label": "Resource Worlds",
+          "href": "/maps-sector/resource-worlds/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded 0.98a cryosleeper references. Encounter spoilers. Growth estimates are omitted because the references differ on distance scaling.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Cryosleeper",
+          "url": "https://starsector.wiki.gg/wiki/Cryosleeper"
+        },
+        {
+          "label": "Starsector Wiki — Cryorevival Facility",
+          "url": "https://starsector.wiki.gg/wiki/Cryorevival_Facility"
+        },
+        {
+          "label": "Starsector Wiki — Colony",
+          "url": "https://starsector.wiki.gg/wiki/Colony"
+        }
       ]
     },
     {
