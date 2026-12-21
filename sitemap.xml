@@ -39,9 +39,9 @@
   <url><loc>https://starsector.gamewikihub.com/weapons/pd-weapons/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/weapons/beam-weapons/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/weapons/best-weapons/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://starsector.gamewikihub.com/fighters/fighter-wings/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://starsector.gamewikihub.com/fighters/bomber-wings/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://starsector.gamewikihub.com/fighters/carrier-doctrine/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://starsector.gamewikihub.com/fighters/fighter-wings/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://starsector.gamewikihub.com/fighters/bomber-wings/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://starsector.gamewikihub.com/fighters/carrier-doctrine/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/hullmods/best-hullmods/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/hullmods/logistics-hullmods/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/hullmods/s-mod-planning/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -65,10 +65,10 @@
   <url><loc>https://starsector.gamewikihub.com/colonies/ai-cores/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/colonies/colony-threats/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/exploration/domain-era-ruins/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://starsector.gamewikihub.com/exploration/research-stations/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://starsector.gamewikihub.com/exploration/research-stations/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/exploration/warning-beacons/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/exploration/hyperspace-storms/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://starsector.gamewikihub.com/exploration/salvaging/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://starsector.gamewikihub.com/exploration/salvaging/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/fleet-building/early-game-fleets/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/fleet-building/mid-game-fleets/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/fleet-building/endgame-fleets/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -76,7 +76,7 @@
   <url><loc>https://starsector.gamewikihub.com/fleet-building/carrier-fleets/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/fleet-building/phase-fleets/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/combat/flux-management/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://starsector.gamewikihub.com/combat/shield-mechanics/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://starsector.gamewikihub.com/combat/shield-mechanics/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/combat/armor-mechanics/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/combat/missile-saturation/</loc><lastmod>2026-05-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://starsector.gamewikihub.com/combat/fighter-control/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>

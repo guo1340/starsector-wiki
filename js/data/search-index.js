@@ -297,45 +297,42 @@
       "title": "Fighter Wings",
       "slug": "/fighters/fighter-wings/",
       "category": "fighters",
-      "summary": "Fighters create continuous pressure, distraction and PD tax.",
+      "summary": "A wing takes one bay. Pick its job by watching what reaches your ships and what stops your strike on the way out.",
       "tags": [
-        "Interceptors",
-        "Fighters",
-        "Bombers",
-        "Replacement rate",
-        "Carrier skills",
-        "fighters",
-        "Fighter Wings"
+        "One chip per free bay",
+        "Broadsword costs 8 OP",
+        "Three fighters per Broadsword wing",
+        "Check which bays you can change",
+        "Watch the first contact",
+        "Spend the second bay on the bottleneck"
       ]
     },
     {
       "title": "Bomber Wings",
       "slug": "/fighters/bomber-wings/",
       "category": "fighters",
-      "summary": "Bombers turn carrier decks into strike threats when timed with pressure.",
+      "summary": "Watch one attack from launch to impact. A bomber that dies before release needs different help from one whose torpedo hits a raised shield.",
       "tags": [
-        "Daggers",
-        "Tridents",
-        "Longbows",
-        "Torpedoes",
-        "Strike timing",
-        "fighters",
-        "Bomber Wings"
+        "Dagger carries Atropos",
+        "Longbow carries Sabot",
+        "Both have 4,000 engagement range",
+        "If the torpedoes hit shields",
+        "If the bombers never launch their weapons",
+        "Price two possible refits"
       ]
     },
     {
       "title": "Carrier Doctrine",
       "slug": "/fighters/carrier-doctrine/",
       "category": "fighters",
-      "summary": "Carrier fleets win by controlling tempo and forcing enemies to defend in every direction.",
+      "summary": "Choose a carrier for where it should fight, then use the replacement rate to decide whether another attack will arrive in strength.",
       "tags": [
-        "Deck count",
-        "Escort screen",
-        "Fighter mix",
-        "Missile support",
-        "Recovery",
-        "fighters",
-        "Carrier Doctrine"
+        "Heron keeps distance under AI",
+        "Mora fights with its guns",
+        "Regroup recalls the wings",
+        "Decide where the hull belongs",
+        "Direct your own launch",
+        "Read the return trip"
       ]
     },
     {
@@ -694,15 +691,14 @@
       "title": "Research Stations",
       "slug": "/exploration/research-stations/",
       "category": "exploration",
-      "summary": "Research stations are high-value exploration targets worth detours.",
+      "summary": "Search the giant planets as well as the central star. After looting a station, check the debris field before setting course home.",
       "tags": [
-        "Blueprints",
-        "Rare loot",
-        "Danger",
-        "Scanning",
-        "Salvage",
-        "exploration",
-        "Research Stations"
+        "Black holes and neutron stars",
+        "100 crew and 30 heavy machinery",
+        "Second salvage opportunity",
+        "Search from the center outward",
+        "Check the return trip before committing",
+        "Look twice for blueprints"
       ]
     },
     {
@@ -739,15 +735,14 @@
       "title": "Salvaging",
       "slug": "/exploration/salvaging/",
       "category": "exploration",
-      "summary": "Salvaging is most profitable when the fleet is built to recover value efficiently.",
+      "summary": "Match your crew and heavy machinery to the largest target on the route. A fleet equipped for a fresh battle site can still be short at a derelict mothership.",
       "tags": [
-        "Salvage rigs",
-        "Skills",
-        "Derelicts",
-        "Cargo",
-        "Supply cost",
-        "exploration",
-        "Salvaging"
+        "Fresh debris needs 30 crew and 10 machinery for full effect",
+        "Survey ship needs 170 and 60",
+        "Mothership needs 300 and 100",
+        "Read the target before using Scavenge",
+        "Calculate the shortfall on the next leg",
+        "Separate routine returns from rare finds"
       ]
     },
     {
@@ -858,15 +853,14 @@
       "title": "Shield Mechanics",
       "slug": "/combat/shield-mechanics/",
       "category": "combat",
-      "summary": "Shield arcs, efficiency and upkeep decide how long a ship can stay in the line.",
+      "summary": "If armor is taking hits, check the angle first. If the shield catches every shot but the ship overloads, compare the damage type and flux cost.",
       "tags": [
-        "Shield arc",
-        "Efficiency",
-        "Upkeep",
-        "Hard flux",
-        "Flickering",
-        "combat",
-        "Shield Mechanics"
+        "Front follows the bow",
+        "Omni follows aim",
+        "Lower flux per damage is better",
+        "Trace the angle of the hit",
+        "Estimate what one shot costs",
+        "Make a gap to recover"
       ]
     },
     {

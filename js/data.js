@@ -1622,222 +1622,193 @@ window.WikiData = {
       "category": "fighters",
       "id": "fighter-wings",
       "title": "Fighter Wings",
-      "summary": "Fighters create continuous pressure, distraction and PD tax.",
+      "summary": "A wing takes one bay. Pick its job by watching what reaches your ships and what stops your strike on the way out.",
       "stats": [
-        "Interceptors",
-        "Fighters",
-        "Bombers",
-        "Replacement rate",
-        "Carrier skills"
+        "One chip per free bay",
+        "Broadsword costs 8 OP",
+        "Three fighters per Broadsword wing"
       ],
       "tags": [
-        "Interceptors",
-        "Fighters",
-        "Bombers",
-        "Replacement rate",
-        "Carrier skills",
-        "fighters",
-        "Fighter Wings"
+        "One chip per free bay",
+        "Broadsword costs 8 OP",
+        "Three fighters per Broadsword wing",
+        "Check which bays you can change",
+        "Watch the first contact",
+        "Spend the second bay on the bottleneck"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Fighters create continuous pressure, distraction and PD tax.</p>"
+          "h": "Check which bays you can change",
+          "body": "<p>On the refit screen, look for a free fighter bay and spare ordnance points (OP). A limited production chip (LPC) specifies the whole wing. Bays have no size classes, but some ships have permanent wings. A Shepherd's installed drones cannot be traded for bombers.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Interceptors",
-            "Fighters",
-            "Bombers",
-            "Replacement rate",
-            "Carrier skills"
-          ]
+          "h": "Watch the first contact",
+          "body": "<p>If missiles and hostile fighters keep reaching your hull, look at interceptors. Their speed and point defense suit that task, though chasing a target into its guns can cost you the wing. A support wing with zero engagement range stays with its own carrier. It cannot fly ahead to protect a strike.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Spend the second bay on the bottleneck",
+          "body": "<p>Suppose your bombers cross open space safely and then vanish in defensive fire. Try a Broadsword escort. It flies ahead, uses flares to distract point defense and brings two light machine guns per fighter to pressure shields.</p><p>One full Broadsword wing gives three fighters for 8 OP. Two would give six for 16 OP. On a ship with only two free bays that leaves no space for the bombers you wanted to protect. Test one escort alongside the original strike wing and count how many bombers reach release range.</p>"
         }
       ],
       "related": [
         {
-          "label": "Interceptors",
-          "href": "/fighters"
+          "label": "Bomber Wings",
+          "href": "/fighters/bomber-wings/"
         },
         {
-          "label": "Fighters",
-          "href": "/fighters"
+          "label": "Carrier Doctrine",
+          "href": "/fighters/carrier-doctrine/"
         },
         {
-          "label": "Bombers",
-          "href": "/fighters"
+          "label": "Shield Mechanics",
+          "href": "/combat/shield-mechanics/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Fighter",
+          "url": "https://starsector.wiki.gg/wiki/Fighter"
+        },
+        {
+          "label": "Starsector Wiki — Broadsword",
+          "url": "https://starsector.wiki.gg/wiki/Broadsword"
+        }
       ]
     },
     {
       "category": "fighters",
       "id": "bomber-wings",
       "title": "Bomber Wings",
-      "summary": "Bombers turn carrier decks into strike threats when timed with pressure.",
+      "summary": "Watch one attack from launch to impact. A bomber that dies before release needs different help from one whose torpedo hits a raised shield.",
       "stats": [
-        "Daggers",
-        "Tridents",
-        "Longbows",
-        "Torpedoes",
-        "Strike timing"
+        "Dagger carries Atropos",
+        "Longbow carries Sabot",
+        "Both have 4,000 engagement range"
       ],
       "tags": [
-        "Daggers",
-        "Tridents",
-        "Longbows",
-        "Torpedoes",
-        "Strike timing",
-        "fighters",
-        "Bomber Wings"
+        "Dagger carries Atropos",
+        "Longbow carries Sabot",
+        "Both have 4,000 engagement range",
+        "If the torpedoes hit shields",
+        "If the bombers never launch their weapons",
+        "Price two possible refits"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Bombers turn carrier decks into strike threats when timed with pressure.</p>"
+          "h": "If the torpedoes hit shields",
+          "body": "<p>A Dagger wing carries Atropos torpedoes. When a target keeps its shield up through impact, pair the Daggers with Longbows. Their kinetic Sabots put pressure on shields. The two designs share a flight speed, but the target can still turn, vent or break away. Watch which payload arrives first.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Daggers",
-            "Tridents",
-            "Longbows",
-            "Torpedoes",
-            "Strike timing"
-          ]
+          "h": "If the bombers never launch their weapons",
+          "body": "<p>Try a Broadsword wing in the other bay. Its flares draw defensive fire and its guns put pressure on shields. Watch for the escort ahead of the bombers as they enter point-defense range. If both wings arrive intact and shields still stop the strike, reconsider the Longbow.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Price two possible refits",
+          "body": "<p>With two free bays, 18 OP buys a wing of three Daggers. Add two Longbows for 12 more OP, bringing the strike to five bombers for 30 OP. The escort alternative costs 26 OP for three Daggers and three Broadswords.</p><p>The second group has more craft but fewer bombers. Compare hits on the target over two attack runs, allowing time for the bombers to return and rearm.</p>"
         }
       ],
       "related": [
         {
-          "label": "Daggers",
-          "href": "/fighters"
+          "label": "Fighter Wings",
+          "href": "/fighters/fighter-wings/"
         },
         {
-          "label": "Tridents",
-          "href": "/fighters"
+          "label": "Carrier Doctrine",
+          "href": "/fighters/carrier-doctrine/"
         },
         {
-          "label": "Longbows",
-          "href": "/fighters"
+          "label": "Shield Mechanics",
+          "href": "/combat/shield-mechanics/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Fighter",
+          "url": "https://starsector.wiki.gg/wiki/Fighter"
+        },
+        {
+          "label": "Starsector Wiki — Dagger",
+          "url": "https://starsector.wiki.gg/wiki/Dagger"
+        },
+        {
+          "label": "Starsector Wiki — Longbow",
+          "url": "https://starsector.wiki.gg/wiki/Longbow"
+        },
+        {
+          "label": "Starsector Wiki — Broadsword",
+          "url": "https://starsector.wiki.gg/wiki/Broadsword"
+        }
       ]
     },
     {
       "category": "fighters",
       "id": "carrier-doctrine",
       "title": "Carrier Doctrine",
-      "summary": "Carrier fleets win by controlling tempo and forcing enemies to defend in every direction.",
+      "summary": "Choose a carrier for where it should fight, then use the replacement rate to decide whether another attack will arrive in strength.",
       "stats": [
-        "Deck count",
-        "Escort screen",
-        "Fighter mix",
-        "Missile support",
-        "Recovery"
+        "Heron keeps distance under AI",
+        "Mora fights with its guns",
+        "Regroup recalls the wings"
       ],
       "tags": [
-        "Deck count",
-        "Escort screen",
-        "Fighter mix",
-        "Missile support",
-        "Recovery",
-        "fighters",
-        "Carrier Doctrine"
+        "Heron keeps distance under AI",
+        "Mora fights with its guns",
+        "Regroup recalls the wings",
+        "Decide where the hull belongs",
+        "Direct your own launch",
+        "Read the return trip"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Carrier fleets win by controlling tempo and forcing enemies to defend in every direction.</p>"
+          "h": "Decide where the hull belongs",
+          "body": "<p>Under AI control a dedicated carrier such as the Heron tries to stay outside enemy weapon range. A battle carrier such as the Mora joins the fighting with its own weapons. Putting a Converted Hangar on a gunship gives it battle-carrier behavior. Plan a safe firing position for that hull even if you only wanted the extra wing.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Deck count",
-            "Escort screen",
-            "Fighter mix",
-            "Missile support",
-            "Recovery"
-          ]
+          "h": "Direct your own launch",
+          "body": "<p>On your piloted carrier, select the enemy before switching to Engage. Without a target, fighters can seek the nearest hostile ship. Toggle back to Regroup to recall them. The default key is Z. Use it if a retreating frigate is pulling the wing away from the ship you need to stop.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Read the return trip",
+          "body": "<p>A depleted wing slows the replacement cycle. A bomber returning empty also counts against recovery, so a falling rate can follow a successful strike. Regroup slows the drain while the wing comes back.</p><p>For a Broadsword with a base replacement time of 10 seconds, a steady 50% rate implies about 20 seconds for a replacement. That excludes flight time. If the next strike leaves without its escorts, regroup and wait for the formation to fill before committing again.</p>"
         }
       ],
       "related": [
         {
-          "label": "Deck count",
-          "href": "/fighters"
+          "label": "Fighter Wings",
+          "href": "/fighters/fighter-wings/"
         },
         {
-          "label": "Escort screen",
-          "href": "/fighters"
-        },
-        {
-          "label": "Fighter mix",
-          "href": "/fighters"
+          "label": "Bomber Wings",
+          "href": "/fighters/bomber-wings/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Fighter",
+          "url": "https://starsector.wiki.gg/wiki/Fighter"
+        },
+        {
+          "label": "Starsector Wiki — Broadsword",
+          "url": "https://starsector.wiki.gg/wiki/Broadsword"
+        }
       ]
     },
     {
@@ -3659,74 +3630,55 @@ window.WikiData = {
       "category": "exploration",
       "id": "research-stations",
       "title": "Research Stations",
-      "summary": "Research stations are high-value exploration targets worth detours.",
+      "summary": "Search the giant planets as well as the central star. After looting a station, check the debris field before setting course home.",
       "stats": [
-        "Blueprints",
-        "Rare loot",
-        "Danger",
-        "Scanning",
-        "Salvage"
+        "Black holes and neutron stars",
+        "100 crew and 30 heavy machinery",
+        "Second salvage opportunity"
       ],
       "tags": [
-        "Blueprints",
-        "Rare loot",
-        "Danger",
-        "Scanning",
-        "Salvage",
-        "exploration",
-        "Research Stations"
+        "Black holes and neutron stars",
+        "100 crew and 30 heavy machinery",
+        "Second salvage opportunity",
+        "Search from the center outward",
+        "Check the return trip before committing",
+        "Look twice for blueprints"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Research stations are high-value exploration targets worth detours.</p>"
+          "h": "Search from the center outward",
+          "body": "<p>Research stations often orbit black holes or neutron stars. Check those orbits first, then sweep the system's gas and ice giants. Stations can also turn up in asteroid belts or open space, including in other kinds of systems. An empty central orbit is a reason to widen your search if supplies allow.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Blueprints",
-            "Rare loot",
-            "Danger",
-            "Scanning",
-            "Salvage"
-          ]
+          "h": "Check the return trip before committing",
+          "body": "<p>The salvage reference lists 100 crew and 30 units of heavy machinery for effective station recovery. With 110 crew and 24 machinery you are six machinery short. Treat that as a warning about recovery efficiency. Check the surroundings for patrols before bringing a vulnerable fleet close.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Look twice for blueprints",
+          "body": "<p>Check the station haul for blueprints, hullmod specifications and AI cores. Colony items are also possible but rare. Set aside the fuel and supplies you need for the way back.</p><p>Exploring the station leaves an unstable debris field with a similar loot pool. Scavenge that field if the area is safe. Even if the first haul was mostly commodities, the field is another opportunity to find rare equipment.</p>"
         }
       ],
       "related": [
         {
-          "label": "Blueprints",
-          "href": "/exploration"
-        },
-        {
-          "label": "Rare loot",
-          "href": "/exploration"
-        },
-        {
-          "label": "Danger",
-          "href": "/exploration"
+          "label": "Salvaging",
+          "href": "/exploration/salvaging/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Research Station",
+          "url": "https://starsector.wiki.gg/wiki/Research_Station"
+        },
+        {
+          "label": "Starsector Wiki — Salvaging",
+          "url": "https://starsector.wiki.gg/wiki/Salvaging"
+        }
       ]
     },
     {
@@ -3881,74 +3833,55 @@ window.WikiData = {
       "category": "exploration",
       "id": "salvaging",
       "title": "Salvaging",
-      "summary": "Salvaging is most profitable when the fleet is built to recover value efficiently.",
+      "summary": "Match your crew and heavy machinery to the largest target on the route. A fleet equipped for a fresh battle site can still be short at a derelict mothership.",
       "stats": [
-        "Salvage rigs",
-        "Skills",
-        "Derelicts",
-        "Cargo",
-        "Supply cost"
+        "Fresh debris needs 30 crew and 10 machinery for full effect",
+        "Survey ship needs 170 and 60",
+        "Mothership needs 300 and 100"
       ],
       "tags": [
-        "Salvage rigs",
-        "Skills",
-        "Derelicts",
-        "Cargo",
-        "Supply cost",
-        "exploration",
-        "Salvaging"
+        "Fresh debris needs 30 crew and 10 machinery for full effect",
+        "Survey ship needs 170 and 60",
+        "Mothership needs 300 and 100",
+        "Read the target before using Scavenge",
+        "Calculate the shortfall on the next leg",
+        "Separate routine returns from rare finds"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Salvaging is most profitable when the fleet is built to recover value efficiently.</p>"
+          "h": "Read the target before using Scavenge",
+          "body": "<p>A derelict ship and fresh debris from combat each list 30 crew and 10 heavy machinery for effective recovery. A stable field generated with the sector can call for as many as 150 crew and 50 machinery. Check which kind you have before judging the result.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Salvage rigs",
-            "Skills",
-            "Derelicts",
-            "Cargo",
-            "Supply cost"
-          ]
+          "h": "Calculate the shortfall on the next leg",
+          "body": "<p>Imagine a fleet with 180 crew and 65 heavy machinery. It clears the listed 170 and 60 for a Domain-era survey ship. A derelict mothership needs 300 and 100 for full effect. That leaves you short by 120 crew and 35 machinery there. Compare each stop against your current roster and cargo.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Separate routine returns from rare finds",
+          "body": "<p>Higher salvaging effectiveness improves common returns such as supplies and weapons. It does not raise the rare loot drop rate. If you want blueprints, check the debris left after a research station or survey ship. That new field can draw from a similar pool.</p><p>After a large fight in system space, look for fresh debris. A battle in hyperspace cannot generate that field, so do not spend time circling for one there.</p>"
         }
       ],
       "related": [
         {
-          "label": "Salvage rigs",
-          "href": "/exploration"
-        },
-        {
-          "label": "Skills",
-          "href": "/exploration"
-        },
-        {
-          "label": "Derelicts",
-          "href": "/exploration"
+          "label": "Research Stations",
+          "href": "/exploration/research-stations/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Salvaging",
+          "url": "https://starsector.wiki.gg/wiki/Salvaging"
+        },
+        {
+          "label": "Starsector Wiki — Research Station",
+          "url": "https://starsector.wiki.gg/wiki/Research_Station"
+        }
       ]
     },
     {
@@ -4464,74 +4397,59 @@ window.WikiData = {
       "category": "combat",
       "id": "shield-mechanics",
       "title": "Shield Mechanics",
-      "summary": "Shield arcs, efficiency and upkeep decide how long a ship can stay in the line.",
+      "summary": "If armor is taking hits, check the angle first. If the shield catches every shot but the ship overloads, compare the damage type and flux cost.",
       "stats": [
-        "Shield arc",
-        "Efficiency",
-        "Upkeep",
-        "Hard flux",
-        "Flickering"
+        "Front follows the bow",
+        "Omni follows aim",
+        "Lower flux per damage is better"
       ],
       "tags": [
-        "Shield arc",
-        "Efficiency",
-        "Upkeep",
-        "Hard flux",
-        "Flickering",
-        "combat",
-        "Shield Mechanics"
+        "Front follows the bow",
+        "Omni follows aim",
+        "Lower flux per damage is better",
+        "Trace the angle of the hit",
+        "Estimate what one shot costs",
+        "Make a gap to recover"
       ],
       "sections": [
         {
-          "h": "Command Summary",
-          "body": "<p>Shield arcs, efficiency and upkeep decide how long a ship can stay in the line.</p>"
+          "h": "Trace the angle of the hit",
+          "body": "<p>Right-click to raise shields. A front shield faces the bow. An omni shield deploys toward the cursor and takes time to rotate when you change aim. Both expand from a narrow arc. Raise the shield before the shot arrives.</p><p>Against two attackers, picture lines from your ship's center to each one. A fighter behind a partial arc can still hit armor. Turning the bow may cover that flank while uncovering another. A full 360° arc removes this gap once deployed.</p>"
         },
         {
-          "h": "Tactical Readout",
-          "list": [
-            "Shield arc",
-            "Efficiency",
-            "Upkeep",
-            "Hard flux",
-            "Flickering"
-          ]
+          "h": "Estimate what one shot costs",
+          "body": "<p>Take a hypothetical 200 base damage hit and a shield rated at 0.8 flux per damage. A kinetic hit doubles against shields, producing 320 flux. A high explosive hit halves to 100 shield damage and produces 80 flux. Fragmentation at a quarter gives 40 flux. These figures exclude upkeep, skills and other modifiers.</p>"
         },
         {
-          "h": "Operational Use",
-          "body": "<p>Use this entry as a campaign decision aid. Starsector rewards matching ship roles, officer behavior, logistics and risk level before the battle starts.</p>"
-        },
-        {
-          "h": "Common Failure Modes",
-          "list": [
-            "Overcommitting before flux advantage exists",
-            "Ignoring logistics costs",
-            "Taking fights without a retreat route",
-            "Building around a single trick the AI can disrupt",
-            "Letting reputation or colony threats drift unattended"
-          ]
-        },
-        {
-          "h": "Veteran Notes",
-          "body": "<p>Compare the cost of a plan against the recovery cost if it fails. A good captain wins battles; a great one chooses which battles become profitable.</p>"
+          "h": "Make a gap to recover",
+          "body": "<p>Upkeep adds soft flux. Most projectile impacts add hard flux, which normally stays while the shield is raised. Beams generally give soft flux instead. Flux Shunt and elite Field Modulation can allow some hard flux to dissipate through a raised shield.</p><p>If you can break contact, lower shields to recover. Active venting is faster but leaves you moving without weapons or shields until the bar clears. A hit that exceeds capacity can overload you even though the shield catches that hit. Get behind cover before the next volley.</p>"
         }
       ],
       "related": [
         {
-          "label": "Shield arc",
-          "href": "/combat"
+          "label": "Fighter Wings",
+          "href": "/fighters/fighter-wings/"
         },
         {
-          "label": "Efficiency",
-          "href": "/combat"
-        },
-        {
-          "label": "Upkeep",
-          "href": "/combat"
+          "label": "Bomber Wings",
+          "href": "/fighters/bomber-wings/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Starsector. Mechanics follow the 0.98a wiki tables. Check later builds and modded values in game.",
+      "references": [
+        {
+          "label": "Starsector Wiki — Shield",
+          "url": "https://starsector.wiki.gg/wiki/Shield"
+        },
+        {
+          "label": "Starsector Wiki — Flux",
+          "url": "https://starsector.wiki.gg/wiki/Flux"
+        }
       ]
     },
     {
