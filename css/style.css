@@ -569,7 +569,9 @@ code { background: #03080d; border: 1px solid var(--line); color: var(--orange2)
   .sector-index.open { display: block; }
   .sector-hero { min-height: 560px; }
   .hero-copy { padding: 38px 22px; }
-  .split-panels, .article-grid, .intel-header, .archive-head { grid-template-columns: 1fr; }
+  .split-panels, .article-grid, .intel-header, .archive-head { grid-template-columns: minmax(0, 1fr); }
+  .intel-header, .archive-head { overflow-wrap: anywhere; }
+  .intel-header h1, .archive-head h1 { font-size: clamp(24px, 8.25vw, 34px); }
   .radar { opacity: .28; right: -20%; width: 330px; }
   .toc-panel { position: static; }
   .ad-half-page { display: none; }
