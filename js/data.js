@@ -228,6 +228,44 @@ window.WikiData = {
       "title": "Factions",
       "icon": "faction",
       "accent": "orange",
+      "directory": {
+        "title": "Factions and reputation",
+        "summary": "Compare two offers for the same AI cores. See when handing them in together changes your reputation, then find the guide for a colony warning.",
+        "tip": "Try comparing the offer for one Gamma core with the offer for two before you commit. Watch the reputation gain as well as the credit total.",
+        "question": "Should you turn in both Gamma cores together?",
+        "paragraphs": [
+          "If you want reputation with Tri-Tachyon or the Persean League, take both Gamma cores to the same faction administrator in one visit. Choose both in a single hand-in. The game drops any fractional reputation from each transaction.",
+          "A Gamma core starts at 10,000 credits and one reputation point. Tri-Tachyon pays three times the credits and gives half the base reputation. Hand in one and you get 30,000 credits, but the half point drops to zero. Two separate hand-ins still give zero. Together the two earn 60,000 credits and one point.",
+          "The Persean League pays 150% of both base rewards. Two separate hand-ins would give 15,000 credits and one point apiece. Together you get 30,000 credits and three points because the two halves add up.",
+          "I’d take the Tri-Tachyon offer if I needed the extra 30,000 credits. If I wanted better relations with the League, I’d deliver the pair there. Check the recipient before confirming, especially if you are close to a reputation limit."
+        ],
+        "scope": "Starsector on PC, Normal campaign. Figures use the AI core reward table from December 2026, with room for the full reputation gain. Check the offer in your build before handing over cores.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/AI_core#Giving_to_factions",
+            "label": "AI core hand-ins · base rewards, faction rates and fractional points"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/AI_core#Types",
+            "label": "Core types · Gamma core value"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Colony#Colony_crisis",
+            "label": "Colony crises · faction triggers and responses"
+          }
+        ],
+        "cards": {
+          "hegemony": "What brings an AI inspection fleet to your colonies?",
+          "tri-tachyon": "Trace a mercenary raid back to export competition.",
+          "persean-league": "Which imports can still get through a blockade?",
+          "sindrian-diktat": "Check whether your colony competes in fuel production.",
+          "luddic-church": "Does the threatened colony have a Luddic Majority?",
+          "luddic-path": "Count local interest before installing another core.",
+          "pirates": "How do you find the base behind a raid?",
+          "remnants": "Read the warning beacon before taking the fleet inside."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Hegemony, Tri-Tachyon, Persean League, Sindrian Diktat, Luddics, pirates and Remnants."
     },
     {
@@ -278,6 +316,41 @@ window.WikiData = {
       "title": "Exploration",
       "icon": "scan",
       "accent": "cyan",
+      "directory": {
+        "title": "Exploration and salvage routes",
+        "summary": "Choose whether to survey or salvage first when you have just enough machinery. Plan stops at ruins and research stations and read the warnings on your route.",
+        "tip": "Check your machinery again after a salvage accident. A planet you could survey on arrival may now be out of reach.",
+        "question": "Which stop should come first?",
+        "paragraphs": [
+          "If the survey is your priority and your machinery is close to the minimum, survey first. A full survey spends supplies but leaves your crew and heavy machinery intact. A salvage accident can cost you both.",
+          "Imagine an uninhabited planet beside a wreck. Select the free preliminary survey. Suppose it shows a requirement of 40 heavy machinery and you have 42. You can afford to lose two units before the full survey. Losing three would leave 39 and force you to find one more.",
+          "If you do visit the wreck first, recheck the crew requirement too. Even with all 42 units of machinery, a crew shortage can still rule out the survey. If you survey first, check your remaining supplies before committing to the wreck.",
+          "This is the order I’d use to protect a survey objective. If all you want is the wreck, you can skip the full survey and save those supplies."
+        ],
+        "scope": "Starsector 0.98.5a on PC, Normal campaign. Assume enough crew and supplies on arrival. The displayed requirement and possible loss are examples. They do not predict an accident rate.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Survey",
+            "label": "Survey · free estimate, supplies spent and equipment retained"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Heavy_Machinery",
+            "label": "Heavy machinery · possible losses while scavenging"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Crew",
+            "label": "Crew · salvage accidents"
+          }
+        ],
+        "cards": {
+          "domain-era-ruins": "Which survey reveals whether the planet has ruins?",
+          "research-stations": "Where else should you look after searching around the star?",
+          "warning-beacons": "Read the warning before committing your survey fleet.",
+          "hyperspace-storms": "When would you steer around a storm?",
+          "salvaging": "Compare the crew and heavy machinery needed for each target."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Ruins, derelicts, research stations, warning beacons, probes, storms, salvaging and fuel."
     },
     {
@@ -331,6 +404,36 @@ window.WikiData = {
       "title": "Economy",
       "icon": "credits",
       "accent": "orange",
+      "directory": {
+        "title": "Economy and fleet expenses",
+        "summary": "Can you afford a shipment if payroll comes before the sale? Work out your buying limit, then compare trade, smuggling, bounties and commissions.",
+        "tip": "If the monthly balance already includes your new hires, use that figure directly. Counting the same wages twice makes a safe deal look too expensive.",
+        "question": "How much can you spend on cargo today?",
+        "paragraphs": [
+          "If you expect to sell next month, open the third tab of the Command screen before you buy. Income and expenses settle on the first of the month. You can go into debt even on a profitable trip if you spend the money you need for payroll.",
+          "Suppose you have 24,000 credits left after hiring 40 crew above the fleet minimum and 10 marines. Before you hired them, you expected to pay 3,600 credits at the start of next month after accounting for income. The extra crew cost 5 credits each per month and the marines cost 20 each. Each group adds 200 credits.",
+          "The new bill is 4,000 credits. Keep another 1,000 for fuel and supplies before the sale. That leaves 19,000 for cargo. A shipment costing 19,500 would put you 500 short if the sale slips past payday.",
+          "I’d buy a smaller batch and check the expected proceeds again. If the goods sell before payday, the timing changes. Count the sale money once you actually have it."
+        ],
+        "scope": "Starsector 0.98.5a on PC, Normal campaign. Hypothetical budget with one monthly payment before the sale, a full month of the additional wages and no other transactions.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Credits",
+            "label": "Credits · monthly settlement, debt, reserve crew and marine pay"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Crew",
+            "label": "Crew · minimum staffing and hiring costs"
+          }
+        ],
+        "cards": {
+          "trading-guide": "What remains after tariffs and the cost of getting there?",
+          "smuggling-guide": "Are the savings worth a patrol inspection?",
+          "bounty-guide": "Does the contract name a flagship, a base or a whole system?",
+          "commissions": "Is the monthly payment worth going to war with your sponsor’s enemies?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Trading, smuggling, bounties, commissions, black markets and credit routes."
     },
     {
