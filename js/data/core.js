@@ -170,8 +170,21 @@
   ],
   "infoPages": {
     "about": {
-      "title": "About Starsector Wiki",
-      "body": "<p><strong>Starsector Wiki</strong> is an unofficial GameWikiHub command database for ships, weapons, factions, colonies, combat, exploration, fleet doctrine and mods across the Persean Sector.</p><p>The site is built as a fast static archive with structured pages, tactical summaries, search, SEO metadata and non-invasive ad placements.</p><h3>Editorial approach</h3><p>Articles are written for captains who want practical decisions: what to fly, what to avoid, how to build colonies and how to keep a campaign alive.</p><h3>Unofficial notice</h3><p>This site is not affiliated with, endorsed by, or sponsored by Fractal Softworks.</p>"
+      "title": "About this Starsector guide",
+      "summary": "How GameWikiHub checks its Starsector guides, why a small detour can change the fuel shopping list and how to report a mismatch.",
+      "body": "<p>GameWikiHub publishes this independent fan guide for Starsector players. The guides cover ships, fleet planning, exploration and colonies. Fractal Softworks develops the game.</p><h3>How we check a guide</h3><p>We use AI to help research, draft and check articles. We compare claims with developer notes and community references. Check the version and source links before using a figure with a different game build or mod list.</p><h3>Why does a short detour add a whole unit of fuel?</h3><p>Try the <a href=\"/beginner-guides/supply-fuel-basics/#fleet-planner\">round-trip calculator</a> and select <strong>Reset example</strong>. Change fuel on hand to 150. Leave all other fields as they are. Read just the fuel column for this check.</p><p>The example uses 12 light-years out and 14 back. At 4.5 fuel per light-year, the trip takes 117 fuel. Add 8 for extra costs and 25 for the reserve. Your 150 covers that exact amount.</p><p>Change only the return distance to 14.1. The trip now takes 117.45 fuel. The planner rounds that up to 118 before adding the extras and reserve. You need 151, so the shopping list calls for one more unit. These are sample inputs and the rounding is a planning choice.</p><h3>Report a mismatch</h3><p>Use the email address on our <a href=\"/contact/\">contact page</a>. Include the guide link, your game version and any relevant mods. For a calculator issue, send the inputs, the result you saw and what you expected.</p>",
+      "scope": "Editorial process and a fuel estimate with hypothetical inputs",
+      "lastUpdated": "2026-12-30",
+      "references": [
+        {
+          "label": "GameWikiHub editorial policy and review process",
+          "url": "https://gamewikihub.com/about"
+        },
+        {
+          "label": "Fractal Softworks on IndieDB — game developer and publisher",
+          "url": "https://www.indiedb.com/company/fractal-softworks"
+        }
+      ]
     },
     "privacy-policy": {
       "title": "Privacy Policy",
