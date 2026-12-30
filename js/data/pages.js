@@ -3327,7 +3327,7 @@
       "sections": [
         {
           "h": "Shipping Disruption or Pirate Activity?",
-          "body": "<p>If you see Shipping Disruption, check for a temporary loss of accessibility and shortages after a convoy was destroyed. Look at the colony resource stockpile. If it contains the missing goods, the “Use stockpiles during shortages” option can help cover the gap. It starts switched off.</p><p>Pirate Activity is another clue. A nearby base can lower both stability and accessibility. Check Intel for the base. If its location is unknown, visit the dockside bar on an affected colony. A grizzled spacer may tell you where it is for free.</p>"
+          "body": "<p>If you see Shipping Disruption, check for a temporary loss of accessibility and shortages after a convoy was destroyed. Look at the colony resource stockpile. If it contains the missing goods, the “Use stockpiles during shortages” option can help cover the gap. It starts switched off.</p><p><a href=\"/factions/pirates/\">Pirate Activity</a> is another clue. A nearby base can lower both stability and accessibility. Check Intel for the base. If its location is unknown, visit the dockside bar on an affected colony. A grizzled spacer may tell you where it is for free.</p>"
         },
         {
           "h": "Find out whether a Pather cell is active",
@@ -3335,7 +3335,7 @@
         },
         {
           "h": "Read the faction warning before sending your fleet",
-          "body": "<p>Watch for the faction selected at 500 crisis points. The next major milestone is 600. At 540 points you are 60 points from that mark. This is a progress gap, so use the event details for timing.</p><ul><li><strong>Hegemony.</strong> Check AI use and look for inspection fleets.</li><li><strong>Persean League.</strong> Check for a system blockade as your colonies grow.</li><li><strong>Tri-Tachyon.</strong> Check for mercenary raids and attacks on trade linked to competition in commodity markets.</li></ul><p>Local patrols may ignore crisis fleets from non-hostile factions. Before upgrading a <a href=\"/colonies/industries/\">Patrol HQ</a>, check who is actually approaching.</p>"
+          "body": "<p>Watch for the faction selected at 500 crisis points. The next major milestone is 600. At 540 points you are 60 points from that mark. This is a progress gap, so use the event details for timing.</p><ul><li><strong>Hegemony.</strong> Check AI use and look for inspection fleets.</li><li><strong>Persean League.</strong> Check for a system blockade as your colonies grow.</li><li><strong><a href=\"/factions/tri-tachyon/\">Tri-Tachyon</a>.</strong> Check for mercenary raids and attacks on trade linked to competition in commodity markets.</li></ul><p>Local patrols may ignore crisis fleets from non-hostile factions. Before upgrading a <a href=\"/colonies/industries/\">Patrol HQ</a>, check who is actually approaching.</p>"
         },
         {
           "h": "Did the warning name a territorial claim?",
@@ -5392,15 +5392,15 @@
       "sections": [
         {
           "h": "Pick a campaign question",
-          "body": "<p>If your question is which faction to back and how to make allies, start with Nexerelin. It adds diplomacy and faction warfare, with options such as randomized core worlds. For a first comparison, try a separate campaign so that you can tell which political changes you enjoy.</p>"
+          "body": "<p>If your question is which faction to back and how to make allies, start with Nexerelin. It adds diplomacy and faction warfare, with options such as randomized core worlds. For a first comparison, try a separate campaign so that you can tell which political changes you enjoy.</p><p>Planning a new sector for its scenery instead? Compare the <a href=\"/mods/unknown-skies/\">star and lighting choices in Unknown Skies</a>.</p>"
         },
         {
           "h": "Pick a fitting question",
-          "body": "<p>If you like the political map and want different weapons to try on familiar hulls, my pick is Unthemed Weapons Collection. The listed release also adds fortified caches. Skip it if your aim is a strictly unchanged exploration experience.</p>"
+          "body": "<p>If you like the political map and want different weapons to try on familiar hulls, my pick is Unthemed Weapons Collection. The listed release also adds fortified caches. Skip it if your aim is a strictly unchanged exploration experience.</p><p>For a reason to keep a favorite ship, look at <a href=\"/mods/starship-legends/\">ship traits and captain loyalty in Starship Legends</a>.</p>"
         },
         {
           "h": "Read the dependency lists separately",
-          "body": "<p>For Nexerelin 0.12.3d the catalog lists LazyLib and MagicLib as required. For Unthemed Weapons Collection 0.7.6 it lists Particle Engine as optional. Check your actual release notes before treating a missing library as the cause of a failure.</p><p>Both entries list game version 0.98.5a. Matching that number alone cannot establish that a particular pair of mods works together.</p>"
+          "body": "<p>For Nexerelin 0.12.3d the catalog lists LazyLib and MagicLib as required. For Unthemed Weapons Collection 0.7.6 it lists Particle Engine as optional. Check your actual release notes before treating a missing library as the cause of a failure.</p><p>Both entries list game version 0.98.5a. Matching that number alone cannot establish that a particular pair of mods works together. For an example from an older game version, see the <a href=\"/mods/iron-shell/\">Iron Shell package check</a>.</p>"
         },
         {
           "h": "Keep a rollback path",
