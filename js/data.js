@@ -510,6 +510,40 @@ window.WikiData = {
       "title": "Mods",
       "icon": "mod",
       "accent": "cyan",
+      "directory": {
+        "title": "Starsector mods and dependencies",
+        "summary": "Compare the files for Nexerelin and Unknown Skies. Spot a shared library, a missing dependency and a game version mismatch before you try a campaign.",
+        "tip": "Save the full mod version beside your library list. A newer package may have changed its requirements.",
+        "question": "Does having MagicLib cover both mods?",
+        "paragraphs": [
+          "Open the mod_info.json file for the exact release you downloaded. Read the dependencies and gameVersion fields separately. These two releases share MagicLib, but each names another library.",
+          "Nexerelin 0.12.3d lists LazyLib and MagicLib. Its gameVersion is 0.98.5a-RC10. Unknown Skies 3.0.3 lists LunaLib and MagicLib. Its gameVersion is 0.98a-RC8.",
+          "That gives three distinct library names across the two files. If you have LazyLib and MagicLib, you have both names from the Nexerelin list. For Unknown Skies you still need to check LunaLib. Pay attention to the middle of each name when comparing folders.",
+          "Even with all three libraries present, the two authors named different game builds. Verify the release notes and library versions for your installation before combining mods. I’d test on a separate campaign and keep the original setup intact."
+        ],
+        "scope": "PC. This example compares only the direct dependencies in two tagged source files. It makes no claim that the releases run together or that an existing save will load.",
+        "references": [
+          {
+            "url": "https://raw.githubusercontent.com/Histidine91/Nexerelin/v0.12.3d/mod_info.json",
+            "label": "Nexerelin 0.12.3d · author’s mod_info.json"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/JamesTripleQ/Unknown-Skies/v3.0.3/mod_info.json",
+            "label": "Unknown Skies 3.0.3 · author’s mod_info.json"
+          }
+        ],
+        "cards": {
+          "nexerelin": "Who handles alliances while you serve under a commission?",
+          "industrial-evolution": "Check save compatibility before choosing a production building.",
+          "ship-weapon-pack": "Compare bounty rewards before choosing a mode.",
+          "unknown-skies": "Which star variants do you want in your sector?",
+          "tahlan-shipworks": "Check the settings for Kassadar and the Legio Infernalis.",
+          "starship-legends": "What should you check before recovering a famous derelict?",
+          "iron-shell": "Compare the release notes with the game version in the package.",
+          "best-mods": "Would you rather change faction politics or try new weapons?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Nexerelin, Industrial Evolution, ship packs, faction mods, compatibility and load order."
     },
     {
@@ -563,6 +597,37 @@ window.WikiData = {
       "title": "Maps & Sector",
       "icon": "map",
       "accent": "blue",
+      "directory": {
+        "title": "Sector map and route planning",
+        "summary": "Compare two stops on the way home. A system close to your fleet can cost more fuel than a more distant one. Check the whole route before you turn.",
+        "tip": "Choose your return market first. Measure both possible routes to that same destination so you can compare their fuel costs.",
+        "question": "Which detour fits the return trip?",
+        "paragraphs": [
+          "Suppose you are in hyperspace, 12 light-years from your return market. You want to visit one more system. The near one is three light-years away but leaves you 14 from home. The other is six away and leaves you eight from home.",
+          "Add both legs before comparing. The nearer stop makes a 17 light-year trip. The farther one takes only 14. At a steady five fuel per light-year, that’s 85 fuel for the near stop or 70 for the farther one. Flying straight home costs 60.",
+          "Suppose you have 75 fuel for travel after setting aside your jump costs and emergency reserve. The nearer stop would take ten more than you budgeted. The farther one leaves five spare. I’d visit the farther system if both stops looked equally useful.",
+          "Use your own fleet’s fuel rate. Remember to account for the fuel you’ll need to enter hyperspace again after the stop. If a storm takes you off course, measure the remaining distance again."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Hypothetical routes and constant travel rate. The comparison excludes jumps, abilities, terrain effects and refueling.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Fuel",
+            "label": "Fuel · hyperspace travel and jump costs"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Hyperspace",
+            "label": "Hyperspace · fleet fuel display, routes and storms"
+          }
+        ],
+        "cards": {
+          "core-worlds": "Where will you store equipment and buy fuel on the way back?",
+          "hyperspace": "Which jump point leaves you closer to your destination?",
+          "gates": "What do you still need after discovering a gate?",
+          "resource-worlds": "Which survey reveals the deposits you want?",
+          "cryosleepers": "How does the ship’s location affect a future colony?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Core worlds, hyperspace, gates, Domain-era structures, resource worlds and hazards."
     },
     {
@@ -570,6 +635,42 @@ window.WikiData = {
       "title": "Patch Notes",
       "icon": "signal",
       "accent": "orange",
+      "directory": {
+        "title": "Patch notes and build numbers",
+        "summary": "Compare the April 2025 and November 2026 RC8 builds before following save recovery advice or checking mod requirements.",
+        "tip": "When reporting a loading problem, include the full build that last opened the campaign and the full build that failed.",
+        "question": "Which RC8 are you running?",
+        "paragraphs": [
+          "Read the digits before the dash. The community version history lists 0.98a-RC8 on April 18, 2025 and 0.98.5a-RC8 on November 18, 2026. If an old mod names the first build, a report about the second one doesn’t tell you whether that mod will work.",
+          "November 11, 2026. Alexander Mosolov announced 0.98.5a with the Sindrian Diktat story and Survival mode. This is the release to check if you are looking for the new campaign options.",
+          "November 23, 2026. Mosolov said the RC9 hotfix addressed a problem loading some saves from an earlier hotfix in RC8. The post says 0.95a-RC9. The community history lists 0.98.5a-RC9 on that date. Keep the full version from your own installation when comparing reports.",
+          "December 8, 2026. Mosolov announced 0.98.5a-RC10 with additional fixes. If a save still fails, keep a copy and record the mod versions alongside the two game builds before testing changes."
+        ],
+        "scope": "Selected PC releases through December 8, 2026. Dates on developer posts use UTC. The two RC8 dates come from the community version history.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Version_history",
+            "label": "Community version history · both RC8 builds and the RC9 entry"
+          },
+          {
+            "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n22l5odtbc2x",
+            "label": "Alexander Mosolov · November 11 release"
+          },
+          {
+            "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n2ytandozc26",
+            "label": "Alexander Mosolov · November 23 save fix and RC9 label"
+          },
+          {
+            "url": "https://bsky.app/profile/amosolov.bsky.social/post/3n46nqs5fz22o",
+            "label": "Alexander Mosolov · December 8 hotfix"
+          }
+        ],
+        "cards": {
+          "patch-notes": "Read the release highlights and the account of the RC8 loading issue.",
+          "mod-compatibility": "How can you test a hotfix while keeping a working campaign?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Version changes, major mod updates, development notes and compatibility watchpoints."
     }
   ],
