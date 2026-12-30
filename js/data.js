@@ -54,6 +54,43 @@ window.WikiData = {
       "title": "Ships",
       "icon": "ship",
       "accent": "blue",
+      "directory": {
+        "title": "Ships and crew requirements",
+        "summary": "Compare the Hammerhead and Enforcer against both your spare crew and your deployment budget. Then browse eight ship guides by role.",
+        "tip": "Keep spare crew for losses. Check the minimum again before deploying after a difficult battle.",
+        "question": "Which destroyer can you crew?",
+        "paragraphs": [
+          "Suppose you have 55 crew above your fleet’s current minimum and 10 deployment points (DP) left for the next fight. You are choosing one ship to add.",
+          "The standard Hammerhead needs 50 crew and 10 DP. Adding it leaves five spare crew and uses the last deployment point. The standard Enforcer costs only 9 DP but needs 60 crew. You would be five people short even though the ship fits the deployment budget.",
+          "With 60 spare crew and only 9 DP left, the choice flips. The Enforcer fits both limits exactly. I would still recruit a few more people before leaving port. Falling below the fleet’s skeleton crew requirement reduces combat readiness."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Base hulls, one new ship, no changes to crew requirements or deployment costs.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Hammerhead",
+            "label": "Hammerhead · skeleton crew and DP"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Enforcer",
+            "label": "Enforcer · skeleton crew and DP"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Crew",
+            "label": "Crew · minimum staffing, losses and readiness"
+          }
+        ],
+        "cards": {
+          "frigates": "Compare the crew needs of two escort pairs.",
+          "destroyers": "Compare a pair of Hammerheads with an Enforcer and a Sunder.",
+          "cruisers": "Choose between splitting your force and holding one line.",
+          "capital-ships": "How much room will your flagship leave for escorts?",
+          "phase-ships": "Plan where to emerge before you cloak.",
+          "carriers": "Compare bay counts at a fixed deployment budget.",
+          "logistics-ships": "Check cargo space and fuel capacity before a longer voyage.",
+          "best-ships": "Decide between a Hammerhead and two Wolves for your next fight."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Frigates, destroyers, cruisers, capitals, carriers, phase ships and logistics hulls."
     },
     {
@@ -61,6 +98,41 @@ window.WikiData = {
       "title": "Weapons",
       "icon": "turret",
       "accent": "orange",
+      "directory": {
+        "title": "Weapons and damage types",
+        "summary": "Choose a weapon for the defense you need to break. Compare shield and armor modifiers, then check range, firing arcs and ammunition.",
+        "tip": "When comparing two weapons, read the damage type separately from the mount type. A ballistic slot alone tells you very little about shield damage.",
+        "question": "Which hit should land first?",
+        "paragraphs": [
+          "Suppose one kinetic shot and one high explosive shot each list 100 damage. Against shields, kinetic damage gets a 200% multiplier and high explosive gets 50%. That gives 200 and 50 respectively before other effects. I would use the kinetic shot while the shield is up.",
+          "Against armor the multipliers reverse. The same shots give 50 kinetic and 200 high explosive before armor reduction. The target’s armor strength and the damage of each hit affect the final result. Do not subtract 200 directly from the target’s armor.",
+          "If your high explosive rounds keep landing on shields, compare the ranges of the two weapons. Can your kinetic gun reach the target from the distance where you are firing? Try closing the gap before replacing either weapon."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Hypothetical hits. The comparison isolates damage type and excludes shield efficiency, armor reduction and other modifiers.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Damage_Types",
+            "label": "Damage types · shield and armor multipliers"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Weapons",
+            "label": "Weapons · mounts, range and weapon roles"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Armor",
+            "label": "Armor · reduction after the type modifier"
+          }
+        ],
+        "cards": {
+          "ballistic-weapons": "Can your shield and armor guns reach the same target?",
+          "energy-weapons": "Compare repeated fire with a short burst from stored charges.",
+          "missile-weapons": "Pick the moment to spend a limited salvo.",
+          "pd-weapons": "Check firing arcs when missiles get through on one side.",
+          "beam-weapons": "Why does the shield stay up under a continuous beam?",
+          "best-weapons": "Choose a first pairing and a range at which to test it."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Ballistic, energy, missile, PD, beam, strike and torpedo weapon references."
     },
     {
@@ -68,6 +140,38 @@ window.WikiData = {
       "title": "Fighters",
       "icon": "wing",
       "accent": "cyan",
+      "directory": {
+        "title": "Fighters and carrier fitting",
+        "summary": "Check whether a wing fits your Heron’s remaining bays and ordnance points. Choose a fighter, bomber or carrier guide for the next decision.",
+        "tip": "Leave the other fittings in place while comparing two wings. That makes the cost of the swap easier to see.",
+        "question": "Why is the third bay still empty?",
+        "paragraphs": [
+          "The standard Heron has three fighter bays and 100 ordnance points (OP). Each wing needs a bay for its limited production chip (LPC). The wing also draws on the same OP budget as the rest of the fit.",
+          "Imagine your weapons, hullmods and other fittings use 78 OP. Your first two wings cost 8 OP apiece. You have one free bay and just 6 OP left. A third wing priced at 10 OP would put you 4 OP over budget.",
+          "You could free 4 OP elsewhere or look for an available wing costing 6 OP or less. Once the third bay is filled, freeing more OP alone cannot fit a fourth wing. Count the bays again before buying another chip."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Stock Heron bay count and OP. The example uses hypothetical fitting and wing costs. Check the values on your refit screen.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Heron",
+            "label": "Heron · base ordnance points and fighter bays"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Fighter",
+            "label": "Fighter bays and limited production chips"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Refit_Screen",
+            "label": "Refit screen · shared ordnance budget"
+          }
+        ],
+        "cards": {
+          "fighter-wings": "What should your wing protect or intercept?",
+          "bomber-wings": "Follow an attack from launch to impact to find where it fails.",
+          "carrier-doctrine": "How close should the carrier fight, and when should it send another wave?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Fighter wings, bomber wings, interceptors, carrier doctrine and replacement rate."
     },
     {

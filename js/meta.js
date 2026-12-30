@@ -40,8 +40,8 @@
     let keywords = ['Starsector wiki', 'Starsector guide'];
     let ogType = 'website';
     if (info.kind === 'category') {
-      title = info.category.title + ' | ' + S.titleSuffix;
-      description = clip(info.category.summary + ' Tactical Starsector reference with summaries, strategy notes and related guides.');
+      title = (info.category.directory?.title || info.category.title) + ' | ' + S.titleSuffix;
+      description = info.category.directory?.summary || clip(info.category.summary + ' Tactical Starsector reference with summaries, strategy notes and related guides.');
       keywords = ['Starsector ' + info.category.title.toLowerCase(), 'Starsector wiki', 'Starsector guide'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;

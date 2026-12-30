@@ -154,7 +154,7 @@
       '/factions/luddic-path': 'Count local interest again if you appoint an Alpha administrator. The appointment adds ten points.'
     }[route()];
     const tx = onFleetPage() ? 'Enter the full trip time. An extra day at your destination still counts toward the supply budget.'
-      : colonyTip || D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
+      : colonyTip || category(route().slice(1))?.directory?.tip || D.transmissions[Math.floor(Math.random() * D.transmissions.length)];
     rightNav.innerHTML = `<div class="rail-title">INTEL FEED</div><a href="/ships/best-ships/">Best Ships</a><a href="/colonies/colony-setup-guide/">Colony Guide</a><a href="/mods/best-mods/">Best Mods</a><a href="/combat/flux-management/">Flux Warfare</a><a href="/factions/hegemony/">Hegemony</a><a href="/fleet-building/endgame-fleets/">Endgame Fleets</a><div class="transmission-card"><span>OPEN CHANNEL</span><p>${esc(tx)}</p></div>${adSlot('rectangle')}`;
   }
   function renderHome() {
@@ -191,6 +191,26 @@
     const c = category(id);
     if (!c) return render404(id);
     const pages = pagesIn(id);
+    if (c.directory) {
+      const guide = c.directory;
+      const cards = pages.map(p => {
+        const prompt = guide.cards[p.id] || p.summary;
+        return `<a class="matrix-card ${esc(c.accent)}" href="/${esc(c.id)}/${esc(p.id)}/"><b>${esc(p.title)}</b><small>${esc(prompt)}</small></a>`;
+      });
+      main.innerHTML = `${adSlot('banner')}
+        <section class="archive-head ${esc(c.accent)}">
+          <div><span class="panel-label">${esc(c.title)}</span><h1>${esc(guide.title)}</h1><p>${esc(guide.summary)}</p></div>
+          <div class="node-icon" style="max-width:72px;align-self:center">${icon(c.icon)}</div>
+        </section>
+        <section class="data-panel intel-section" style="padding:18px">
+          <h2 style="margin-top:0">${esc(guide.question)}</h2>
+          ${guide.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
+        </section>
+        <h2 class="panel-label">Choose a guide</h2>
+        <section class="category-matrix wide">${cards.join('')}</section>
+        ${sourceNotes(guide)}${adSlot('in-article')}`;
+      return;
+    }
     main.innerHTML = `${adSlot('banner')}<section class="archive-head ${esc(c.accent)}"><div><span class="panel-label">ARCHIVE NODE</span><h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p></div><div class="node-icon">${icon(c.icon)}</div></section><section class="category-matrix wide">${pages.map((p) => `<a class="matrix-card ${esc(c.accent)}" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><small>${esc(p.summary)}</small><span class="tagline">${esc(p.stats.slice(0, 2).join(' // '))}</span></a>`).join('')}</section>${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
