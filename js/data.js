@@ -250,6 +250,45 @@ window.WikiData = {
       "title": "Skills & Officers",
       "icon": "officer",
       "accent": "green",
+      "directory": {
+        "title": "Starsector skills and officer training",
+        "summary": "If your captain has stopped learning skills, check the officer’s level and elite skills separately. Officer Training can raise both limits.",
+        "tip": "Look at your regular captains before choosing Officer Training. Which of them has already reached the level limit?",
+        "question": "Which captain can use another level?",
+        "paragraphs": [
+          "Suppose your officers show a level cap of five and a limit of one elite skill. Your destroyer captain is level five with one elite skill. Your cruiser captain is level three with none. Both are ordinary human officers.",
+          "Right now the destroyer captain has reached both limits. The cruiser captain can still earn two levels and has room for an elite skill. If you only want to develop the cruiser captain, I’d spend the next battle giving that officer time in combat.",
+          "Officer Training in Leadership adds one to each limit. In this example the caps rise to level six and two elite skills. The destroyer captain now has room for one more level and one more elite skill. The cruiser captain has room for three levels and two elite skills.",
+          "Check the portraits again before planning your next fight. Raising the ceiling leaves each captain at their old level. They earn experience in combat, and each new level lets them learn a skill. If you need to improve the ship you fly yourself, start with Combat instead."
+        ],
+        "scope": "Regular human officers. The community tables are marked for 0.98a. On 0.98.5a or a modded game, use the caps and bonuses shown in your campaign. The example excludes exceptional officers and AI cores.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Officer",
+            "label": "Officer experience, levels and elite skills"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Skill",
+            "label": "Aptitudes and Officer Training bonuses"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/StarSectorCommunityApiDocs/CommunityApiDocs/main/src/com/fs/starfarer/api/impl/campaign/skills/OfficerTraining.java",
+            "label": "Officer Training implementation · level and elite limits"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Version_history",
+            "label": "Release and hotfix history"
+          }
+        ],
+        "cards": {
+          "best-combat-skills": "What kept your flagship from breaking off its last attack?",
+          "best-leadership-skills": "Which Leadership choices help the officers you already have?",
+          "best-industry-skills": "Would more cargo space let you finish the trip in one run?",
+          "officer-training": "Which officer should you give time in the next engagement?",
+          "ai-officer-builds": "What happens if you integrate a core into an automated ship?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Player skills, officer training, elite skills, personalities and AI officer builds."
     },
     {
