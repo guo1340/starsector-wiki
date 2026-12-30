@@ -47,6 +47,41 @@ window.WikiData = {
       "title": "Beginner Guides",
       "icon": "beacon",
       "accent": "cyan",
+      "directory": {
+        "title": "Beginner guides for your first expedition",
+        "summary": "Decide which planets you can survey after a fight. Check your return supplies, plan a fuel stop and choose a ship for your next trip.",
+        "tip": "A cheap survey can still cost you the trip home. Check your return estimate again after a fight.",
+        "question": "Can you finish both surveys?",
+        "paragraphs": [
+          "Check what your fleet still needs for combat readiness before you spend supplies on a planet. Recovering readiness uses supplies, even if you already budgeted for routine upkeep.",
+          "Suppose you have 85 supplies left. You set aside 30 for the return trip, including a safety margin. Two nearby planets show full survey costs of 20 and 30 supplies. Together they cost 50, leaving 35 aboard. But suppose your fleet still needs 12 supplies to recover.",
+          "You can actually spend 85 − 30 − 12 = 43 supplies on surveys. Doing both would leave you seven supplies short of your return budget. I’d take the cheaper survey and leave the other for a later visit. That leaves 23 supplies beyond your plan. If the second planet matters more, surveying just that one leaves 13 spare.",
+          "Use the free preliminary survey at each uninhabited planet to get your own figures. Check the required crew and heavy machinery too. Before leaving, check fuel separately for the jump into hyperspace and the journey home."
+        ],
+        "scope": "Starsector 0.98.5a on PC, Normal campaign. Example costs are hypothetical. Assume enough crew, machinery and fuel, no resupply and no other expenses.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Supplies",
+            "label": "Supplies · maintenance and combat readiness recovery"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Survey",
+            "label": "Survey · preliminary results and full survey requirements"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Fuel",
+            "label": "Fuel · jumps and hyperspace travel"
+          }
+        ],
+        "cards": {
+          "beginner-survival-guide": "Check your crew before you risk another fight.",
+          "make-credits-fast": "Compare the daily profit of a trade run and an exploration job.",
+          "best-starting-ships": "What would a Shepherd, Dram or Hammerhead add to your fleet?",
+          "supply-fuel-basics": "Enter both legs and include any surveys in the extra costs.",
+          "exploration-basics": "Read the preliminary survey and decide whether to pay for the full one."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Starting guide, money routes, first fleet, fuel, supplies and early survival."
     },
     {
@@ -200,6 +235,42 @@ window.WikiData = {
       "title": "Colonies",
       "icon": "colony",
       "accent": "green",
+      "directory": {
+        "title": "Colony guides for trade and upkeep",
+        "summary": "Check whether a colony can get what it needs from your own worlds or from another faction. Then compare sites, upkeep and industry choices.",
+        "tip": "Check the supplier’s export capacity as well as the buyer’s import capacity before you count on a shipment.",
+        "question": "Why does it matter who supplies the colony?",
+        "paragraphs": [
+          "Imagine your colony needs eight units of one commodity. You have two possible suppliers. One is your own colony and the other belongs to another faction. Each has enough production and export capacity. Your receiving colony has 65% accessibility.",
+          "For trade with another faction, count one unit of import capacity per full ten percentage points of accessibility. At 65%, the limit is six units of that commodity. You are two short. At 75% the limit rises to seven, so you would need at least 80% to cover all eight this way.",
+          "Trade within your faction gets five extra units of capacity. At the original 65%, your limit for that route is 6 + 5 = 11. That covers the same need with room for three more units.",
+          "Before paying to improve access, check who actually produces the goods. If your other colony can supply them, the receiving port may already have enough capacity. Check for a shipping disruption before assuming a higher limit will fix the shortage."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Hypothetical trade routes with one supplier at a time and no disruptions. Units here measure colony trade capacity, separate from cargo in your fleet.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Colony#Accessibility",
+            "label": "Accessibility · import and export limits by faction"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Colony#Resources",
+            "label": "Stockpiles and shortages"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Colony#Pirates",
+            "label": "Pirates and shipping problems"
+          }
+        ],
+        "cards": {
+          "colony-setup-guide": "Can you still crew the fleet and get home after founding?",
+          "best-colony-locations": "Compare the resources and export routes of two possible sites.",
+          "hazard-rating": "What will the same buildings cost on a harsher world?",
+          "industries": "Check whether your next upgrade needs an industry slot.",
+          "ai-cores": "Choose a building and compare the effects of the three core grades.",
+          "colony-threats": "Trace a shortage or a warning before dispatching your fleet."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Colony setup, best worlds, hazard, industries, stability, defenses, AI cores and threats."
     },
     {
@@ -221,6 +292,38 @@ window.WikiData = {
       "title": "Combat",
       "icon": "target",
       "accent": "red",
+      "directory": {
+        "title": "Combat guides for shields, weapons and positioning",
+        "summary": "Find out how an Ion Beam can disable a weapon through a raised shield. Then check flux, armor hits, missile timing and fighter orders.",
+        "tip": "Watch which weapon hit you. An Ion Beam and an Ion Cannon interact differently with a raised shield.",
+        "question": "How did the Ion Beam get through?",
+        "paragraphs": [
+          "A raised shield can stop the hit and still let an Ion Beam arc reach a weapon or engine. The chance rises with hard flux. Soft flux adds to the bar but does nothing to help that arc penetrate.",
+          "Picture two ships with 10,000 flux capacity each. One has 500 hard flux and 5,500 soft. The other has 5,000 hard and 1,000 soft. Both bars read 60% full, yet their hard flux levels are only 5% and 50% of capacity respectively.",
+          "Against the same Ion Beam, the second ship is more exposed to a piercing arc. Those percentages describe flux levels. They do not give the odds of losing an engine.",
+          "If you see a disabled mount behind an intact shield, identify the attacker before changing how you fly. An Ion Cannon cannot send an arc through a shield. For that weapon, check whether the shot reached an uncovered part of the ship."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Hypothetical flux readings with identical defenses. This example compares the risk of an arc, without predicting individual hits.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Ion_Beam",
+            "label": "Ion Beam · hard flux and shield penetration"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Damage_Types",
+            "label": "Damage · EMP effects and which weapons can arc through shields"
+          }
+        ],
+        "cards": {
+          "flux-management": "Read the divider on the flux bar and look for room to vent.",
+          "shield-mechanics": "Did the shot miss your shield arc or overload the ship?",
+          "armor-mechanics": "Compare repeated hits on a single patch of armor.",
+          "missile-saturation": "Watch which missiles arrive together and which get intercepted.",
+          "fighter-control": "When should you recall the wings for another attack?",
+          "battle-positioning": "Find a position your slowest ship can reach and leave safely."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Flux, shields, armor, EMP, missiles, fighters, carrier warfare and battle positioning."
     },
     {
