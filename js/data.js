@@ -934,7 +934,7 @@ window.WikiData = {
         },
         {
           "h": "A Hammerhead when you need a fighting ship",
-          "body": "<p>For a destroyer that can fight head-on, look at the standard <strong>Hammerhead</strong>. Its two medium ballistic mounts and front shield reward keeping the bow toward the target. Watch the flanks when enemies split up.</p><p>It takes 50 crew and adds 100 cargo capacity. Base maintenance costs 10 supplies per month and travel costs 2 fuel per light-year. Deployment and recovery can cost you more. Buying one for cargo alone commits far more crew and maintenance than a Shepherd with the same cargo capacity.</p>"
+          "body": "<p>For a destroyer that can fight head-on, look at the standard <strong>Hammerhead</strong>. Its two medium ballistic mounts and front shield reward keeping the bow toward the target. Watch the flanks when enemies split up.</p><p>It takes 50 crew and adds 100 cargo capacity. Base maintenance costs 10 supplies per month and travel costs 2 fuel per light-year. Deployment and recovery can cost you more. Buying one for cargo alone commits far more crew and maintenance than a Shepherd with the same cargo capacity. For a cargo run, <a href=\"/fleet-building/early-game-fleets/\">check when a freighter pays for itself</a>.</p>"
         },
         {
           "h": "Test the purchase against your crew roster",
@@ -1093,7 +1093,7 @@ window.WikiData = {
       "sections": [
         {
           "h": "Pick a way home before a target",
-          "body": "<p>Choose a market you can return to and write down the fuel and supplies you will keep for that leg. Count the fuel to enter hyperspace as well as the distance home. Add a margin for delays and keep room for recovery if you expect trouble.</p><p>At each stop, use your current position and fleet readings to update that return budget. If fuel is already tight, skip a distant prospect even if you can afford its survey. Running out in hyperspace leaves the fleet unable to move under its own power.</p>"
+          "body": "<p>Choose a market you can return to and write down the fuel and supplies you will keep for that leg. Count the fuel to enter hyperspace as well as the distance home. Add a margin for delays and keep room for recovery if you expect trouble. If a storm blocks your route, <a href=\"/exploration/hyperspace-storms/\">weigh a detour</a>.</p><p>At each stop, use your current position and fleet readings to update that return budget. If fuel is already tight, skip a distant prospect even if you can afford its survey. Running out in hyperspace leaves the fleet unable to move under its own power.</p>"
         },
         {
           "h": "Read the free survey first",
