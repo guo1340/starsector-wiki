@@ -214,6 +214,35 @@ window.WikiData = {
       "title": "Hullmods",
       "icon": "module",
       "accent": "green",
+      "directory": {
+        "title": "Hullmods and logistics limits",
+        "summary": "Why can’t your Venture fit another logistics hullmod with ordnance points to spare? Compare two refits that cost the same and solve different problems.",
+        "tip": "Before spending a story point, try swapping one regular logistics hullmod at the dock. See whether the replacement solves the problem on your next trip.",
+        "question": "Why is a third logistics hullmod unavailable?",
+        "paragraphs": [
+          "Count the regular logistics hullmods first. A ship can carry two. The standard Venture cruiser comes with Surveying Equipment built in, so that one costs no ordnance points (OP) and leaves both slots free.",
+          "Start with the Venture’s 115 OP. Set aside 70 for the rest of your fit. Augmented Drive Field uses 24 OP to raise maximum burn. Efficiency Overhaul uses nine to cut operating costs. That leaves 115 − 70 − 24 − 9 = 12 OP.",
+          "High Resolution Sensors costs nine OP on a cruiser. You have enough points, but both logistics slots are taken. Removing a weapon to free more OP won’t help.",
+          "At the dock, swap Efficiency Overhaul for High Resolution Sensors if you need better detection more than lower costs. Both fits leave 12 OP. To keep all three effects, consider a permanent S-mod. A logistics hullmod built in this way no longer counts toward the limit. Check the permanent effect before committing."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Standard Venture with all three hullmods available. The other 70 OP are hypothetical and include no logistics hullmods. Both regular fits assume no S-mods.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Venture",
+            "label": "Venture · cruiser hull, base OP and built-in Surveying Equipment"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Hullmods",
+            "label": "Hullmods · cruiser OP table, docking, logistics limits and S-mods"
+          }
+        ],
+        "cards": {
+          "best-hullmods": "Which combat problem should your next hullmod solve?",
+          "logistics-hullmods": "Find the ship limiting your speed, carrying capacity or stealth.",
+          "s-mod-planning": "What else changes when you make a hullmod permanent?"
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Built-in hullmods, combat hullmods, logistics hullmods and S-mod planning."
     },
     {
@@ -358,6 +387,46 @@ window.WikiData = {
       "title": "Fleet Building",
       "icon": "fleet",
       "accent": "blue",
+      "directory": {
+        "title": "Fleet building and carrier choices",
+        "summary": "Compare a Heron with two Condors on the same deployment budget. Check your crew, fuel and fighter bays before planning the rest of the fleet.",
+        "tip": "Before buying the second Condor, check whether you can crew both hulls and still replace losses.",
+        "question": "Can you afford the fourth fighter bay?",
+        "paragraphs": [
+          "If you have 20 deployment points left and only 160 crew to spare, I’d take a Heron. A pair of Condors gives you an extra bay, but your fleet would fall below its minimum crew requirement.",
+          "A standard Heron uses all 20 points and needs 150 crew for three bays. That leaves ten people in reserve. A standard Condor costs ten points and needs 90 crew for two bays. Together the two cost 20 points and need 180 crew. You’re 20 people short.",
+          "Suppose you hire another 30 people. Both options now fit. The pair leaves ten people in reserve, while the Heron leaves 40. Both choices add 60 units of fuel capacity, but the pair burns four units per light-year against the Heron’s three. Over 20 light-years the extra bay costs another 20 fuel.",
+          "For a short patrol, I’d consider the pair if I had four wings worth taking. For a long trip, I’d take the Heron and keep the extra crew and fuel in reserve."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Standard carriers with no modifiers. Spare crew means people above the existing fleet minimum. Fuel comparison covers hyperspace distance alone, excluding jumps and abilities.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Heron",
+            "label": "Heron · deployment, crew, fighter bays and fuel"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Condor",
+            "label": "Condor · deployment, crew, fighter bays and fuel"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Crew",
+            "label": "Crew · minimum staffing and losses"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Fuel",
+            "label": "Fuel · hyperspace travel and other costs"
+          }
+        ],
+        "cards": {
+          "early-game-fleets": "How many trips would pay for a new freighter?",
+          "mid-game-fleets": "What can you add to an Eagle and two Hammerheads?",
+          "endgame-fleets": "Which ships would you deploy first if the allowance shrank?",
+          "exploration-fleets": "Choose a ship for the shortage that keeps sending you home.",
+          "carrier-fleets": "Follow a wing from launch to recovery before buying another deck.",
+          "phase-fleets": "Plan an attack with a safe way back to the line."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Early, midgame, endgame, exploration, smuggling, carrier, phase and doctrine fleets."
     },
     {
@@ -448,6 +517,45 @@ window.WikiData = {
       "title": "Guides",
       "icon": "manual",
       "accent": "green",
+      "directory": {
+        "title": "Starsector strategy guides",
+        "summary": "Will both ships recover before the next fight? Compare two readiness bars, then choose a guide for combat, officers, fleet doctrine or your first colony.",
+        "tip": "Check the recovery rate on each ship. Two ships can lose the same amount of readiness and need different amounts of time to get it back.",
+        "question": "Which ship needs more time between fights?",
+        "paragraphs": [
+          "An Eagle and a Hammerhead each spend 12 percentage points of combat readiness on a standard deployment. If you have three days to recover, the Hammerhead can regain all 12. The Eagle will still be three points short.",
+          "Suppose both ships started at their maximum. The Eagle regains three points per day. Three days restore nine points and the fourth day covers the remaining three. The Hammerhead regains five points per day. It needs only two more points after the first two days.",
+          "If you need both ships back at their starting readiness, allow four full days of recovery. If you move on after three, check whether another ship can take the Eagle’s place. If neither bar is moving, check your supplies and whether you suspended repairs in the Fleet menu."
+        ],
+        "scope": "Starsector 0.98.5a on PC. Standard hulls with enough crew and supplies, no recovery modifiers and no extra readiness loss. Count days of active recovery. The target here is the readiness each ship had before the fight.",
+        "references": [
+          {
+            "url": "https://starsector.wiki.gg/wiki/Eagle",
+            "label": "Eagle · readiness per deployment and daily recovery"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Hammerhead",
+            "label": "Hammerhead · readiness per deployment and daily recovery"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Supplies",
+            "label": "Supplies · readiness recovery and suspended repairs"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Combat_Readiness",
+            "label": "Combat readiness · reading recovery rates"
+          }
+        ],
+        "cards": {
+          "colony-guide": "What must stay aboard when you found a colony?",
+          "flux-warfare": "When should you stop firing or drop shields?",
+          "fleet-doctrine-theory": "Which ship creates an opening and which one follows through?",
+          "ai-manipulation": "Where does your captain start taking risks?",
+          "officer-min-maxing": "What would an elite skill change on this ship?",
+          "best-ship-tier-list": "Compare opening groups on a fixed deployment budget."
+        },
+        "lastUpdated": "2026-12-30"
+      },
       "summary": "Beginner survival, money, colonies, flux warfare, officers and endgame optimization."
     },
     {
