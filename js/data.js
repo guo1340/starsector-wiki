@@ -4465,8 +4465,8 @@ window.WikiData = {
     {
       "category": "fleet-building",
       "id": "early-game-fleets",
-      "title": "Early Game Fleets",
-      "summary": "Is a freighter worth buying? Check your cargo shortfall and compare two early fleets to see how many trips it takes to repay a new ship.",
+      "title": "Early Fleets · When to Buy a Freighter",
+      "summary": "A freighter can earn more per trip and still lose you money. Check the cargo gap and the minimum sale price for an eight-trip route.",
       "stats": [
         "Cargo room",
         "Fuel per LY",
@@ -4480,7 +4480,9 @@ window.WikiData = {
         "tanker",
         "trade profit",
         "cargo capacity",
-        "break even"
+        "break even",
+        "sale price",
+        "payback"
       ],
       "sections": [
         {
@@ -4507,6 +4509,10 @@ window.WikiData = {
         {
           "h": "How many trips until it pays for itself?",
           "body": "<p>The freighter earns an extra 800 credits per trip. If buying and fitting it costs 6,000, seven trips recover only 5,600. Eight recover 6,400. I would wait if I expected the opportunity to last only three trips. This calculation assumes identical prices and costs each time, no resale value and enough starting cash to pay for the ship and the larger load.</p><p>Test the delay that would erase the advantage. A earns 200 credits per day. At an unchanged net of 2,800, B matches that rate at 14 days. If the delay adds supply costs, B falls behind sooner. Enter the longer duration and revise the expenses together. Skip the purchase if you cannot cover the return leg after paying for the cargo.</p>"
+        },
+        {
+          "h": "What if the buyer cuts the price?",
+          "body": "<p>Suppose you can make exactly eight runs before the contract ends. Keep the smaller fleet’s sale at 14,000 credits. Only the extra cargo on B faces a price cut. To recover 6,000 in eight runs, B must beat A by at least 750 per trip. That means a net of 2,750.</p><p>B spends 10,000 on the goods and 5,200 on the trip. Add the required 2,750 and you get a <strong>minimum sale of 17,950 credits</strong> after fees. At that price the two choices tie after eight trips. At 18,000, buying the ship puts you ahead by only 400 in total.</p><p>Try 17,900 for B in the calculator. It still earns 2,700 a trip, but its 700 advantage recovers just 5,600 over eight runs. Keeping A leaves you 400 credits richer. If the price also changes for A, update both sales before deciding.</p>"
         }
       ],
       "related": [
@@ -4521,12 +4527,16 @@ window.WikiData = {
         {
           "label": "Fuel and supply calculator",
           "href": "/beginner-guides/supply-fuel-basics/"
+        },
+        {
+          "label": "Choose a combat escort group",
+          "href": "/fleet-building/mid-game-fleets/"
         }
       ],
       "sources": [
         "officialSite"
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-30",
       "scope": "Campaign planning with player-entered rates. Units and capacity checks use the 0.98a-RC7 API mirror. Prices, fleets and trip lengths are fictional.",
       "references": [
         {
@@ -4542,20 +4552,22 @@ window.WikiData = {
     {
       "category": "fleet-building",
       "id": "mid-game-fleets",
-      "title": "Mid Game Fleets",
-      "summary": "Try an Eagle and two Hammerheads before adding a carrier. This group costs 40 deployment points. Add a Heron if the line can hold but retreating enemies keep getting away.",
+      "title": "Midgame Fleets · Second Eagle or Heron?",
+      "summary": "Start with one Eagle and two Hammerheads for 40 deployment points. Choose the fourth ship by the fight you lose and the fuel you need to bring home.",
       "stats": [
         "Eagle for sustained pressure",
         "Two Hammerheads to cover the sides",
         "Heron for a three-wing strike option"
       ],
       "tags": [
-        "Eagle for sustained pressure",
-        "Two Hammerheads to cover the sides",
-        "Heron for a three-wing strike option",
-        "Give the cruiser the first officer",
-        "Choose between another Eagle and a Heron",
-        "Price the four combat hulls before departure"
+        "mid game fleet",
+        "midgame fleet",
+        "Eagle cruiser",
+        "Hammerhead destroyer",
+        "Heron carrier",
+        "fuel reserve",
+        "deployment points",
+        "Medium Escort"
       ],
       "sections": [
         {
@@ -4567,8 +4579,17 @@ window.WikiData = {
           "body": "<p>Either addition costs 20 deployment points (DP). If the first cruiser is surrounded before its support arrives, try a second cruiser to widen the line. If enemies back away with high flux, try the Heron instead. Its three fighter bays and Targeting Feed give you a way to send a strike without dragging both destroyers forward.</p>"
         },
         {
-          "h": "Price the four combat hulls before departure",
-          "body": "<p>The carrier version totals <strong>60 DP, 60 supplies per month and 10 fuel per light-year</strong> at base values. The slowest hulls have burn 8. A 20-light-year hyperspace round trip costs 200 fuel for those four alone.</p><p>Add the fuel use of freighters and tankers and check the route display. Keep supplies for repairs and readiness recovery on top of the monthly figure. If you cannot afford the return trip after a fight, leave the fourth combat hull behind.</p>"
+          "h": "Budget for the return flight",
+          "body": "<p>At stock values, an Eagle and a Heron each cost 20 deployment points, use 20 supplies per month and burn 3 fuel per light-year. Each Hammerhead costs 10 points, 10 supplies per month and 2 fuel per light-year. Either four-ship group totals <strong>60 DP, 60 supplies per month and 10 fuel per light-year</strong>. The slowest hulls have burn 8.</p><p>Tank capacity breaks the tie. An Eagle carries 100 fuel, a Hammerhead 60 and a Heron 60. Suppose you leave with full tanks for 20 light-years of hyperspace travel, with no refuelling. You want 90 units left before paying for jumps, abilities or a detour. Count only these combat ships.</p>",
+          "list": [
+            "Three ships · The original group holds 220. At 7 per light-year it spends 140 and keeps 80, ten short of your target.",
+            "Add the Heron · Capacity rises to 280, but the trip now uses 200. The carrier brings exactly the 60 extra fuel it consumes on this route. You still have 80 left.",
+            "Add another Eagle · With 320 capacity and the same 200 travel cost, you keep 120. That clears the target by 30."
+          ]
+        },
+        {
+          "h": "How far can the carrier group go?",
+          "body": "<p>With the same 90-unit reserve, the Heron group can spend 280 minus 90, or 190 fuel. At 10 per light-year that covers <strong>19 light-years in total</strong>. A nine-light-year outbound leg leaves ten for the return. If the return takes eleven, shorten the route, arrange a refill or take the second Eagle.</p><p>Use the <a href=\"/beginner-guides/supply-fuel-basics/#fleet-planner\">round-trip planner</a> with your actual fleet rates. Include the fuel needs of freighters and tankers, check the route display and set aside supplies for repairs and readiness recovery. If those costs put the return beyond your budget, reconsider the fourth ship or the mission.</p>"
         }
       ],
       "related": [
@@ -4579,14 +4600,18 @@ window.WikiData = {
         {
           "label": "Carriers",
           "href": "/ships/carriers/"
+        },
+        {
+          "label": "Check a freighter purchase",
+          "href": "/fleet-building/early-game-fleets/"
         }
       ],
       "sources": [
         "wikiGG",
         "officialSite"
       ],
-      "lastUpdated": "2026-12-21",
-      "scope": "Stock unmodded hulls listed in Starsector 0.98.5a. Campaign examples use the 0.98a rules. Check current refit and fleet modifiers.",
+      "lastUpdated": "2026-12-30",
+      "scope": "Stock 0.98.5a hulls. Combat and campaign references cover base mechanics. Sample travel budgets exclude modifiers, jumps and abilities.",
       "references": [
         {
           "label": "Starsector Wiki — Eagle",
@@ -4615,6 +4640,14 @@ window.WikiData = {
         {
           "label": "Starsector Wiki — Campaign Screen",
           "url": "https://starsector.wiki.gg/wiki/Campaign_Screen"
+        },
+        {
+          "label": "Starsector Wiki — Fuel",
+          "url": "https://starsector.wiki.gg/wiki/Fuel"
+        },
+        {
+          "label": "Starsector Wiki — Supplies",
+          "url": "https://starsector.wiki.gg/wiki/Supplies"
         }
       ]
     },

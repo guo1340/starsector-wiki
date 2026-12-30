@@ -737,10 +737,10 @@
       ]
     },
     {
-      "title": "Early Game Fleets",
+      "title": "Early Fleets · When to Buy a Freighter",
       "slug": "/fleet-building/early-game-fleets/",
       "category": "fleet-building",
-      "summary": "Is a freighter worth buying? Check your cargo shortfall and compare two early fleets to see how many trips it takes to repay a new ship.",
+      "summary": "A freighter can earn more per trip and still lose you money. Check the cargo gap and the minimum sale price for an eight-trip route.",
       "tags": [
         "early game fleet",
         "fleet composition",
@@ -749,21 +749,25 @@
         "tanker",
         "trade profit",
         "cargo capacity",
-        "break even"
+        "break even",
+        "sale price",
+        "payback"
       ]
     },
     {
-      "title": "Mid Game Fleets",
+      "title": "Midgame Fleets · Second Eagle or Heron?",
       "slug": "/fleet-building/mid-game-fleets/",
       "category": "fleet-building",
-      "summary": "Try an Eagle and two Hammerheads before adding a carrier. This group costs 40 deployment points. Add a Heron if the line can hold but retreating enemies keep getting away.",
+      "summary": "Start with one Eagle and two Hammerheads for 40 deployment points. Choose the fourth ship by the fight you lose and the fuel you need to bring home.",
       "tags": [
-        "Eagle for sustained pressure",
-        "Two Hammerheads to cover the sides",
-        "Heron for a three-wing strike option",
-        "Give the cruiser the first officer",
-        "Choose between another Eagle and a Heron",
-        "Price the four combat hulls before departure"
+        "mid game fleet",
+        "midgame fleet",
+        "Eagle cruiser",
+        "Hammerhead destroyer",
+        "Heron carrier",
+        "fuel reserve",
+        "deployment points",
+        "Medium Escort"
       ]
     },
     {
