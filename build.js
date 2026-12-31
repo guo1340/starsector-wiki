@@ -90,6 +90,7 @@ function headBlock(route) {
     `<meta name="description" content="${escAttr(seo.description)}" />`,
     `<meta name="keywords" content="${escAttr((seo.keywords || []).join(', '))}" />`,
     `<link rel="canonical" href="${escAttr(seo.canonical)}" />`,
+    ...(route === '/' ? ['<link rel="alternate" type="application/rss+xml" title="GameWikiHub news" href="https://gamewikihub.com/news/feed.xml" />'] : []),
     `<meta property="og:site_name" content="Starsector Wiki" />`,
     `<meta property="og:title" content="${escAttr(seo.ogTitle)}" />`,
     `<meta property="og:description" content="${escAttr(seo.ogDescription)}" />`,
