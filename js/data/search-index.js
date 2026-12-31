@@ -740,7 +740,7 @@
       "title": "Early Fleets · When to Buy a Freighter",
       "slug": "/fleet-building/early-game-fleets/",
       "category": "fleet-building",
-      "summary": "A freighter can earn more per trip and still lose you money. Check the cargo gap and the minimum sale price for an eight-trip route.",
+      "summary": "Use the freighter calculator to see how many trips recover the cost of a new ship. Compare profit per day, cargo space and the lowest sale that breaks even.",
       "tags": [
         "early game fleet",
         "fleet composition",
@@ -750,6 +750,8 @@
         "trade profit",
         "cargo capacity",
         "break even",
+        "freighter calculator",
+        "ship payback",
         "sale price",
         "payback"
       ]

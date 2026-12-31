@@ -113,10 +113,17 @@ function buildPage(template, route) {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
   const planner = route === '/beginner-guides/supply-fuel-basics';
-  if (planner || M.routeInfo(route).kind === 'info') {
+  const freight = route === '/fleet-building/early-game-fleets';
+  if (planner || freight || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   const rendered = renderRoute(route);
+  if (freight) {
+    const marker = '<div class="article-grid">';
+    if (rendered.main.split(marker).length !== 2) throw new Error('Missing early fleet article');
+    rendered.main = rendered.main.replace(marker, () => readPartial('freighter.html') + marker);
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/freighter.css" />\n    <script defer src="/js/freighter.js"></script>\n  </head>');
+  }
   if (planner) {
     const marker = '<div class="article-grid">';
     if (!rendered.main.includes(marker)) throw new Error('Missing fleet calculator insertion point');

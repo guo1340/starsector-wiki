@@ -1,0 +1,45 @@
+<section id="freighter" aria-labelledby="freight-title">
+  <div class="fr-top">
+    <h2 id="freight-title">Freighter break-even calculator</h2>
+    <button type="reset" form="fr-form" id="fr-reset" hidden>Reset example</button>
+  </div>
+  <p>Compare two fleets on the same route. Use whole credits after fees. Add fuel, supplies, wages and repairs together under trip expenses. Keep the new ship and refit separate.</p>
+  <p id="fr-fallback">For the worked example below, divide the 6,000-credit purchase by the 800-credit gain per trip. Round up to eight complete trips. At 10 days each, that takes 80 days.</p>
+  <form id="fr-form" hidden novalidate autocomplete="off">
+    <div class="fr-matrix">
+      <span>Per round trip</span><strong>A · Current</strong><strong>B · Larger</strong>
+      <span>Sales</span>
+      <input name="saleA" aria-label="A sales in credits" value="14000" inputmode="numeric">
+      <input name="saleB" aria-label="B sales in credits" value="18000" inputmode="numeric">
+      <span>Cargo cost</span>
+      <input name="goodsA" aria-label="A cargo cost in credits" value="8000" inputmode="numeric">
+      <input name="goodsB" aria-label="B cargo cost in credits" value="10000" inputmode="numeric">
+      <span>Trip expenses</span>
+      <input name="costA" aria-label="A expenses in credits" value="4000" inputmode="numeric">
+      <input name="costB" aria-label="B expenses in credits" value="5200" inputmode="numeric">
+      <span>Days</span>
+      <input name="daysA" aria-label="A days per round trip" value="10" inputmode="numeric">
+      <input name="daysB" aria-label="B days per round trip" value="10" inputmode="numeric">
+      <span>Net per trip</span><b id="fr-netA"></b><b id="fr-netB"></b>
+      <span>Net per day</span><b id="fr-rateA"></b><b id="fr-rateB"></b>
+    </div>
+    <div class="fr-plan">
+      <label>Ship + refit (credits)<input name="ship" value="6000" inputmode="numeric"></label>
+      <label>Planned B trips<input name="trips" value="8" inputmode="numeric"></label>
+    </div>
+    <p id="fr-error" role="alert" hidden></p>
+    <section id="fr-result" aria-label="Fleet comparison" aria-live="polite" aria-atomic="true">
+      <div class="fr-stat"><span>Per trip · B minus A</span><strong id="fr-delta"></strong></div>
+      <div class="fr-stat"><span>Trips to recover cost</span><strong id="fr-count"></strong></div>
+      <div class="fr-stat"><span>Minimum B sales per trip</span><strong id="fr-floor"></strong></div>
+      <p id="fr-equal"></p>
+      <p id="fr-calendar"></p>
+      <p id="fr-advice"></p>
+    </section>
+  </form>
+  <details>
+    <summary>How the comparison works</summary>
+    <p>Net per trip is sales minus cargo cost and expenses. Daily rates are rounded to two decimals. Payback compares equal trip counts. If B earns more, divide the upfront cost by B’s extra net per trip and round up. Otherwise extra runs cannot recover a positive purchase cost. The minimum sale matches A’s net and recovers the upfront cost over the planned trips, rounded up to a whole credit with a floor of zero.</p>
+    <p>For equal time, give A as many complete trips as fit in B’s schedule. Ignore unused days and unfinished trips. Both fleets repeat their own numbers with no resale or financing. If a route loses money, completing more runs can make the loss worse. Revise expenses when duration changes.</p>
+  </details>
+</section>

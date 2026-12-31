@@ -4466,7 +4466,7 @@ window.WikiData = {
       "category": "fleet-building",
       "id": "early-game-fleets",
       "title": "Early Fleets · When to Buy a Freighter",
-      "summary": "A freighter can earn more per trip and still lose you money. Check the cargo gap and the minimum sale price for an eight-trip route.",
+      "summary": "Use the freighter calculator to see how many trips recover the cost of a new ship. Compare profit per day, cargo space and the lowest sale that breaks even.",
       "stats": [
         "Cargo room",
         "Fuel per LY",
@@ -4481,6 +4481,8 @@ window.WikiData = {
         "trade profit",
         "cargo capacity",
         "break even",
+        "freighter calculator",
+        "ship payback",
         "sale price",
         "payback"
       ],
@@ -4496,7 +4498,7 @@ window.WikiData = {
         },
         {
           "h": "Measure the extra carrying room",
-          "body": "<p>Suppose your planned cargo takes 100 space and you have 80 free after loading for the round trip. You need another 20. A second fleet configuration with 110 free solves that problem and leaves 10 spare. Compare free space after packing each fleet separately. Extra supplies can change the answer.</p><p>Check the <a href=\"/beginner-guides/supply-fuel-basics/#fleet-planner\">round-trip fuel and supply planner</a> twice. For a hypothetical 20 light-years (LY) over 10 days, the current fleet at 3 fuel per LY and 2 supplies per day uses 60 fuel and 20 supplies. With the freighter at 4 fuel per LY and 2.5 supplies per day, budget 80 fuel and 25 supplies. Keep a separate reserve for each fleet. Do not count it as spent if you bring it home.</p>"
+          "body": "<p>Suppose your planned cargo takes 100 space and you have 80 free after loading for the round trip. You need another 20. A second fleet configuration with 110 free solves that problem and leaves 10 spare. Compare free space after packing each fleet separately. Extra supplies can change the answer.</p><p>Check the <a href=\"/beginner-guides/supply-fuel-basics/#fleet-planner\">round-trip fuel and supply planner</a> twice. For a hypothetical 20 light-years (LY) over 10 days, the current fleet at 3 fuel per LY and 2 supplies per day uses 60 fuel and 20 supplies. With the freighter at 4 fuel per LY and 2.5 supplies per day, budget 80 fuel and 25 supplies. This distance estimate excludes jump and ability costs. Keep a separate reserve for each fleet. Do not count it as spent if you bring it home.</p>"
         },
         {
           "h": "Test the freighter against your current fleet",
@@ -4512,7 +4514,7 @@ window.WikiData = {
         },
         {
           "h": "What if the buyer cuts the price?",
-          "body": "<p>Suppose you can make exactly eight runs before the contract ends. Keep the smaller fleet’s sale at 14,000 credits. Only the extra cargo on B faces a price cut. To recover 6,000 in eight runs, B must beat A by at least 750 per trip. That means a net of 2,750.</p><p>B spends 10,000 on the goods and 5,200 on the trip. Add the required 2,750 and you get a <strong>minimum sale of 17,950 credits</strong> after fees. At that price the two choices tie after eight trips. At 18,000, buying the ship puts you ahead by only 400 in total.</p><p>Try 17,900 for B in the calculator. It still earns 2,700 a trip, but its 700 advantage recovers just 5,600 over eight runs. Keeping A leaves you 400 credits richer. If the price also changes for A, update both sales before deciding.</p>"
+          "body": "<p>Suppose you can make exactly eight runs before the contract ends. Keep the smaller fleet’s sale at 14,000 credits. Only the extra cargo on B faces a price cut. To recover 6,000 in eight runs, B must beat A by at least 750 per trip. That means a net of 2,750.</p><p>B spends 10,000 on the goods and 5,200 on the trip. Add the required 2,750 and you get a <strong>minimum sale of 17,950 credits</strong> after fees. At that price the two choices tie after eight trips. At 18,000, buying the ship puts you ahead by only 400 in total.</p><p>Try 17,900 for B’s sales in the freighter calculator above. It still earns 2,700 a trip, but its 700 advantage recovers just 5,600 over eight runs. Keeping A leaves you 400 credits richer. If the price also changes for A, update both sales before deciding.</p>"
         }
       ],
       "related": [
@@ -4536,7 +4538,7 @@ window.WikiData = {
       "sources": [
         "officialSite"
       ],
-      "lastUpdated": "2026-12-30",
+      "lastUpdated": "2026-12-31",
       "scope": "Campaign planning with player-entered rates. Units and capacity checks use the 0.98a-RC7 API mirror. Prices, fleets and trip lengths are fictional.",
       "references": [
         {
@@ -4546,6 +4548,10 @@ window.WikiData = {
         {
           "label": "Fleet rates, repair and recovery costs",
           "url": "https://github.com/jaghaimo/starsector-api/blob/0.98a-RC7/src/com/fs/starfarer/api/fleet/FleetLogisticsAPI.java#L6-L43"
+        },
+        {
+          "label": "Fuel uses beyond distance traveled",
+          "url": "https://starsector.wiki.gg/wiki/Fuel"
         }
       ]
     },
