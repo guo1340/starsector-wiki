@@ -1,0 +1,18 @@
+#destroyer { padding:clamp(12px,2vw,22px); margin:1rem 0; line-height:1.5; background:#0a1726; border:1px solid var(--line2); border-top:3px solid var(--cyan); scroll-margin-top:145px; overflow-wrap:anywhere }
+#destroyer h2 { margin:0; font-size:1.25rem; line-height:1.3 }
+#destroyer p { margin:.65rem 0 }
+#destroyer .ship-limits, #destroyer .ship-options:not([hidden]) { display:flex; flex-wrap:wrap; gap:12px }
+#destroyer label { flex:1 1 144px; min-width:0; font-weight:600 }
+#destroyer input, #destroyer button { min-height:44px; font:inherit; border:1px solid #637d99; border-radius:5px; color:var(--text); background:#07121e; padding:8px 10px }
+#destroyer input { display:block; width:100%; margin-top:4px; font-size:16px; color-scheme:dark; box-sizing:border-box }
+#destroyer button { cursor:pointer; margin-top:14px; color:var(--cyan) }
+#destroyer :focus-visible { outline:2px solid var(--cyan); outline-offset:2px }
+#destroyer #ship-answer { font-weight:700; color:var(--cyan); margin:.9rem 0 }
+#destroyer .ship-options > div { flex:1 1 210px; min-width:0; background:#102237; padding:12px; border-left:3px solid #efb565 }
+#destroyer .ship-options > div.fits { border-color:#65e5cb }
+#destroyer .ship-options p { margin:4px 0 0; color:#cfdfef }
+@media (max-width:640px) {
+  .archive-head .node-icon { display:none }
+  .archive-head h1 { font-size:1.35rem; line-height:1.2 }
+  .archive-head p { margin-bottom:0 }
+}

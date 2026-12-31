@@ -1,0 +1,15 @@
+<section id="destroyer" aria-labelledby="destroyer-title" hidden>
+  <h2 id="destroyer-title">Can you add one destroyer?</h2>
+  <p>Enter crew above your fleet’s minimum. Keep your reserve in that number. Use the deployment points left after choosing the rest of your battle line.</p>
+  <div class="ship-limits">
+    <label>Spare crew<input id="ship-crew" type="number" min="0" max="1000000" required value="55"></label>
+    <label>Crew to keep back<input id="ship-reserve" type="number" min="0" max="1000000" required value="5"></label>
+    <label>DP left<input id="ship-dp" type="number" min="0" max="1000000" required value="10"></label>
+  </div>
+  <p id="ship-answer" role="status"></p>
+  <div class="ship-options">
+    <div><b>Hammerhead</b> · 50 crew / 10 DP<p></p></div>
+    <div><b>Enforcer</b> · 60 crew / 9 DP<p></p></div>
+  </div>
+  <button type="button">Reset example</button>
+</section>

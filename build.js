@@ -114,10 +114,16 @@ function buildPage(template, route) {
   }
   const planner = route === '/beginner-guides/supply-fuel-basics';
   const freight = route === '/fleet-building/early-game-fleets';
-  if (planner || freight || M.routeInfo(route).kind === 'info') {
+  if (planner || freight || route === '/ships' || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   const rendered = renderRoute(route);
+  if (route === '/ships') {
+    const marker = '<section class="data-panel intel-section"';
+    if (rendered.main.split(marker).length !== 2) throw new Error('Missing ship guide');
+    rendered.main = rendered.main.replace(marker, () => readPartial('destroyer.html') + marker);
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/destroyer.css" />\n    <script defer src="/js/destroyer.js"></script>\n  </head>');
+  }
   if (freight) {
     const marker = '<div class="article-grid">';
     if (rendered.main.split(marker).length !== 2) throw new Error('Missing early fleet article');

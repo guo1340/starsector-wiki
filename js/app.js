@@ -54,7 +54,7 @@
 
   const onFleetPage = () => route() === '/beginner-guides/supply-fuel-basics';
   function adSlot(kind) {
-    if (onFleetPage() || route() === '/fleet-building/early-game-fleets' || D.infoPages[route().split('/')[1]]) return '';
+    if (onFleetPage() || route() === '/ships' || route() === '/fleet-building/early-game-fleets' || D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }

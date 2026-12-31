@@ -90,16 +90,17 @@ window.WikiData = {
       "icon": "ship",
       "accent": "blue",
       "directory": {
-        "title": "Ships and crew requirements",
-        "summary": "Compare the Hammerhead and Enforcer against both your spare crew and your deployment budget. Then browse eight ship guides by role.",
+        "title": "Hammerhead or Enforcer? Crew and DP planner",
+        "summary": "Check which Starsector destroyer fits your crew reserve and deployment points, then compare eight ship guides from frigates to logistics ships.",
         "tip": "Keep spare crew for losses. Check the minimum again before deploying after a difficult battle.",
-        "question": "Which destroyer can you crew?",
+        "question": "When one more deployment point changes your choice",
         "paragraphs": [
-          "Suppose you have 55 crew above your fleet’s current minimum and 10 deployment points (DP) left for the next fight. You are choosing one ship to add.",
-          "The standard Hammerhead needs 50 crew and 10 DP. Adding it leaves five spare crew and uses the last deployment point. The standard Enforcer costs only 9 DP but needs 60 crew. You would be five people short even though the ship fits the deployment budget.",
-          "With 60 spare crew and only 9 DP left, the choice flips. The Enforcer fits both limits exactly. I would still recruit a few more people before leaving port. Falling below the fleet’s skeleton crew requirement reduces combat readiness."
+          "Start with your fleet’s current crew and subtract its skeleton crew requirement. If you have 205 people and need 150, you have 55 spare. Set aside five for losses. That leaves 50 for one new ship.",
+          "With 10 deployment points (DP) left, the standard Hammerhead uses all 50 available crew and all 10 DP. Your five-person reserve stays intact. The standard Enforcer uses only 9 DP but needs 60 crew. You would need ten more people to keep the reserve.",
+          "Now lower the budget to 9 DP. Neither fits. Freeing one DP puts the Hammerhead back in reach. Recruiting ten crew instead puts the Enforcer in reach with the same reserve.",
+          "If you already have 60 spare crew and 9 DP, setting the reserve to zero lets the Enforcer fit exactly. One crew loss would leave the fleet below its minimum, reducing combat readiness. The reserve is your own safety margin."
         ],
-        "scope": "Starsector 0.98.5a on PC. Base hulls, one new ship, no changes to crew requirements or deployment costs.",
+        "scope": "Starsector 0.98.5a on PC. One standard destroyer, no variants or modifiers. This compares staffing and deployment only. Check your actual hull and battle limits.",
         "references": [
           {
             "url": "https://starsector.wiki.gg/wiki/Hammerhead",
@@ -112,6 +113,10 @@ window.WikiData = {
           {
             "url": "https://starsector.wiki.gg/wiki/Crew",
             "label": "Crew · minimum staffing, losses and readiness"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Ship",
+            "label": "Ship statistics · deployment point cost"
           }
         ],
         "cards": {
@@ -124,7 +129,7 @@ window.WikiData = {
           "logistics-ships": "Check cargo space and fuel capacity before a longer voyage.",
           "best-ships": "Decide between a Hammerhead and two Wolves for your next fight."
         },
-        "lastUpdated": "2026-12-30"
+        "lastUpdated": "2026-12-31"
       },
       "summary": "Frigates, destroyers, cruisers, capitals, carriers, phase ships and logistics hulls."
     },
