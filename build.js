@@ -161,3 +161,165 @@ function run() {
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
 }
 run();
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "beginner-guides/best-starting-ships/index.html": [
+      [
+        "https://starsector.gamewikihub.com/ships/frigates/",
+        "Compare frigate roles"
+      ]
+    ],
+    "beginner-guides/make-credits-fast/index.html": [
+      [
+        "https://starsector.gamewikihub.com/economy/smuggling-guide/",
+        "Weigh smuggling profits against patrol scans"
+      ]
+    ],
+    "colonies/industries/index.html": [
+      [
+        "https://starsector.gamewikihub.com/mods/industrial-evolution/",
+        "Explore Industrial Evolution"
+      ]
+    ],
+    "combat/armor-mechanics/index.html": [
+      [
+        "https://starsector.gamewikihub.com/weapons/best-weapons/",
+        "Choose weapons for shields and armor"
+      ]
+    ],
+    "combat/battle-positioning/index.html": [
+      [
+        "https://starsector.gamewikihub.com/guides/ai-manipulation/",
+        "Read combat AI behavior"
+      ]
+    ],
+    "combat/flux-management/index.html": [
+      [
+        "https://starsector.gamewikihub.com/ships/phase-ships/",
+        "Plan a safe phase ship attack"
+      ]
+    ],
+    "combat/shield-mechanics/index.html": [
+      [
+        "https://starsector.gamewikihub.com/combat/armor-mechanics/",
+        "Understand armor damage"
+      ]
+    ],
+    "exploration/salvaging/index.html": [
+      [
+        "https://starsector.gamewikihub.com/exploration/domain-era-ruins/",
+        "Search Domain-era ruins"
+      ]
+    ],
+    "exploration/warning-beacons/index.html": [
+      [
+        "https://starsector.gamewikihub.com/factions/remnants/",
+        "Prepare for a Remnant encounter"
+      ]
+    ],
+    "factions/sindrian-diktat/index.html": [
+      [
+        "https://gamewikihub.com/news/starsector-0985a-diktat/",
+        "Sindrian Diktat changes in Starsector 0.98.5a"
+      ]
+    ],
+    "fighters/carrier-doctrine/index.html": [
+      [
+        "https://starsector.gamewikihub.com/combat/fighter-control/",
+        "Control carrier fighters in combat"
+      ]
+    ],
+    "fleet-building/index.html": [
+      [
+        "https://starsector.gamewikihub.com/guides/fleet-doctrine-theory/",
+        "Choose a fleet doctrine"
+      ]
+    ],
+    "fleet-building/exploration-fleets/index.html": [
+      [
+        "https://starsector.gamewikihub.com/skills/best-industry-skills/",
+        "Compare industry skills for fleet logistics"
+      ]
+    ],
+    "guides/flux-warfare/index.html": [
+      [
+        "https://starsector.gamewikihub.com/weapons/energy-weapons/",
+        "Compare energy weapon damage types"
+      ]
+    ],
+    "guides/officer-min-maxing/index.html": [
+      [
+        "https://starsector.gamewikihub.com/skills/ai-officer-builds/",
+        "Plan AI officer builds"
+      ],
+      [
+        "https://starsector.gamewikihub.com/skills/best-leadership-skills/",
+        "Review leadership skill choices"
+      ]
+    ],
+    "hullmods/logistics-hullmods/index.html": [
+      [
+        "https://starsector.gamewikihub.com/hullmods/s-mod-planning/",
+        "Budget ordnance points for S-mods"
+      ]
+    ],
+    "mods/nexerelin/index.html": [
+      [
+        "https://starsector.gamewikihub.com/mods/tahlan-shipworks/",
+        "Review Tahlan Shipworks"
+      ]
+    ],
+    "mods/starship-legends/index.html": [
+      [
+        "https://starsector.gamewikihub.com/mods/ship-weapon-pack/",
+        "Check Ship/Weapon Pack bounty rewards"
+      ]
+    ],
+    "patch-notes/mod-compatibility/index.html": [
+      [
+        "https://starsector.gamewikihub.com/mods/best-mods/",
+        "Choose mods for a new campaign"
+      ]
+    ],
+    "ships/best-ships/index.html": [
+      [
+        "https://starsector.gamewikihub.com/guides/best-ship-tier-list/",
+        "Compare ships by role"
+      ]
+    ],
+    "ships/capital-ships/index.html": [
+      [
+        "https://starsector.gamewikihub.com/fleet-building/endgame-fleets/",
+        "Plan an endgame fleet"
+      ]
+    ],
+    "ships/carriers/index.html": [
+      [
+        "https://starsector.gamewikihub.com/fleet-building/carrier-fleets/",
+        "Build a carrier fleet"
+      ]
+    ],
+    "skills/officer-training/index.html": [
+      [
+        "https://starsector.gamewikihub.com/skills/best-combat-skills/",
+        "Compare combat skill choices"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+  }
+}
+addFurtherReading();
