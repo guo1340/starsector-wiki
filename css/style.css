@@ -520,6 +520,8 @@ a:hover { color: var(--orange2); }
 .src-meta { display: flex; flex-wrap: wrap; gap: 10px 18px; font: 12px var(--font-mono); color: var(--green); }
 .source-notes li { margin: 4px 0; }
 .ad-slot {
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -529,11 +531,13 @@ a:hover { color: var(--orange2); }
   border: 1px dashed rgba(89,208,255,.25);
   background: rgba(4,10,15,.62);
 }
+/* Give each unit a measurable width and room to grow after the initial request. */
+.ad-slot > ins.adsbygoogle { width: 100%; flex: none; }
 .ad-label { color: var(--muted); font: 10px var(--font-mono); letter-spacing: .14em; }
-.ad-banner { min-height: 90px; max-height: 90px; overflow: hidden; }
-.ad-rectangle { min-height: 250px; max-height: 250px; overflow: hidden; }
-.ad-half-page { min-height: 600px; max-height: 600px; overflow: hidden; }
-.ad-in-article { min-height: 280px; max-height: 280px; overflow: hidden; }
+.ad-banner { min-height: 90px; }
+.ad-rectangle { min-height: 250px; }
+.ad-half-page { min-height: 600px; }
+.ad-in-article { min-height: 280px; }
 .site-footer {
   margin-top: 32px;
   padding: 34px 20px;
