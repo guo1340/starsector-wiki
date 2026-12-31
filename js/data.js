@@ -142,13 +142,15 @@ window.WikiData = {
         "title": "Weapons and damage types",
         "summary": "Choose a weapon for the defense you need to break. Compare shield and armor modifiers, then check range, firing arcs and ammunition.",
         "tip": "When comparing two weapons, read the damage type separately from the mount type. A ballistic slot alone tells you very little about shield damage.",
-        "question": "Which hit should land first?",
+        "question": "Which gun gets the next 120 flux?",
         "paragraphs": [
-          "Suppose one kinetic shot and one high explosive shot each list 100 damage. Against shields, kinetic damage gets a 200% multiplier and high explosive gets 50%. That gives 200 and 50 respectively before other effects. I would use the kinetic shot while the shield is up.",
-          "Against armor the multipliers reverse. The same shots give 50 kinetic and 200 high explosive before armor reduction. The target’s armor strength and the damage of each hit affect the final result. Do not subtract 200 directly from the target’s armor.",
-          "If your high explosive rounds keep landing on shields, compare the ranges of the two weapons. Can your kinetic gun reach the target from the distance where you are firing? Try closing the gap before replacing either weapon."
+          "Imagine two small ballistic mounts, a target inside both guns’ 700 range and a budget of 120 flux for firing. Spend it all on one gun. Assume every shot lands on the same defense. This compares the cost of a volley, regardless of how long it takes.",
+          "Light Autocannon · Three shots at 40 flux each buy three kinetic hits of 50. That gives 150 base damage. Double it against shields for 300, or halve it against armor for 75 before reduction.",
+          "Light Assault Gun · Four shots at 30 flux each buy four high explosive hits of 40. The 160 base damage becomes 80 against shields or 320 against armor before reduction.",
+          "If the shield stays up, the autocannon delivers 220 more shield damage for the same firing cost. Once armor is exposed, switch to the assault gun. Its 320 is a starting value. Armor strength and the size of each hit determine how much armor actually comes off.",
+          "Check the flux per shot on your own gun. If the assault gun reads 40 instead of 30, only three shots fit the budget. That drops its base damage to 120 and its armor figure to 240 before reduction."
         ],
-        "scope": "Starsector 0.98.5a on PC. Hypothetical hits. The comparison isolates damage type and excludes shield efficiency, armor reduction and other modifiers.",
+        "scope": "Starsector on PC. The weapon pages carry a 0.98a warning. The Light Assault Gun changelog records 30 flux per shot in 0.98.5a. Compare matching stats only. No dissipation, shield efficiency or other modifiers included.",
         "references": [
           {
             "url": "https://starsector.wiki.gg/wiki/Damage_Types",
@@ -161,6 +163,14 @@ window.WikiData = {
           {
             "url": "https://starsector.wiki.gg/wiki/Armor",
             "label": "Armor · reduction after the type modifier"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Light_Autocannon",
+            "label": "Light Autocannon · kinetic shot cost, range and damage"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Light_Assault_Gun",
+            "label": "Light Assault Gun · explosive shot cost, range and patch history"
           }
         ],
         "cards": {
@@ -171,7 +181,7 @@ window.WikiData = {
           "beam-weapons": "Why does the shield stay up under a continuous beam?",
           "best-weapons": "Choose a first pairing and a range at which to test it."
         },
-        "lastUpdated": "2026-12-30"
+        "lastUpdated": "2026-12-31"
       },
       "summary": "Ballistic, energy, missile, PD, beam, strike and torpedo weapon references."
     },
@@ -184,13 +194,15 @@ window.WikiData = {
         "title": "Fighters and carrier fitting",
         "summary": "Check whether a wing fits your Heron’s remaining bays and ordnance points. Choose a fighter, bomber or carrier guide for the next decision.",
         "tip": "Leave the other fittings in place while comparing two wings. That makes the cost of the swap easier to see.",
-        "question": "Why is the third bay still empty?",
+        "question": "Can the last bay take another Broadsword?",
         "paragraphs": [
           "The standard Heron has three fighter bays and 100 ordnance points (OP). Each wing needs a bay for its limited production chip (LPC). The wing also draws on the same OP budget as the rest of the fit.",
-          "Imagine your weapons, hullmods and other fittings use 78 OP. Your first two wings cost 8 OP apiece. You have one free bay and just 6 OP left. A third wing priced at 10 OP would put you 4 OP over budget.",
-          "You could free 4 OP elsewhere or look for an available wing costing 6 OP or less. Once the third bay is filled, freeing more OP alone cannot fit a fourth wing. Count the bays again before buying another chip."
+          "Suppose you spend 78 OP on the ship before choosing wings. Fit two Broadsword Heavy Fighter wings at 8 OP each. You have spent 94 OP and filled two bays. The last bay is open, with 6 OP left.",
+          "For interception, try a Talon wing in the third bay. Its four craft cost 2 OP together. The total rises to 96 OP, leaving 4 spare. A wing of four craft still takes just one bay.",
+          "For another heavy fighter wing, a third Broadsword would raise the total to 102 OP. Trim the ship fittings from 78 to 76 to make it fit. If you need those fittings, keep the Talon and test whether it can catch the incoming fighters.",
+          "Already filled all three bays? Swapping one Broadsword for a Talon frees 6 OP but no bay. Remove a wing entirely if you want room for a bomber."
         ],
-        "scope": "Starsector 0.98.5a on PC. Stock Heron bay count and OP. The example uses hypothetical fitting and wing costs. Check the values on your refit screen.",
+        "scope": "Stock Heron in Starsector 0.98.5a on PC. The wing references cover 0.98a. Use the example if your refit shows Talon at 2 OP and Broadsword at 8 OP. The 78 OP starting fit is hypothetical.",
         "references": [
           {
             "url": "https://starsector.wiki.gg/wiki/Heron",
@@ -203,6 +215,14 @@ window.WikiData = {
           {
             "url": "https://starsector.wiki.gg/wiki/Refit_Screen",
             "label": "Refit screen · shared ordnance budget"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Talon",
+            "label": "Talon Interceptor · wing size and OP"
+          },
+          {
+            "url": "https://starsector.wiki.gg/wiki/Broadsword",
+            "label": "Broadsword Heavy Fighter · wing role and OP"
           }
         ],
         "cards": {
@@ -210,7 +230,7 @@ window.WikiData = {
           "bomber-wings": "Follow an attack from launch to impact to find where it fails.",
           "carrier-doctrine": "How close should the carrier fight, and when should it send another wave?"
         },
-        "lastUpdated": "2026-12-30"
+        "lastUpdated": "2026-12-31"
       },
       "summary": "Fighter wings, bomber wings, interceptors, carrier doctrine and replacement rate."
     },

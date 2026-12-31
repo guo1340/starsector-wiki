@@ -114,7 +114,7 @@ function buildPage(template, route) {
   }
   const planner = route === '/beginner-guides/supply-fuel-basics';
   const freight = route === '/fleet-building/early-game-fleets';
-  if (planner || freight || route === '/ships' || M.routeInfo(route).kind === 'info') {
+  if (planner || freight || ['/ships', '/fighters', '/weapons'].includes(route) || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   const rendered = renderRoute(route);
