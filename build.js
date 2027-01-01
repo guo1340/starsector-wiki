@@ -111,6 +111,18 @@ function directPageLinks(html) {
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
+    // The landing page already has its article and primary navigation in HTML.
+    html = html.replace('<body class="is-loading">', '<body class="shell-ready main-ready">');
+    html = html.replace('</head>', `  <style>
+      .sector-hero .hero-copy { container-type: inline-size; }
+      .sector-hero .hero-copy h1 {
+        font-size: clamp(20px, 6vw, 46px);
+        font-size: clamp(20px, 10.5cqi, 82px);
+        letter-spacing: .04em;
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>`);
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
   const planner = route === '/beginner-guides/supply-fuel-basics';
