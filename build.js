@@ -181,7 +181,7 @@ function run() {
   allRoutes.forEach((route) => {
     const file = outPath(route);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, buildPage(template, route), 'utf8');
+    fs.writeFileSync(file, staticArticle(route, buildPage(template, route)), 'utf8');
   });
   writeSitemap(allRoutes);
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
@@ -349,3 +349,29 @@ function addFurtherReading() {
   }
 }
 addFurtherReading();
+
+// Serve the article immediately. Only interactive navigation waits for app.js.
+function staticArticle(route, html) {
+  const key = route.replace(/\/+$/, '');
+  if (!key || key === '/404' || /<meta name="robots" content="noindex/i.test(html)) return html;
+  const collections = {
+    "/beginner-guides/supply-fuel-basics": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=starsector.beginner-guides.supply-fuel-basics,starsector.beginner-guides.supply-fuel-basics.trade-plan,starsector.fleet-building.early-game-fleets\">Trade run in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Reserve fuel for the return trip, compare profit per day and check how many trips would cover a freighter.</p></nav>",
+    "/fleet-building/early-game-fleets": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=starsector.beginner-guides.supply-fuel-basics,starsector.beginner-guides.supply-fuel-basics.trade-plan,starsector.fleet-building.early-game-fleets\">Trade run in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Reserve fuel for the return trip, compare profit per day and check how many trips would cover a freighter.</p></nav>"
+  };
+  const pack = collections[key];
+  const styles = `<style id="gwh-static">
+    html[data-gwh-static] .load-buffer { display: none !important; }
+    body.is-loading :is(.command-top, .transmission-bar, .sector-index, .intel-rail, .site-footer) { opacity: 1; transform: none; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(.sector-search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>`;
+  return html.replace('<html lang="en">', '<html lang="en" data-gwh-static>')
+    .replace(/<body class="(?:is-loading|pzw-loading|site-loading)">/, '<body class="shell-ready main-ready">')
+    .replace('</head>', () => styles + '\n</head>')
+    .replace('src="/js/app.js"', 'src="/js/app.js?v=static-20270102"')
+    .replace('</main>', () => (pack || '') + '</main>');
+}

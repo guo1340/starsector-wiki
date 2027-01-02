@@ -10,6 +10,7 @@
   let loadTimer = null;
   let mainTimer = null;
   function beginPageLoad() {
+    if (document.documentElement?.hasAttribute?.('data-gwh-static')) return;
     if (!document.body || window.__GW_PRERENDER__) return;
     clearTimeout(loadTimer);
     clearTimeout(mainTimer);
@@ -350,4 +351,5 @@
     setTimeout(loadAds, 0);
     finishPageLoad();
   }
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();
